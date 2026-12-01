@@ -504,67 +504,6 @@
    "snapshots": [],
    "name": null
   },
-  "TSLA@2025-W50": {
-   "key": "TSLA@2025-W50",
-   "t": "TSLA",
-   "sec": "科技",
-   "start": "2025-W50",
-   "start_date": "2025-12-12",
-   "weeks": [
-    "2025-W50"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "TSLA",
-    "sec": "科技",
-    "rel": 4.1,
-    "peers": -1.46,
-    "rv": 1.52,
-    "clv": 0.224,
-    "ret": 0.87,
-    "peers_ret": -2.42
-   },
-   "perf": {
-    "1": {
-     "ret": 4.85,
-     "peers": 0.92,
-     "excess": 3.92
-    },
-    "2": {
-     "ret": 3.54,
-     "peers": 2.72,
-     "excess": 0.82
-    },
-    "4": {
-     "ret": -3.04,
-     "peers": 2.63,
-     "excess": -5.67
-    },
-    "8": {
-     "ret": -10.43,
-     "peers": -1.75,
-     "excess": -8.68
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W01",
-    "date": "2026-01-02",
-    "ret": -4.55,
-    "excess": -5.69
-   },
-   "status": "未確認",
-   "first_seen": "2026-11-28",
-   "backfill": true,
-   "news": {
-    "2025-W50": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
   "META@2026-W05": {
    "key": "META@2026-W05",
    "t": "META",
@@ -640,9 +579,9 @@
    "at_start": {
     "t": "AMAT",
     "sec": "半導體",
-    "rel": 2.25,
-    "peers": -4.66,
-    "rv": 1.72,
+    "rel": 2.18,
+    "peers": -4.44,
+    "rv": 1.65,
     "clv": -0.399,
     "ret": -1.08,
     "peers_ret": -2.82
@@ -2152,67 +2091,6 @@
    "backfill": true,
    "news": {
     "2026-W07": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
-  "PL@2025-W50": {
-   "key": "PL@2025-W50",
-   "t": "PL",
-   "sec": "太空",
-   "start": "2025-W50",
-   "start_date": "2025-12-12",
-   "weeks": [
-    "2025-W50"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "PL",
-    "sec": "太空",
-    "rel": 11.22,
-    "peers": -6.98,
-    "rv": 2.55,
-    "clv": 0.355,
-    "ret": 42.83,
-    "peers_ret": 8.6
-   },
-   "perf": {
-    "1": {
-     "ret": 5.15,
-     "peers": 2.7,
-     "excess": 2.45
-    },
-    "2": {
-     "ret": 6.14,
-     "peers": 1.8,
-     "excess": 4.34
-    },
-    "4": {
-     "ret": 24.51,
-     "peers": 27.33,
-     "excess": -2.83
-    },
-    "8": {
-     "ret": 22.04,
-     "peers": 20.81,
-     "excess": 1.23
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W05",
-    "date": "2026-01-30",
-    "ret": 36.9,
-    "excess": 11.04
-   },
-   "status": "未確認",
-   "first_seen": "2026-11-28",
-   "backfill": true,
-   "news": {
-    "2025-W50": {
      "status": "未查（回溯）"
     }
    },
@@ -3848,6 +3726,16 @@
      "short_pct_float": 0.0482,
      "short_chg": -0.1283,
      "inst_pct": 0.547,
+     "inst_top_up": 7,
+     "inst_top_down": 3
+    },
+    {
+     "date": "2026-12-01",
+     "name": "Zscaler, Inc.",
+     "type": "EQUITY",
+     "short_pct_float": 0.0482,
+     "short_chg": -0.1283,
+     "inst_pct": 0.5481,
      "inst_top_up": 7,
      "inst_top_down": 3
     }
