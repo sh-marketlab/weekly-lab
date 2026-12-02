@@ -579,9 +579,9 @@
    "at_start": {
     "t": "AMAT",
     "sec": "半導體",
-    "rel": 2.18,
-    "peers": -4.44,
-    "rv": 1.65,
+    "rel": 1.38,
+    "peers": -1.04,
+    "rv": 1.83,
     "clv": -0.399,
     "ret": -1.08,
     "peers_ret": -2.82
@@ -1274,6 +1274,67 @@
    "snapshots": [],
    "name": null
   },
+  "AVGO@2025-W51": {
+   "key": "AVGO@2025-W51",
+   "t": "AVGO",
+   "sec": "半導體",
+   "start": "2025-W51",
+   "start_date": "2025-12-19",
+   "weeks": [
+    "2025-W51"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "AVGO",
+    "sec": "半導體",
+    "rel": 5.57,
+    "peers": -1.57,
+    "rv": 2.09,
+    "clv": -0.075,
+    "ret": -5.44,
+    "peers_ret": -2.28
+   },
+   "perf": {
+    "1": {
+     "ret": 3.66,
+     "peers": 0.79,
+     "excess": 2.87
+    },
+    "2": {
+     "ret": 2.33,
+     "peers": 4.48,
+     "excess": -2.15
+    },
+    "4": {
+     "ret": 3.53,
+     "peers": 11.63,
+     "excess": -8.09
+    },
+    "8": {
+     "ret": -4.28,
+     "peers": 11.1,
+     "excess": -15.38
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W02",
+    "date": "2026-01-09",
+    "ret": 1.55,
+    "excess": -7.36
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-02",
+   "backfill": true,
+   "news": {
+    "2025-W51": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
   "V@2026-W18": {
    "key": "V@2026-W18",
    "t": "V",
@@ -1289,32 +1350,32 @@
     "t": "V",
     "sec": "金融",
     "rel": 18.67,
-    "peers": -0.37,
+    "peers": -0.7,
     "rv": 1.54,
     "clv": -0.501,
     "ret": 6.01,
-    "peers_ret": -0.45
+    "peers_ret": -0.56
    },
    "perf": {
     "1": {
      "ret": -2.82,
-     "peers": 2.43,
-     "excess": -5.24
+     "peers": 3.24,
+     "excess": -6.06
     },
     "2": {
      "ret": -0.49,
-     "peers": 2.44,
-     "excess": -2.93
+     "peers": 2.69,
+     "excess": -3.18
     },
     "4": {
      "ret": -0.3,
-     "peers": 3.07,
-     "excess": -3.38
+     "peers": 2.88,
+     "excess": -3.19
     },
     "8": {
      "ret": 2.71,
-     "peers": -4.67,
-     "excess": 7.38
+     "peers": -6.67,
+     "excess": 9.38
     }
    },
    "perf_confirm": null,
@@ -1322,7 +1383,7 @@
     "week": "2026-W22",
     "date": "2026-05-29",
     "ret": -0.3,
-    "excess": -3.38
+    "excess": -3.19
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -1350,32 +1411,32 @@
     "t": "BLK",
     "sec": "金融",
     "rel": 16.11,
-    "peers": -6.9,
+    "peers": -8.81,
     "rv": 1.7,
     "clv": 0.413,
     "ret": 7.19,
-    "peers_ret": -2.59
+    "peers_ret": -3.34
    },
    "perf": {
     "1": {
      "ret": -2.86,
-     "peers": -4.92,
-     "excess": 2.07
+     "peers": -5.31,
+     "excess": 2.45
     },
     "2": {
      "ret": -3.8,
-     "peers": -6.51,
-     "excess": 2.71
+     "peers": -7.48,
+     "excess": 3.68
     },
     "4": {
      "ret": -7.88,
-     "peers": -10.72,
-     "excess": 2.84
+     "peers": -12.1,
+     "excess": 4.22
     },
     "8": {
      "ret": -20.11,
-     "peers": -2.48,
-     "excess": -17.63
+     "peers": -2.27,
+     "excess": -17.84
     }
    },
    "perf_confirm": null,
@@ -1383,7 +1444,7 @@
     "week": "2026-W05",
     "date": "2026-01-30",
     "ret": -3.8,
-    "excess": 2.71
+    "excess": 3.68
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -1412,61 +1473,61 @@
     "t": "CRCL",
     "sec": "金融",
     "rel": 198.78,
-    "peers": -2.95,
+    "peers": -3.49,
     "rv": 2.2,
     "clv": 0.541,
     "ret": 32.4,
-    "peers_ret": -1.65
+    "peers_ret": -2.05
    },
    "perf": {
     "1": {
      "ret": 22.14,
-     "peers": -1.16,
-     "excess": 23.3
+     "peers": -0.82,
+     "excess": 22.95
     },
     "2": {
      "ret": 38.28,
-     "peers": -3.68,
-     "excess": 41.96
+     "peers": -3.89,
+     "excess": 42.17
     },
     "4": {
      "ret": 12.25,
-     "peers": -7.11,
-     "excess": 19.36
+     "peers": -7.67,
+     "excess": 19.92
     },
     "8": {
      "ret": 19.44,
-     "peers": 4.41,
-     "excess": 15.03
+     "peers": 3.05,
+     "excess": 16.39
     }
    },
    "perf_confirm": {
     "1": {
      "ret": 13.22,
-     "peers": -2.58,
-     "excess": 15.8
+     "peers": -3.15,
+     "excess": 16.36
     },
     "2": {
      "ret": 23.67,
-     "peers": -1.68,
-     "excess": 25.35
+     "peers": -1.92,
+     "excess": 25.59
     },
     "4": {
      "ret": -11.43,
-     "peers": -1.4,
-     "excess": -10.03
+     "peers": -2.64,
+     "excess": -8.8
     },
     "8": {
      "ret": -2.17,
-     "peers": 6.28,
-     "excess": -8.45
+     "peers": 4.57,
+     "excess": -6.74
     }
    },
    "exit": {
     "week": "2026-W14",
     "date": "2026-04-02",
     "ret": -11.43,
-    "excess": -10.03
+    "excess": -8.8
    },
    "status": "已確認・出場訊號",
    "first_seen": "2026-11-28",
@@ -3274,6 +3335,67 @@
    },
    "snapshots": [],
    "name": "Bentley Systems, Incorporated"
+  },
+  "PANW@2025-W51": {
+   "key": "PANW@2025-W51",
+   "t": "PANW",
+   "sec": "資安",
+   "start": "2025-W51",
+   "start_date": "2025-12-19",
+   "weeks": [
+    "2025-W51"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "PANW",
+    "sec": "資安",
+    "rel": 2.34,
+    "peers": -0.27,
+    "rv": 1.82,
+    "clv": -0.279,
+    "ret": -2.51,
+    "peers_ret": -3.0
+   },
+   "perf": {
+    "1": {
+     "ret": 0.84,
+     "peers": 1.05,
+     "excess": -0.21
+    },
+    "2": {
+     "ret": -4.02,
+     "peers": -3.42,
+     "excess": -0.6
+    },
+    "4": {
+     "ret": 0.42,
+     "peers": -6.4,
+     "excess": 6.82
+    },
+    "8": {
+     "ret": -10.66,
+     "peers": -6.9,
+     "excess": -3.77
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W04",
+    "date": "2026-01-23",
+    "ret": -3.59,
+    "excess": 2.78
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-02",
+   "backfill": true,
+   "news": {
+    "2025-W51": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": "Palo Alto Networks, Inc."
   },
   "PANW@2026-W47": {
    "key": "PANW@2026-W47",
