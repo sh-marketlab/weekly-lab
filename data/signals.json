@@ -566,67 +566,6 @@
    "snapshots": [],
    "name": null
   },
-  "AMAT@2025-W51": {
-   "key": "AMAT@2025-W51",
-   "t": "AMAT",
-   "sec": "半導體",
-   "start": "2025-W51",
-   "start_date": "2025-12-19",
-   "weeks": [
-    "2025-W51"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "AMAT",
-    "sec": "半導體",
-    "rel": 1.38,
-    "peers": -1.04,
-    "rv": 1.83,
-    "clv": -0.399,
-    "ret": -1.08,
-    "peers_ret": -2.82
-   },
-   "perf": {
-    "1": {
-     "ret": 2.14,
-     "peers": 0.98,
-     "excess": 1.16
-    },
-    "2": {
-     "ret": 4.86,
-     "peers": 4.16,
-     "excess": 0.7
-    },
-    "4": {
-     "ret": 27.53,
-     "peers": 8.63,
-     "excess": 18.91
-    },
-    "8": {
-     "ret": 38.42,
-     "peers": 5.76,
-     "excess": 32.66
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W05",
-    "date": "2026-01-30",
-    "ret": 25.7,
-    "excess": 19.44
-   },
-   "status": "未確認",
-   "first_seen": "2026-11-19",
-   "backfill": true,
-   "news": {
-    "2025-W51": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
   "AMAT@2026-W20": {
    "key": "AMAT@2026-W20",
    "t": "AMAT",
@@ -1269,67 +1208,6 @@
    "backfill": true,
    "news": {
     "2026-W04": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
-  "AVGO@2025-W51": {
-   "key": "AVGO@2025-W51",
-   "t": "AVGO",
-   "sec": "半導體",
-   "start": "2025-W51",
-   "start_date": "2025-12-19",
-   "weeks": [
-    "2025-W51"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "AVGO",
-    "sec": "半導體",
-    "rel": 5.57,
-    "peers": -1.57,
-    "rv": 2.09,
-    "clv": -0.075,
-    "ret": -5.44,
-    "peers_ret": -2.28
-   },
-   "perf": {
-    "1": {
-     "ret": 3.66,
-     "peers": 0.79,
-     "excess": 2.87
-    },
-    "2": {
-     "ret": 2.33,
-     "peers": 4.48,
-     "excess": -2.15
-    },
-    "4": {
-     "ret": 3.53,
-     "peers": 11.63,
-     "excess": -8.09
-    },
-    "8": {
-     "ret": -4.28,
-     "peers": 11.1,
-     "excess": -15.38
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W02",
-    "date": "2026-01-09",
-    "ret": 1.55,
-    "excess": -7.36
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-02",
-   "backfill": true,
-   "news": {
-    "2025-W51": {
      "status": "未查（回溯）"
     }
    },
@@ -2291,6 +2169,67 @@
    },
    "snapshots": [],
    "name": "IonQ, Inc."
+  },
+  "VRTX@2025-W51": {
+   "key": "VRTX@2025-W51",
+   "t": "VRTX",
+   "sec": "長壽",
+   "start": "2025-W51",
+   "start_date": "2025-12-19",
+   "weeks": [
+    "2025-W51"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "VRTX",
+    "sec": "長壽",
+    "rel": 8.38,
+    "peers": -0.8,
+    "rv": 2.64,
+    "clv": 0.183,
+    "ret": 0.92,
+    "peers_ret": -1.43
+   },
+   "perf": {
+    "1": {
+     "ret": 1.47,
+     "peers": 0.15,
+     "excess": 1.32
+    },
+    "2": {
+     "ret": -0.89,
+     "peers": -1.04,
+     "excess": 0.15
+    },
+    "4": {
+     "ret": -3.25,
+     "peers": 13.07,
+     "excess": -16.32
+    },
+    "8": {
+     "ret": 7.73,
+     "peers": 4.46,
+     "excess": 3.28
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W13",
+    "date": "2026-03-27",
+    "ret": -5.07,
+    "excess": 0.3
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-03",
+   "backfill": true,
+   "news": {
+    "2025-W51": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
   },
   "TWST@2026-W06": {
    "key": "TWST@2026-W06",
@@ -3337,67 +3276,6 @@
    "snapshots": [],
    "name": "Bentley Systems, Incorporated"
   },
-  "PANW@2025-W51": {
-   "key": "PANW@2025-W51",
-   "t": "PANW",
-   "sec": "資安",
-   "start": "2025-W51",
-   "start_date": "2025-12-19",
-   "weeks": [
-    "2025-W51"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "PANW",
-    "sec": "資安",
-    "rel": 2.34,
-    "peers": -0.27,
-    "rv": 1.82,
-    "clv": -0.279,
-    "ret": -2.51,
-    "peers_ret": -3.0
-   },
-   "perf": {
-    "1": {
-     "ret": 0.84,
-     "peers": 1.05,
-     "excess": -0.21
-    },
-    "2": {
-     "ret": -4.02,
-     "peers": -3.42,
-     "excess": -0.6
-    },
-    "4": {
-     "ret": 0.42,
-     "peers": -6.4,
-     "excess": 6.82
-    },
-    "8": {
-     "ret": -10.66,
-     "peers": -6.9,
-     "excess": -3.77
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W04",
-    "date": "2026-01-23",
-    "ret": -3.59,
-    "excess": 2.78
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-02",
-   "backfill": true,
-   "news": {
-    "2025-W51": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": "Palo Alto Networks, Inc."
-  },
   "PANW@2026-W47": {
    "key": "PANW@2026-W47",
    "t": "PANW",
@@ -3864,6 +3742,128 @@
     }
    ],
    "name": "Zscaler, Inc."
+  },
+  "EQIX@2025-W51": {
+   "key": "EQIX@2025-W51",
+   "t": "EQIX",
+   "sec": "資料中心",
+   "start": "2025-W51",
+   "start_date": "2025-12-19",
+   "weeks": [
+    "2025-W51"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "EQIX",
+    "sec": "資料中心",
+    "rel": 3.6,
+    "peers": -0.62,
+    "rv": 1.66,
+    "clv": 0.178,
+    "ret": 1.09,
+    "peers_ret": -3.09
+   },
+   "perf": {
+    "1": {
+     "ret": 0.63,
+     "peers": 2.83,
+     "excess": -2.2
+    },
+    "2": {
+     "ret": 0.74,
+     "peers": 2.87,
+     "excess": -2.13
+    },
+    "4": {
+     "ret": 5.7,
+     "peers": 8.29,
+     "excess": -2.59
+    },
+    "8": {
+     "ret": 26.06,
+     "peers": 16.58,
+     "excess": 9.48
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W04",
+    "date": "2026-01-23",
+    "ret": 4.32,
+    "excess": -1.08
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-03",
+   "backfill": true,
+   "news": {
+    "2025-W51": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": "Equinix, Inc."
+  },
+  "DLR@2025-W51": {
+   "key": "DLR@2025-W51",
+   "t": "DLR",
+   "sec": "資料中心",
+   "start": "2025-W51",
+   "start_date": "2025-12-19",
+   "weeks": [
+    "2025-W51"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "DLR",
+    "sec": "資料中心",
+    "rel": 2.79,
+    "peers": -0.21,
+    "rv": 1.67,
+    "clv": -0.127,
+    "ret": -1.59,
+    "peers_ret": -1.75
+   },
+   "perf": {
+    "1": {
+     "ret": 3.35,
+     "peers": 1.48,
+     "excess": 1.87
+    },
+    "2": {
+     "ret": 3.36,
+     "peers": 1.56,
+     "excess": 1.8
+    },
+    "4": {
+     "ret": 9.07,
+     "peers": 6.61,
+     "excess": 2.47
+    },
+    "8": {
+     "ret": 20.65,
+     "peers": 19.28,
+     "excess": 1.37
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W20",
+    "date": "2026-05-15",
+    "ret": 26.54,
+    "excess": 5.86
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-03",
+   "backfill": true,
+   "news": {
+    "2025-W51": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
   },
   "DLR@2026-W25": {
    "key": "DLR@2026-W25",
