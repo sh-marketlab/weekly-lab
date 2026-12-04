@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T05:00:44+00:00",
-  "iso_week": "2026-W48",
-  "stage": "fri",
-  "as_of": "2026-11-27",
-  "as_of_label": "2026-W48 週五收盤",
+  "generated_at": "2026-12-04T13:29:55+00:00",
+  "iso_week": "2026-W49",
+  "stage": "thu",
+  "as_of": "2026-12-03",
+  "as_of_label": "2026-W49 週四收盤",
   "macro": [
     {
       "id": 1,
@@ -11,14 +11,14 @@
       "axis": "liquidity",
       "unit": "百萬美元",
       "freq": "weekly",
-      "curr": 6732044.0,
-      "prev": 6741452.0,
-      "curr_date": "2026-11-25",
-      "prev_date": "2026-11-18",
-      "delta": -9408.0,
-      "delta_pct": -0.0013955450546855484,
+      "curr": 6737773.0,
+      "prev": 6732044.0,
+      "curr_date": "2026-12-02",
+      "prev_date": "2026-11-25",
+      "delta": 5729.0,
+      "delta_pct": 0.0008510045388889318,
       "up_bias": "loosen",
-      "verdict": "減少（縮表/抽水）",
+      "verdict": "增加（擴表/放水）",
       "note": "是否在秘密縮表/擴表",
       "source": "FRED:WALCL",
       "stale": false,
@@ -30,12 +30,12 @@
       "axis": "liquidity",
       "unit": "百萬美元",
       "freq": "weekly",
-      "curr": 923563.0,
-      "prev": 892310.0,
-      "curr_date": "2026-11-25",
-      "prev_date": "2026-11-18",
-      "delta": 31253.0,
-      "delta_pct": 0.035024823211664106,
+      "curr": 944665.0,
+      "prev": 923563.0,
+      "curr_date": "2026-12-02",
+      "prev_date": "2026-11-25",
+      "delta": 21102.0,
+      "delta_pct": 0.02284846837736029,
       "up_bias": "tighten",
       "verdict": "增加（抽水）",
       "note": "政府在回收/放出市場資金",
@@ -49,14 +49,14 @@
       "axis": "liquidity",
       "unit": "十億美元",
       "freq": "daily",
-      "curr": 0.35,
-      "prev": 0.401,
-      "curr_date": "2026-11-27",
-      "prev_date": "2026-11-20",
-      "delta": -0.051000000000000045,
-      "delta_pct": -0.12718204488778065,
+      "curr": 0.94,
+      "prev": 0.3,
+      "curr_date": "2026-12-03",
+      "prev_date": "2026-11-25",
+      "delta": 0.6399999999999999,
+      "delta_pct": 2.1333333333333333,
       "up_bias": "tighten",
-      "verdict": "減少（放水）",
+      "verdict": "增加（抽水）",
       "note": "貨幣市場資金是否在釋放（注意：單位是十億，且不參與",
       "source": "FRED:RRPONTSYD",
       "stale": false,
@@ -68,12 +68,12 @@
       "axis": "liquidity",
       "unit": "百萬美元",
       "freq": "weekly",
-      "curr": 5481353.0,
-      "prev": 5532099.0,
-      "curr_date": "2026-11-25",
-      "prev_date": "2026-11-18",
-      "delta": -50746.0,
-      "delta_pct": -0.009173010099783102,
+      "curr": 5458969.0,
+      "prev": 5481353.0,
+      "curr_date": "2026-12-02",
+      "prev_date": "2026-11-25",
+      "delta": -22384.0,
+      "delta_pct": -0.004083663285323897,
       "up_bias": "loosen",
       "verdict": "下降",
       "note": "真正的市場總血量 = WALCL − WDTGAL − WLRRAL（三條都是週三、都是百萬）",
@@ -87,14 +87,14 @@
       "axis": "credit",
       "unit": "%",
       "freq": "daily",
-      "curr": 3.77,
-      "prev": 3.76,
-      "curr_date": "2026-11-26",
-      "prev_date": "2026-11-20",
-      "delta": 0.010000000000000231,
-      "delta_pct": 0.002659574468085168,
+      "curr": 3.48,
+      "prev": 3.77,
+      "curr_date": "2026-12-02",
+      "prev_date": "2026-11-26",
+      "delta": -0.29000000000000004,
+      "delta_pct": -0.07692307692307693,
       "up_bias": "risk_off",
-      "verdict": "擴大（風險升）",
+      "verdict": "收窄（安全）",
       "note": "Smart Money 看到的真實企業違約率",
       "source": "FRED:BAMLH0A0HYM2",
       "stale": false,
@@ -106,14 +106,14 @@
       "axis": "funding",
       "unit": "%",
       "freq": "daily",
-      "curr": 3.95,
-      "prev": 3.92,
-      "curr_date": "2026-11-25",
-      "prev_date": "2026-11-20",
-      "delta": 0.03000000000000025,
-      "delta_pct": 0.00765306122448986,
+      "curr": 3.93,
+      "prev": 3.95,
+      "curr_date": "2026-12-03",
+      "prev_date": "2026-11-25",
+      "delta": -0.020000000000000018,
+      "delta_pct": -0.005063291139240511,
       "up_bias": "tighten",
-      "verdict": "上升（緊縮）",
+      "verdict": "下降（寬鬆）",
       "note": "隔夜融資市場的實際資金成本",
       "source": "FRED:SOFR",
       "stale": false,
@@ -125,14 +125,14 @@
       "axis": "rates",
       "unit": "%",
       "freq": "daily",
-      "curr": 4.61,
-      "prev": 4.63,
-      "curr_date": "2026-11-25",
-      "prev_date": "2026-11-20",
-      "delta": -0.019999999999999574,
-      "delta_pct": -0.004319654427645697,
+      "curr": 4.86,
+      "prev": 4.61,
+      "curr_date": "2026-12-02",
+      "prev_date": "2026-11-25",
+      "delta": 0.25,
+      "delta_pct": 0.054229934924078085,
       "up_bias": "tighten",
-      "verdict": "下降（寬鬆）",
+      "verdict": "上升（緊縮）",
       "note": "市場對 Fed 近期利率路徑的真實定價",
       "source": "FRED:DGS2",
       "stale": false,
@@ -144,12 +144,12 @@
       "axis": "fx",
       "unit": "index",
       "freq": "daily",
-      "curr": 104.01399993896484,
-      "prev": 103.80999755859375,
-      "curr_date": "2026-11-27",
-      "prev_date": "2026-11-20",
-      "delta": 0.20400238037109375,
-      "delta_pct": 0.0019651515766190837,
+      "curr": 105.04000091552734,
+      "prev": 103.66999816894531,
+      "curr_date": "2026-12-03",
+      "prev_date": "2026-11-25",
+      "delta": 1.3700027465820312,
+      "delta_pct": 0.013215035890609479,
       "up_bias": "tighten",
       "verdict": "上升（全球抽水/資金回流）",
       "note": "全球美元流動性總閥門",
@@ -163,12 +163,12 @@
       "axis": "rates",
       "unit": "%",
       "freq": "daily",
-      "curr": 0.25,
-      "prev": 0.29,
-      "curr_date": "2026-11-27",
-      "prev_date": "2026-11-20",
-      "delta": -0.03999999999999998,
-      "delta_pct": -0.13793103448275856,
+      "curr": 0.22,
+      "prev": 0.24,
+      "curr_date": "2026-12-03",
+      "prev_date": "2026-11-25",
+      "delta": -0.01999999999999999,
+      "delta_pct": -0.0833333333333333,
       "up_bias": "expand",
       "verdict": "縮小/平坦化",
       "note": "衰退預警與長短期資金成本結構",
@@ -201,12 +201,12 @@
       "axis": "sentiment",
       "unit": "index",
       "freq": "daily",
-      "curr": 24.8857142857143,
-      "prev": 18.5873840445269,
-      "curr_date": "2026-11-27",
-      "prev_date": "2026-11-20",
-      "delta": 6.298330241187401,
-      "delta_pct": 0.33884973948455965,
+      "curr": 44.8571428571429,
+      "prev": 21.3428571428571,
+      "curr_date": "2026-12-03",
+      "prev_date": "2026-11-26",
+      "delta": 23.514285714285798,
+      "delta_pct": 1.101740294511385,
       "up_bias": "risk_on",
       "verdict": "上升（貪婪/過熱）",
       "note": "市場情緒擺盪",
@@ -220,12 +220,12 @@
       "axis": "sentiment",
       "unit": "index",
       "freq": "daily",
-      "curr": 26.8,
-      "prev": 35.89,
-      "curr_date": "2026-11-26",
-      "prev_date": "2026-11-20",
-      "delta": -9.09,
-      "delta_pct": -0.25327389244915016,
+      "curr": 18.38,
+      "prev": 26.8,
+      "curr_date": "2026-12-02",
+      "prev_date": "2026-11-26",
+      "delta": -8.420000000000002,
+      "delta_pct": -0.314179104477612,
       "up_bias": "risk_off",
       "verdict": "下降（情緒穩定）",
       "note": "股市選擇權隱含波動度",
@@ -239,12 +239,12 @@
       "axis": "sentiment",
       "unit": "index",
       "freq": "daily",
-      "curr": 95.29519653320312,
-      "prev": 106.30999755859375,
-      "curr_date": "2026-11-27",
-      "prev_date": "2026-11-20",
-      "delta": -11.014801025390625,
-      "delta_pct": -0.10361020861955823,
+      "curr": 92.72000122070312,
+      "prev": 97.54000091552734,
+      "curr_date": "2026-12-03",
+      "prev_date": "2026-11-25",
+      "delta": -4.819999694824219,
+      "delta_pct": -0.04941562076668922,
       "up_bias": "risk_off",
       "verdict": "下降（債市穩定）",
       "note": "美債波動度，金融體系底層資產穩定度",
@@ -277,12 +277,12 @@
       "axis": "macro",
       "unit": "人",
       "freq": "weekly",
-      "curr": 189000.0,
-      "prev": 202000.0,
-      "curr_date": "2026-11-21",
-      "prev_date": "2026-11-14",
-      "delta": -13000.0,
-      "delta_pct": -0.06435643564356436,
+      "curr": 181000.0,
+      "prev": 191000.0,
+      "curr_date": "2026-11-28",
+      "prev_date": "2026-11-21",
+      "delta": -10000.0,
+      "delta_pct": -0.05235602094240838,
       "up_bias": "contract",
       "verdict": "下降（勞動市場強勁）",
       "note": "就業彈性與消費端衰退指標",
@@ -334,12 +334,12 @@
       "axis": "liquidity",
       "unit": "百萬美元",
       "freq": "weekly",
-      "curr": 2928659.0,
-      "prev": 3001790.0,
-      "curr_date": "2026-11-25",
-      "prev_date": "2026-11-18",
-      "delta": -73131.0,
-      "delta_pct": -0.02436246372997445,
+      "curr": 2911233.0,
+      "prev": 2928659.0,
+      "curr_date": "2026-12-02",
+      "prev_date": "2026-11-25",
+      "delta": -17426.0,
+      "delta_pct": -0.005950163539012223,
       "up_bias": "loosen",
       "verdict": "減少（血量真的變少）",
       "note": "直接觀測值，用來交叉檢核第 4 項的近似公式",
@@ -354,30 +354,30 @@
       "unit": "十億美元",
       "freq": "weekly",
       "curr": 7978.93,
-      "prev": 7976.44,
+      "prev": 7978.93,
       "curr_date": "2026-11-24",
-      "prev_date": "2026-11-18",
-      "delta": 2.490000000000691,
-      "delta_pct": 0.00031216933870256545,
+      "prev_date": "2026-11-24",
+      "delta": 0.0,
+      "delta_pct": 0.0,
       "up_bias": "risk_off",
-      "verdict": "增加（資金停泊現金／T-bill）",
+      "verdict": null,
       "note": "與 RRP、淨流動性一起看；機構型大減＝資金流回風險資產",
       "source": "liquidity-dashboard（ICI 手動）",
       "stale": false,
       "manual_url": "https://www.ici.org/research/stats/mmf",
-      "sub": "零售 3,111.63（-0.74）｜機構 4,867.31（+3.24）"
+      "sub": "零售 3,111.63（+0.00）｜機構 4,867.31（+0.00）"
     }
   ],
   "blood": {
-    "net": -50746.0,
+    "net": -22384.0,
     "components": {
-      "fed_assets": -9408.0,
-      "tga": 31253.0,
-      "on_rrp": 10085.0
+      "fed_assets": 5729.0,
+      "tga": 21102.0,
+      "on_rrp": 7011.0
     },
     "dates": {
-      "curr": "2026-11-25",
-      "prev": "2026-11-18"
+      "curr": "2026-12-02",
+      "prev": "2026-11-25"
     },
     "reading": "抽血（回收）"
   },
@@ -389,18 +389,18 @@
         "GC=F"
       ],
       "is_basket": false,
-      "chg_w": -0.004613,
+      "chg_w": 0.066491,
       "members_ok": 1,
       "members_total": 1,
-      "base": 131009642496.0,
+      "base": 121222176768.0,
       "base_kind": "ETF 資產",
       "base_of": "GLD",
       "base_parts": {
-        "GLD": 131009642496.0
+        "GLD": 121222176768.0
       },
-      "value_delta": -607148255.7377664,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 7557666924.035071,
+      "net_flow": -15936854918.417526,
+      "flow_note": null,
       "note": null
     },
     {
@@ -410,18 +410,18 @@
         "SI=F"
       ],
       "is_basket": false,
-      "chg_w": -0.0139,
+      "chg_w": 0.146659,
       "members_ok": 1,
       "members_total": 1,
-      "base": 25189588992.0,
+      "base": 21983102976.0,
       "base_kind": "ETF 資產",
       "base_of": "SLV",
       "base_parts": {
-        "SLV": 25189588992.0
+        "SLV": 21983102976.0
       },
-      "value_delta": -355070770.70155156,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 2811664059.983992,
+      "net_flow": -6214299803.368519,
+      "flow_note": null,
       "note": null
     },
     {
@@ -431,18 +431,18 @@
         "HG=F"
       ],
       "is_basket": false,
-      "chg_w": -0.004356,
+      "chg_w": 0.05354,
       "members_ok": 1,
       "members_total": 1,
-      "base": 663276992.0,
+      "base": 485560736.0,
       "base_kind": "ETF 資產",
       "base_of": "CPER",
       "base_parts": {
-        "CPER": 663276992.0
+        "CPER": 485560736.0
       },
-      "value_delta": -2901875.145284861,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 24675780.516582187,
+      "net_flow": -203219063.83776116,
+      "flow_note": null,
       "note": "銅博士，工業活力領先指標"
     },
     {
@@ -452,18 +452,18 @@
         "PA=F"
       ],
       "is_basket": false,
-      "chg_w": -0.028035,
+      "chg_w": 0.13416,
       "members_ok": 1,
       "members_total": 1,
-      "base": 504621184.0,
+      "base": 475943776.0,
       "base_kind": "ETF 資產",
       "base_of": "PALL",
       "base_parts": {
-        "PALL": 504621184.0
+        "PALL": 475943776.0
       },
-      "value_delta": -14555107.327362612,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 56299478.89906186,
+      "net_flow": -78496703.60198271,
+      "flow_note": null,
       "note": null
     },
     {
@@ -473,18 +473,18 @@
         "PL=F"
       ],
       "is_basket": false,
-      "chg_w": -0.02612,
+      "chg_w": 0.091348,
       "members_ok": 1,
       "members_total": 1,
-      "base": 1678477312.0,
+      "base": 1505150592.0,
       "base_kind": "ETF 資產",
       "base_of": "PPLT",
       "base_parts": {
-        "PPLT": 1678477312.0
+        "PPLT": 1505150592.0
       },
-      "value_delta": -45017689.43754878,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 125984100.6516858,
+      "net_flow": -288032339.7507596,
+      "flow_note": null,
       "note": null
     },
     {
@@ -494,18 +494,18 @@
         "^GSPC"
       ],
       "is_basket": false,
-      "chg_w": 0.016954,
+      "chg_w": 0.031074,
       "members_ok": 1,
       "members_total": 1,
-      "base": 796865200128.0,
+      "base": 783604776960.0,
       "base_kind": "ETF 資產",
       "base_of": "SPY",
       "base_parts": {
-        "SPY": 796865200128.0
+        "SPY": 783604776960.0
       },
-      "value_delta": 13284821735.27034,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 23615894532.550564,
+      "net_flow": -38254861329.010376,
+      "flow_note": null,
       "note": null
     },
     {
@@ -515,18 +515,18 @@
         "^NDX"
       ],
       "is_basket": false,
-      "chg_w": 0.007894,
+      "chg_w": 0.060049,
       "members_ok": 1,
       "members_total": 1,
-      "base": 463833595904.0,
+      "base": 462439645184.0,
       "base_kind": "ETF 資產",
       "base_of": "QQQ",
       "base_parts": {
-        "QQQ": 463833595904.0
+        "QQQ": 462439645184.0
       },
-      "value_delta": 3632824886.4128327,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 26195994952.737103,
+      "net_flow": -29366044668.911926,
+      "flow_note": null,
       "note": null
     },
     {
@@ -536,18 +536,18 @@
         "^RUT"
       ],
       "is_basket": false,
-      "chg_w": 0.03585,
+      "chg_w": 0.027603,
       "members_ok": 1,
       "members_total": 1,
-      "base": 75491909632.0,
+      "base": 76071895040.0,
       "base_kind": "ETF 資產",
       "base_of": "IWM",
       "base_parts": {
-        "IWM": 75491909632.0
+        "IWM": 76071895040.0
       },
-      "value_delta": 2612718984.7055078,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 2043408318.9608438,
+      "net_flow": -1621287719.547348,
+      "flow_note": null,
       "note": null
     },
     {
@@ -557,18 +557,18 @@
         "^DJI"
       ],
       "is_basket": false,
-      "chg_w": 0.034174,
+      "chg_w": 0.019407,
       "members_ok": 1,
       "members_total": 1,
-      "base": 45135511552.0,
+      "base": 44444381184.0,
       "base_kind": "ETF 資產",
       "base_of": "DIA",
       "base_parts": {
-        "DIA": 45135511552.0
+        "DIA": 44444381184.0
       },
-      "value_delta": 1491490766.3295038,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 846111617.4775022,
+      "net_flow": -1632974988.5206985,
+      "flow_note": null,
       "note": null
     },
     {
@@ -578,18 +578,18 @@
         "^STOXX50E"
       ],
       "is_basket": false,
-      "chg_w": 0.024781,
+      "chg_w": 0.034294,
       "members_ok": 1,
       "members_total": 1,
-      "base": 4110558208.0,
+      "base": 3910483200.0,
       "base_kind": "ETF 資產",
       "base_of": "FEZ",
       "base_parts": {
-        "FEZ": 4110558208.0
+        "FEZ": 3910483200.0
       },
-      "value_delta": 99400499.18221357,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 129659565.71419731,
+      "net_flow": -288452890.2690487,
+      "flow_note": null,
       "note": null
     },
     {
@@ -599,18 +599,18 @@
         "^GDAXI"
       ],
       "is_basket": false,
-      "chg_w": 0.025742,
+      "chg_w": 0.023682,
       "members_ok": 1,
       "members_total": 1,
-      "base": 1570313472.0,
+      "base": 2098679808.0,
       "base_kind": "ETF 資產",
       "base_of": "EWG",
       "base_parts": {
-        "EWG": 1570313472.0
+        "EWG": 2098679808.0
       },
-      "value_delta": 39408554.38913879,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 48551146.950963296,
+      "net_flow": 509952083.8857646,
+      "flow_note": null,
       "note": null
     },
     {
@@ -620,18 +620,18 @@
         "^N225"
       ],
       "is_basket": false,
-      "chg_w": -0.012333,
+      "chg_w": 0.071492,
       "members_ok": 1,
       "members_total": 1,
-      "base": 23398279168.0,
+      "base": 23281797120.0,
       "base_kind": "ETF 資產",
       "base_of": "EWJ",
       "base_parts": {
-        "EWJ": 23398279168.0
+        "EWJ": 23281797120.0
       },
-      "value_delta": -292174363.4027906,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 1553406128.746682,
+      "net_flow": -1355451836.2114983,
+      "flow_note": null,
       "note": null
     },
     {
@@ -641,18 +641,18 @@
         "ZB=F"
       ],
       "is_basket": false,
-      "chg_w": 0.006175,
+      "chg_w": -0.022727,
       "members_ok": 1,
       "members_total": 1,
-      "base": 47518568448.0,
+      "base": 49064390656.0,
       "base_kind": "ETF 資產",
       "base_of": "TLT",
       "base_parts": {
-        "TLT": 47518568448.0
+        "TLT": 49064390656.0
       },
-      "value_delta": 291626367.3480259,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -1141018330.0253992,
+      "net_flow": 2915213965.330208,
+      "flow_note": null,
       "note": null
     },
     {
@@ -662,18 +662,18 @@
         "ZN=F"
       ],
       "is_basket": false,
-      "chg_w": 0.006198,
+      "chg_w": -0.014431,
       "members_ok": 1,
       "members_total": 1,
-      "base": 43529359360.0,
+      "base": 45579825152.0,
       "base_kind": "ETF 資產",
       "base_of": "IEF",
       "base_parts": {
-        "IEF": 43529359360.0
+        "IEF": 45579825152.0
       },
-      "value_delta": 268133080.48046216,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -667393614.0123239,
+      "net_flow": 2840102467.5853424,
+      "flow_note": null,
       "note": null
     },
     {
@@ -683,18 +683,18 @@
         "ZF=F"
       ],
       "is_basket": false,
-      "chg_w": 0.004119,
+      "chg_w": -0.010027,
       "members_ok": 1,
       "members_total": 1,
-      "base": 17084169216.0,
+      "base": 17394251776.0,
       "base_kind": "ETF 資產",
       "base_of": "IEI",
       "base_parts": {
-        "IEI": 17084169216.0
+        "IEI": 17394251776.0
       },
-      "value_delta": 70081029.24125926,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -176178706.4475011,
+      "net_flow": 532089436.5160599,
+      "flow_note": null,
       "note": null
     },
     {
@@ -704,18 +704,18 @@
         "ZT=F"
       ],
       "is_basket": false,
-      "chg_w": 0.000651,
+      "chg_w": -0.003668,
       "members_ok": 1,
       "members_total": 1,
-      "base": 27439355904.0,
+      "base": 27037310976.0,
       "base_kind": "ETF 資產",
       "base_of": "SHY",
       "base_parts": {
-        "SHY": 27439355904.0
+        "SHY": 27037310976.0
       },
-      "value_delta": 17851399.43247346,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -99537961.90423271,
+      "net_flow": -220549614.17813873,
+      "flow_note": null,
       "note": null
     },
     {
@@ -729,21 +729,21 @@
         "SBAC"
       ],
       "is_basket": true,
-      "chg_w": 0.004733,
+      "chg_w": 0.007537,
       "members_ok": 5,
       "members_total": 5,
-      "base": 300870430260.9804,
+      "base": 303120736866.6956,
       "base_kind": "成分股市值和",
       "base_of": "5/5 檔",
       "base_parts": {
-        "AMT": 85763790829.44427,
-        "CCI": 35825514815.33446,
-        "EQIX": 97490624265.3186,
-        "DLR": 63240956154.91077,
-        "SBAC": 18549544195.97229
+        "AMT": 84302938461.78238,
+        "CCI": 35229843747.66554,
+        "EQIX": 100655283933.49768,
+        "DLR": 64788307635.0,
+        "SBAC": 18144363088.75
       },
-      "value_delta": 1417311610.572381,
-      "net_flow": 6912964141.446804,
+      "value_delta": 2267530615.5151477,
+      "net_flow": 0.0,
       "flow_note": null,
       "note": null
     },
@@ -757,20 +757,20 @@
         "FR"
       ],
       "is_basket": true,
-      "chg_w": 0.032096,
+      "chg_w": -0.000123,
       "members_ok": 4,
       "members_total": 4,
-      "base": 224957649384.55124,
+      "base": 225145498262.42062,
       "base_kind": "成分股市值和",
       "base_of": "4/4 檔",
       "base_parts": {
-        "PLD": 120667622449.26453,
-        "PSA": 63190456732.60382,
-        "EXR": 33766694004.39505,
-        "FR": 7332876198.287849
+        "PLD": 121608635540.58838,
+        "PSA": 62585080080.477325,
+        "EXR": 33528753524.447525,
+        "FR": 7423029116.9073715
       },
-      "value_delta": 6995706518.237216,
-      "net_flow": 1417312865.6157303,
+      "value_delta": -27696302.931538317,
+      "net_flow": 0.0,
       "flow_note": null,
       "note": null
     },
@@ -784,20 +784,20 @@
         "DOC"
       ],
       "is_basket": true,
-      "chg_w": 0.042095,
+      "chg_w": 0.008187,
       "members_ok": 4,
       "members_total": 4,
-      "base": 258885929743.17072,
+      "base": 259596066671.14264,
       "base_kind": "成分股市值和",
       "base_of": "4/4 檔",
       "base_parts": {
-        "WELL": 183175048483.5097,
-        "VTR": 46848161863.40332,
-        "OHI": 14409882985.63385,
-        "DOC": 14452836410.62384
+        "WELL": 183945341078.45935,
+        "VTR": 47006809477.23389,
+        "OHI": 14473792537.929535,
+        "DOC": 14170123577.519867
       },
-      "value_delta": 10457590922.649826,
-      "net_flow": 2473718647.265089,
+      "value_delta": 2108054356.817381,
+      "net_flow": 3.62396240234375e-05,
       "flow_note": null,
       "note": null
     },
@@ -811,20 +811,20 @@
         "INVH"
       ],
       "is_basket": true,
-      "chg_w": 0.051763,
+      "chg_w": -0.005703,
       "members_ok": 2,
       "members_total": 4,
-      "base": 79824791236.91893,
+      "base": 79643014816.12857,
       "base_kind": "成分股市值和",
       "base_of": "4/4 檔",
       "base_parts": {
         "AVB": 26283393069.78,
-        "EQR": 23867451450.15164,
-        "MAA": 13628042112.601768,
-        "INVH": 16045904604.38552
+        "EQR": 23868961019.728024,
+        "MAA": 13617603148.391594,
+        "INVH": 15873057578.228958
       },
-      "value_delta": 3928613831.0595016,
-      "net_flow": -27216255.943357468,
+      "value_delta": -456809296.91669714,
+      "net_flow": 0.0,
       "flow_note": null,
       "note": null
     },
@@ -838,20 +838,20 @@
         "REG"
       ],
       "is_basket": true,
-      "chg_w": 0.036195,
+      "chg_w": -0.014166,
       "members_ok": 4,
       "members_total": 4,
-      "base": 164586255250.2912,
+      "base": 161643251372.8826,
       "base_kind": "成分股市值和",
       "base_of": "4/4 檔",
       "base_parts": {
-        "SPG": 75867567919.71138,
-        "O": 57544829778.26303,
-        "KIM": 17296639365.018127,
-        "REG": 13877218187.298645
+        "SPG": 74342280278.91783,
+        "O": 56679422609.693665,
+        "KIM": 16878010821.517706,
+        "REG": 13743537662.753387
       },
-      "value_delta": 5749110455.83533,
-      "net_flow": -21699693.998735428,
+      "value_delta": -2322742265.8868074,
+      "net_flow": 0.0,
       "flow_note": null,
       "note": null
     },
@@ -865,20 +865,20 @@
         "APLE"
       ],
       "is_basket": true,
-      "chg_w": 0.025671,
+      "chg_w": 0.037342,
       "members_ok": 4,
       "members_total": 4,
-      "base": 34538644371.89399,
+      "base": 35395846103.96982,
       "base_kind": "成分股市值和",
       "base_of": "4/4 檔",
       "base_parts": {
-        "HST": 17176862290.316963,
-        "PK": 3227251638.12175,
-        "RHP": 9466781537.976074,
-        "APLE": 4667748905.479202
+        "HST": 17581104472.03348,
+        "PK": 3409125668.954071,
+        "RHP": 9659953210.91626,
+        "APLE": 4745662752.066002
       },
-      "value_delta": 864450237.6209239,
-      "net_flow": 335680880.99447155,
+      "value_delta": 1274171570.431392,
+      "net_flow": 0.0,
       "flow_note": null,
       "note": null
     },
@@ -892,20 +892,20 @@
         "KRC"
       ],
       "is_basket": true,
-      "chg_w": 0.041996,
+      "chg_w": -0.011609,
       "members_ok": 4,
       "members_total": 4,
-      "base": 24498582565.109306,
+      "base": 24164078021.89113,
       "base_kind": "成分股市值和",
       "base_of": "4/4 檔",
       "base_parts": {
-        "BXP": 10259979738.17566,
-        "VNO": 6620039199.949654,
-        "SLG": 3464006433.6452484,
-        "KRC": 4154557193.338745
+        "BXP": 10103460812.56659,
+        "VNO": 6657439979.050346,
+        "SLG": 3407963669.947624,
+        "KRC": 3995213560.3265686
       },
-      "value_delta": 987376605.4805685,
-      "net_flow": 479384571.85698986,
+      "value_delta": -283815597.02196205,
+      "net_flow": -9.5367431640625e-07,
       "flow_note": null,
       "note": null
     },
@@ -916,7 +916,7 @@
         "BTC-USD"
       ],
       "is_basket": false,
-      "chg_w": 0.006667,
+      "chg_w": -0.110593,
       "members_ok": 1,
       "members_total": 1,
       "base": null,
@@ -937,7 +937,7 @@
         "ETH-USD"
       ],
       "is_basket": false,
-      "chg_w": 0.003292,
+      "chg_w": -0.021286,
       "members_ok": 1,
       "members_total": 1,
       "base": null,
@@ -958,18 +958,18 @@
         "DX-Y.NYB"
       ],
       "is_basket": false,
-      "chg_w": 0.001097,
+      "chg_w": 0.013215,
       "members_ok": 1,
       "members_total": 1,
-      "base": 481364192.0,
+      "base": 486067616.0,
       "base_kind": "ETF 資產",
       "base_of": "UUP",
       "base_parts": {
-        "UUP": 481364192.0
+        "UUP": 486067616.0
       },
-      "value_delta": 527477.8753946921,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 6339605.6566868825,
+      "net_flow": -2451998.257656634,
+      "flow_note": null,
       "note": "方向相反，正值代表美元升"
     },
     {
@@ -979,18 +979,18 @@
         "6E=F"
       ],
       "is_basket": false,
-      "chg_w": -0.003687,
+      "chg_w": -0.015242,
       "members_ok": 1,
       "members_total": 1,
-      "base": 329880704.0,
+      "base": 326481152.0,
       "base_kind": "ETF 資產",
       "base_of": "FXE",
       "base_parts": {
-        "FXE": 329880704.0
+        "FXE": 326481152.0
       },
-      "value_delta": -1220771.1388368916,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -5053247.314349312,
+      "net_flow": 1904301.383735001,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1000,18 +1000,18 @@
         "6J=F"
       ],
       "is_basket": false,
-      "chg_w": 0.000717,
+      "chg_w": -0.010648,
       "members_ok": 1,
       "members_total": 1,
-      "base": 442482368.0,
+      "base": 381598752.0,
       "base_kind": "ETF 資產",
       "base_of": "FXY",
       "base_parts": {
-        "FXY": 442482368.0
+        "FXY": 381598752.0
       },
-      "value_delta": 317032.54552086146,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -4106994.791839507,
+      "net_flow": -56424208.543607414,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1021,18 +1021,18 @@
         "6B=F"
       ],
       "is_basket": false,
-      "chg_w": -0.000153,
+      "chg_w": -0.01143,
       "members_ok": 1,
       "members_total": 1,
-      "base": 103126928.0,
+      "base": 100323248.0,
       "base_kind": "ETF 資產",
       "base_of": "FXB",
       "base_parts": {
-        "FXB": 103126928.0
+        "FXB": 100323248.0
       },
-      "value_delta": -15780.834451671106,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -1159952.9872846636,
+      "net_flow": -1536962.7480320334,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1042,18 +1042,18 @@
         "6C=F"
       ],
       "is_basket": false,
-      "chg_w": 0.005871,
+      "chg_w": -0.004542,
       "members_ok": 1,
       "members_total": 1,
-      "base": 66522912.0,
+      "base": 61675068.0,
       "base_kind": "ETF 資產",
       "base_of": "FXC",
       "base_parts": {
-        "FXC": 66522912.0
+        "FXC": 61675068.0
       },
-      "value_delta": 388276.4453414007,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -281406.30629921105,
+      "net_flow": -4596235.151640601,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1063,18 +1063,18 @@
         "6S=F"
       ],
       "is_basket": false,
-      "chg_w": 0.008545,
+      "chg_w": -0.025779,
       "members_ok": 1,
       "members_total": 1,
-      "base": 368998528.0,
+      "base": 355067648.0,
       "base_kind": "ETF 資產",
       "base_of": "FXF",
       "base_parts": {
-        "FXF": 368998528.0
+        "FXF": 355067648.0
       },
-      "value_delta": 3126377.525802022,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -9395495.3730129,
+      "net_flow": -4418441.797651291,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1084,7 +1084,7 @@
         "6N=F"
       ],
       "is_basket": false,
-      "chg_w": -0.005187,
+      "chg_w": -0.017753,
       "members_ok": 1,
       "members_total": 1,
       "base": null,
@@ -1103,18 +1103,18 @@
         "6A=F"
       ],
       "is_basket": false,
-      "chg_w": -0.002252,
+      "chg_w": -7.5e-05,
       "members_ok": 1,
       "members_total": 1,
-      "base": 97626488.0,
+      "base": 85247080.0,
       "base_kind": "ETF 資產",
       "base_of": "FXA",
       "base_parts": {
-        "FXA": 97626488.0
+        "FXA": 85247080.0
       },
-      "value_delta": -220351.08161178976,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -6394.010550791309,
+      "net_flow": -12230770.670699745,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1124,18 +1124,18 @@
         "CL=F"
       ],
       "is_basket": false,
-      "chg_w": -0.001562,
+      "chg_w": 0.008126,
       "members_ok": 1,
       "members_total": 1,
-      "base": 1946440704.0,
+      "base": 1922691840.0,
       "base_kind": "ETF 資產",
       "base_of": "USO",
       "base_parts": {
-        "USO": 1946440704.0
+        "USO": 1922691840.0
       },
-      "value_delta": -3045096.820882218,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 15497858.29533213,
+      "net_flow": -27783853.90977454,
+      "flow_note": null,
       "note": "北美供需與美國本土經濟熱度"
     },
     {
@@ -1145,18 +1145,18 @@
         "BZ=F"
       ],
       "is_basket": false,
-      "chg_w": -0.012394,
+      "chg_w": -0.017651,
       "members_ok": 1,
       "members_total": 1,
-      "base": 946393216.0,
+      "base": 668907136.0,
       "base_kind": "ETF 資產",
       "base_of": "BNO",
       "base_parts": {
-        "BNO": 946393216.0
+        "BNO": 668907136.0
       },
-      "value_delta": -11876798.56046237,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -12019027.715746643,
+      "net_flow": -298517034.95308125,
+      "flow_note": null,
       "note": "全球需求、地緣風險與 OPEC+ 政策"
     },
     {
@@ -1166,18 +1166,18 @@
         "NG=F"
       ],
       "is_basket": false,
-      "chg_w": 0.068237,
+      "chg_w": 0.119302,
       "members_ok": 1,
       "members_total": 1,
-      "base": 503256320.0,
+      "base": 455838144.0,
       "base_kind": "ETF 資產",
       "base_of": "UNG",
       "base_parts": {
-        "UNG": 503256320.0
+        "UNG": 455838144.0
       },
-      "value_delta": 32147081.132595103,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 48585995.786202475,
+      "net_flow": -47906785.543013096,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1187,7 +1187,7 @@
         "HO=F"
       ],
       "is_basket": false,
-      "chg_w": -0.069899,
+      "chg_w": -0.030358,
       "members_ok": 1,
       "members_total": 1,
       "base": null,
@@ -1206,18 +1206,18 @@
         "RB=F"
       ],
       "is_basket": false,
-      "chg_w": -0.020881,
+      "chg_w": 0.028866,
       "members_ok": 1,
       "members_total": 1,
-      "base": 160653120.0,
+      "base": 130361912.0,
       "base_kind": "ETF 資產",
       "base_of": "UGA",
       "base_parts": {
-        "UGA": 160653120.0
+        "UGA": 130361912.0
       },
-      "value_delta": -3426139.0073321015,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 3657450.972033287,
+      "net_flow": -36636324.06246567,
+      "flow_note": null,
       "note": "終端出行與零售通膨"
     },
     {
@@ -1227,18 +1227,18 @@
         "ZS=F"
       ],
       "is_basket": false,
-      "chg_w": 0.048654,
+      "chg_w": 0.014469,
       "members_ok": 1,
       "members_total": 1,
-      "base": 39214584.0,
+      "base": 37624828.0,
       "base_kind": "ETF 資產",
       "base_of": "SOYB",
       "base_parts": {
-        "SOYB": 39214584.0
+        "SOYB": 37624828.0
       },
-      "value_delta": 1819424.1093210918,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 536629.1491726213,
+      "net_flow": -2057676.5199088827,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1248,18 +1248,18 @@
         "ZC=F"
       ],
       "is_basket": false,
-      "chg_w": 0.05467,
+      "chg_w": 0.023309,
       "members_ok": 1,
       "members_total": 1,
-      "base": 107166760.0,
+      "base": 134731216.0,
       "base_kind": "ETF 資產",
       "base_of": "CORN",
       "base_parts": {
-        "CORN": 107166760.0
+        "CORN": 134731216.0
       },
-      "value_delta": 5555108.962234633,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": 3068916.5381561187,
+      "net_flow": 25510737.99570258,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1269,18 +1269,18 @@
         "ZW=F"
       ],
       "is_basket": false,
-      "chg_w": 0.022049,
+      "chg_w": -0.007073,
       "members_ok": 1,
       "members_total": 1,
-      "base": 234461744.0,
+      "base": 210746128.0,
       "base_kind": "ETF 資產",
       "base_of": "WEAT",
       "base_parts": {
-        "WEAT": 234461744.0
+        "WEAT": 210746128.0
       },
-      "value_delta": 5058120.494669042,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -1501225.531528501,
+      "net_flow": -25366771.89765075,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1290,18 +1290,18 @@
         "SB=F"
       ],
       "is_basket": false,
-      "chg_w": 0.093823,
+      "chg_w": -0.01036,
       "members_ok": 1,
       "members_total": 1,
-      "base": 58860232.0,
+      "base": 39208864.0,
       "base_kind": "ETF 資產",
       "base_of": "CANE",
       "base_parts": {
-        "CANE": 58860232.0
+        "CANE": 39208864.0
       },
-      "value_delta": 5048754.274627613,
-      "net_flow": null,
-      "flow_note": "來源規模未更新",
+      "value_delta": -410456.1568247039,
+      "net_flow": -19066489.45524536,
+      "flow_note": null,
       "note": null
     },
     {
@@ -1311,7 +1311,7 @@
         "KC=F"
       ],
       "is_basket": false,
-      "chg_w": -0.023046,
+      "chg_w": -0.001088,
       "members_ok": 1,
       "members_total": 1,
       "base": null,
@@ -1330,7 +1330,7 @@
         "CC=F"
       ],
       "is_basket": false,
-      "chg_w": 0.086115,
+      "chg_w": -0.010562,
       "members_ok": 1,
       "members_total": 1,
       "base": null,
@@ -1353,58 +1353,58 @@
         {
           "ticker": "MSFT",
           "tier": "leader",
-          "chg_w": -0.010937149955776104,
-          "mcap": 3660000030279.0947,
-          "value_delta": -40472624330.71638
+          "chg_w": -0.04657809822906722,
+          "mcap": 3468849628402.573,
+          "value_delta": -169465814067.71317
         },
         {
           "ticker": "AAPL",
           "tier": "leader",
-          "chg_w": 0.02671749754629782,
-          "mcap": 5210368658456.359,
-          "value_delta": 135585506412.71945
+          "chg_w": -0.02455138308796745,
+          "mcap": 5040487415397.4,
+          "value_delta": -126865665028.32054
         },
         {
           "ticker": "NVDA",
           "tier": "rank",
-          "chg_w": 0.030894710903010214,
-          "mcap": 3633882162643.4326,
-          "value_delta": 108903205810.54654
+          "chg_w": 0.008506391470204155,
+          "mcap": 3635813966857.91,
+          "value_delta": 30666793167.114006
         },
         {
           "ticker": "GOOGL",
           "tier": "rank",
-          "chg_w": 0.008435369185349817,
-          "mcap": 3380358134948.7305,
-          "value_delta": 28276049926.757515
+          "chg_w": 0.06814348200530107,
+          "mcap": 3586282634948.7305,
+          "value_delta": 228791159912.1097
         },
         {
           "ticker": "AMZN",
           "tier": "rank",
-          "chg_w": -0.01262773462975042,
-          "mcap": 2747834653522.1934,
-          "value_delta": -35142699494.50006
+          "chg_w": 0.05870804129405616,
+          "mcap": 2798223917627.0483,
+          "value_delta": 155168600689.25845
         },
         {
           "ticker": "META",
           "tier": "rank",
-          "chg_w": 0.054912704837646986,
-          "mcap": 1607773554654.2903,
-          "value_delta": 83691469680.51077
+          "chg_w": 0.02889044695598808,
+          "mcap": 1604066973633.3235,
+          "value_delta": 45040958396.2132
         },
         {
           "ticker": "TSLA",
           "tier": "rank",
-          "chg_w": 0.06834752300311031,
-          "mcap": 1581103178400.0,
-          "value_delta": 101151061362.70811
+          "chg_w": 0.1173777908080873,
+          "mcap": 1678973503744.1118,
+          "value_delta": 176372040249.9442
         }
       ],
-      "leader_avg": 0.00789,
-      "rank_avg": 0.029993,
-      "breadth_gap": -0.022102,
-      "avg": 0.023678,
-      "value_delta_total": 381991969368.026,
+      "leader_avg": -0.035565,
+      "rank_avg": 0.056325,
+      "breadth_gap": -0.09189,
+      "avg": 0.030071,
+      "value_delta_total": 339708073318.6059,
       "mcap_coverage": "7/7",
       "advance_decline": "5/7"
     },
@@ -1417,88 +1417,88 @@
         {
           "ticker": "AVGO",
           "tier": "leader",
-          "chg_w": -0.09897590700330228,
-          "mcap": 1490995534552.5454,
-          "value_delta": -163783229013.78015
+          "chg_w": 0.1436548671309661,
+          "mcap": 1642510499850.1663,
+          "value_delta": 206316288592.48486
         },
         {
           "ticker": "AMD",
           "tier": "leader",
-          "chg_w": -0.13215722638204974,
-          "mcap": 702641552503.826,
-          "value_delta": -106999979192.73145
+          "chg_w": 0.20786639940454532,
+          "mcap": 811693796844.3276,
+          "value_delta": 139687524259.4814
         },
         {
           "ticker": "QCOM",
           "tier": "rank",
-          "chg_w": 0.10653669743132244,
-          "mcap": 191818904571.5332,
-          "value_delta": 18468210449.21874
+          "chg_w": 0.0021937336010542374,
+          "mcap": 180862098693.84766,
+          "value_delta": 395894775.39062506
         },
         {
           "ticker": "TXN",
           "tier": "rank",
-          "chg_w": -0.013648272603619893,
-          "mcap": 257546169141.8114,
-          "value_delta": -3563698655.1886077
+          "chg_w": 0.09045487331348001,
+          "mcap": 269224152664.84912,
+          "value_delta": 22332548753.924564
         },
         {
           "ticker": "AMAT",
           "tier": "rank",
-          "chg_w": -0.04983325316687526,
-          "mcap": 255570127324.94815,
-          "value_delta": -13403848218.560585
+          "chg_w": 0.10572657198678881,
+          "mcap": 273060997531.22433,
+          "value_delta": 26109351030.965626
         },
         {
           "ticker": "LRCX",
           "tier": "rank",
-          "chg_w": -0.05395714173983168,
-          "mcap": 240702763039.7339,
-          "value_delta": -13728377091.064463
+          "chg_w": 0.14015463328718836,
+          "mcap": 263500133789.7339,
+          "value_delta": 32391013941.635143
         },
         {
           "ticker": "MU",
           "tier": "rank",
-          "chg_w": -0.06298880435750209,
-          "mcap": 734245767649.5286,
-          "value_delta": -49358282189.0271
+          "chg_w": 0.2658627452572766,
+          "mcap": 863798477915.9427,
+          "value_delta": 181419222224.6928
         },
         {
           "ticker": "ADI",
           "tier": "rank",
-          "chg_w": -0.08329801355988231,
-          "mcap": 167006038898.0,
-          "value_delta": -15175347603.129221
+          "chg_w": 0.09840602425135692,
+          "mcap": 176606479823.02527,
+          "value_delta": 15822146959.050539
         },
         {
           "ticker": "ARM",
           "tier": "rank",
-          "chg_w": -0.0317209187518781,
-          "mcap": 183558503265.38086,
-          "value_delta": -6013394775.390633
+          "chg_w": 0.11219126365092924,
+          "mcap": 192204105224.60938,
+          "value_delta": 19388411102.294926
         },
         {
           "ticker": "CDNS",
           "tier": "rank",
-          "chg_w": -0.003181583590816217,
-          "mcap": 83386522894.80591,
-          "value_delta": -266147964.9353026
+          "chg_w": 0.0383532740912822,
+          "mcap": 84014853149.35303,
+          "value_delta": 3103225820.1293936
         },
         {
           "ticker": "SNPS",
           "tier": "rank",
-          "chg_w": -0.025156056359254553,
-          "mcap": 80500807288.80872,
-          "value_delta": -2077340540.845639
+          "chg_w": 0.051494769206152036,
+          "mcap": 81627631703.01453,
+          "value_delta": 3997543476.668889
         }
       ],
-      "leader_avg": -0.115567,
-      "rank_avg": -0.024139,
-      "breadth_gap": -0.091428,
-      "avg": -0.040762,
-      "value_delta_total": -355901434795.4344,
+      "leader_avg": 0.175761,
+      "rank_avg": 0.100538,
+      "breadth_gap": 0.075223,
+      "avg": 0.114214,
+      "value_delta_total": 650963170936.7189,
       "mcap_coverage": "11/11",
-      "advance_decline": "1/11"
+      "advance_decline": "11/11"
     },
     {
       "id": 3,
@@ -1509,81 +1509,81 @@
         {
           "ticker": "MSFT",
           "tier": "leader",
-          "chg_w": -0.010937149955776104,
-          "mcap": 3660000030279.0947,
-          "value_delta": -40472624330.71638
+          "chg_w": -0.04657809822906722,
+          "mcap": 3468849628402.573,
+          "value_delta": -169465814067.71317
         },
         {
           "ticker": "AMZN",
           "tier": "leader",
-          "chg_w": -0.01262773462975042,
-          "mcap": 2747834653522.1934,
-          "value_delta": -35142699494.50006
+          "chg_w": 0.05870804129405616,
+          "mcap": 2798223917627.0483,
+          "value_delta": 155168600689.25845
         },
         {
           "ticker": "GOOG",
           "tier": "rank",
-          "chg_w": 0.00523951547965984,
-          "mcap": 3349377390014.6484,
-          "value_delta": 17457645080.566387
+          "chg_w": 0.06184950390636912,
+          "mcap": 3537475439941.4062,
+          "value_delta": 206047184875.48798
         },
         {
           "ticker": "ORCL",
           "tier": "rank",
-          "chg_w": -0.031111535234699672,
-          "mcap": 334000054404.9391,
-          "value_delta": -10724923289.831926
+          "chg_w": 0.03667698583677925,
+          "mcap": 335745987085.3319,
+          "value_delta": 11878483829.8928
         },
         {
           "ticker": "CRM",
           "tier": "rank",
-          "chg_w": 0.08128312341780908,
-          "mcap": 163126835525.5127,
-          "value_delta": 12262707534.790054
+          "chg_w": -0.07266366484052778,
+          "mcap": 145572483886.71875,
+          "value_delta": -11406681457.519522
         },
         {
           "ticker": "NOW",
           "tier": "rank",
-          "chg_w": 0.04422189922039732,
-          "mcap": 96318700767.47131,
-          "value_delta": 4079014126.7471337
+          "chg_w": -0.04785160033497804,
+          "mcap": 91077216750.0,
+          "value_delta": -4577217770.96557
         },
         {
           "ticker": "SAP",
           "tier": "rank",
-          "chg_w": 0.05127194994834783,
-          "mcap": 246595727122.09644,
-          "value_delta": 12026805984.028946
+          "chg_w": -0.03424558597774319,
+          "mcap": 233380092188.04822,
+          "value_delta": -8275642230.0289345
         },
         {
           "ticker": "PLTR",
           "tier": "rank",
-          "chg_w": 0.1203149816135951,
-          "mcap": 414843175686.6583,
-          "value_delta": 44551621530.02491
+          "chg_w": 0.11113153824528488,
+          "mcap": 437974366143.46387,
+          "value_delta": 43804683195.64711
         },
         {
           "ticker": "SNOW",
           "tier": "rank",
-          "chg_w": 0.028668276227773237,
-          "mcap": 97475115014.64844,
-          "value_delta": 2716564306.640625
+          "chg_w": 0.059352995885279425,
+          "mcap": 100057602832.03125,
+          "value_delta": 5605986401.367194
         },
         {
           "ticker": "PANW",
           "tier": "rank",
-          "chg_w": 0.013905395257588937,
-          "mcap": 301109968017.5781,
-          "value_delta": 4129628997.8027396
+          "chg_w": 0.29698990470947884,
+          "mcap": 379228113006.5918,
+          "value_delta": 86837160980.2246
         }
       ],
-      "leader_avg": -0.011782,
-      "rank_avg": 0.039224,
-      "breadth_gap": -0.051007,
-      "avg": 0.029023,
-      "value_delta_total": 10883740445.552443,
+      "leader_avg": 0.006065,
+      "rank_avg": 0.051405,
+      "breadth_gap": -0.04534,
+      "avg": 0.042337,
+      "value_delta_total": 315616744445.65094,
       "mcap_coverage": "10/10",
-      "advance_decline": "7/10"
+      "advance_decline": "6/10"
     },
     {
       "id": 4,
@@ -1594,88 +1594,88 @@
         {
           "ticker": "JPM",
           "tier": "leader",
-          "chg_w": 0.008556586796358623,
-          "mcap": 857655624334.6642,
-          "value_delta": 7276344120.973416
+          "chg_w": 0.013165415029054994,
+          "mcap": 852211657258.3225,
+          "value_delta": 11073927311.349085
         },
         {
           "ticker": "BLK",
           "tier": "leader",
-          "chg_w": 0.027425274241994924,
-          "mcap": 180205949337.99512,
-          "value_delta": 4810274483.73778
+          "chg_w": 0.014450107904359077,
+          "mcap": 178877911687.49817,
+          "value_delta": 2547986446.499993
         },
         {
           "ticker": "V",
           "tier": "rank",
-          "chg_w": 0.06789309523578302,
-          "mcap": 801473065781.9441,
-          "value_delta": 50954994864.94404
+          "chg_w": 0.013996493128493492,
+          "mcap": 802909711323.6925,
+          "value_delta": 11082799924.357025
         },
         {
           "ticker": "MA",
           "tier": "rank",
-          "chg_w": 0.0645810406586691,
-          "mcap": 581039640135.4933,
-          "value_delta": 35247804714.49324
+          "chg_w": 0.01039448261473197,
+          "mcap": 580926382986.8837,
+          "value_delta": 5976308553.041426
         },
         {
           "ticker": "BAC",
           "tier": "rank",
-          "chg_w": 0.01029442048881224,
-          "mcap": 338593253818.6433,
-          "value_delta": 3450104503.000018
+          "chg_w": -0.02163162787919659,
+          "mcap": 327690937276.71173,
+          "value_delta": -7245214191.858333
         },
         {
           "ticker": "BNY",
           "tier": "rank",
-          "chg_w": 0.0333494563970862,
-          "mcap": 100705990477.62787,
-          "value_delta": 3250100938.8139243
+          "chg_w": 0.005640131899972145,
+          "mcap": 99582251231.4418,
+          "value_delta": 558506978.8139299
         },
         {
           "ticker": "CME",
           "tier": "rank",
-          "chg_w": 0.0221671137052033,
-          "mcap": 112069101265.05505,
-          "value_delta": 2430374130.8770814
+          "chg_w": 0.017129648120781216,
+          "mcap": 113493671132.47888,
+          "value_delta": 1911365629.7669647
         },
         {
           "ticker": "ICE",
           "tier": "rank",
-          "chg_w": 0.04453417832923412,
-          "mcap": 99750641027.78094,
-          "value_delta": 4252912856.420109
+          "chg_w": -0.006467543514280805,
+          "mcap": 98727929110.52063,
+          "value_delta": -642683762.7989467
         },
         {
           "ticker": "GS",
           "tier": "rank",
-          "chg_w": -0.04089534645567905,
-          "mcap": 234459818074.838,
-          "value_delta": -9997152505.383917
+          "chg_w": 0.051858203198457575,
+          "mcap": 243026328710.86798,
+          "value_delta": 11981566240.146063
         },
         {
           "ticker": "NDAQ",
           "tier": "rank",
-          "chg_w": 0.04992787487998096,
-          "mcap": 60568634305.41762,
-          "value_delta": 2880258032.579523
+          "chg_w": 0.042121996348978064,
+          "mcap": 61922744772.74715,
+          "value_delta": 2502883192.538337
         },
         {
           "ticker": "BRK-B",
           "tier": "rank",
-          "chg_w": 0.015296133725083427,
-          "mcap": 1233899478652.7393,
-          "value_delta": 18589543288.750076
+          "chg_w": -0.008389120503553782,
+          "mcap": 1220451365270.5107,
+          "value_delta": -10325132351.492865
         }
       ],
-      "leader_avg": 0.017991,
-      "rank_avg": 0.029683,
-      "breadth_gap": -0.011692,
-      "avg": 0.027557,
-      "value_delta_total": 123145559429.20528,
+      "leader_avg": 0.013808,
+      "rank_avg": 0.011628,
+      "breadth_gap": 0.00218,
+      "avg": 0.012024,
+      "value_delta_total": 29422313970.36268,
       "mcap_coverage": "11/11",
-      "advance_decline": "10/11"
+      "advance_decline": "8/11"
     },
     {
       "id": 5,
@@ -1686,67 +1686,67 @@
         {
           "ticker": "LLY",
           "tier": "leader",
-          "chg_w": 0.030537635380080586,
-          "mcap": 1240255570613.121,
-          "value_delta": 36752148677.74189
+          "chg_w": -0.0009122261984280122,
+          "mcap": 1238981757376.0403,
+          "value_delta": -1131263586.7339494
         },
         {
           "ticker": "UNH",
           "tier": "leader",
-          "chg_w": 0.06333209870489598,
-          "mcap": 314871309012.8428,
-          "value_delta": 18753746685.56438
+          "chg_w": 0.04847048921390207,
+          "mcap": 325229328208.44763,
+          "value_delta": 15035258318.802433
         },
         {
           "ticker": "JNJ",
           "tier": "rank",
-          "chg_w": 0.031331865906358614,
-          "mcap": 663238074894.5493,
-          "value_delta": 20149175171.975388
+          "chg_w": -0.03489814365698041,
+          "mcap": 636444699879.5247,
+          "value_delta": -23013880265.73769
         },
         {
           "ticker": "ABBV",
           "tier": "rank",
-          "chg_w": 0.029413825515101077,
-          "mcap": 515931856026.219,
-          "value_delta": 14741913518.835712
+          "chg_w": -0.03015486468188422,
+          "mcap": 504831227782.27374,
+          "value_delta": -15696441428.219
         },
         {
           "ticker": "MRK",
           "tier": "rank",
-          "chg_w": 0.06407657497223074,
-          "mcap": 348388538684.1587,
-          "value_delta": 20979264879.544952
+          "chg_w": 0.01753515454840615,
+          "mcap": 351913821962.0,
+          "value_delta": 6064520943.812164
         },
         {
           "ticker": "TMO",
           "tier": "rank",
-          "chg_w": -0.008290413027450039,
-          "mcap": 253077150337.5022,
-          "value_delta": -2115653747.4977894
+          "chg_w": 0.013114117718286744,
+          "mcap": 257326979102.99902,
+          "value_delta": 3330934035.0009913
         },
         {
           "ticker": "ABT",
           "tier": "rank",
-          "chg_w": 0.04043512888402612,
-          "mcap": 187170928291.52338,
-          "value_delta": 7274149438.733695
+          "chg_w": -0.054537031385633705,
+          "mcap": 176848557935.20325,
+          "value_delta": -10201134972.796741
         },
         {
           "ticker": "ISRG",
           "tier": "rank",
-          "chg_w": 0.056330426754513496,
-          "mcap": 149119192070.34558,
-          "value_delta": 7952007737.218141
+          "chg_w": -0.019148819738825318,
+          "mcap": 145243717842.0,
+          "value_delta": -2835543074.3455825
         }
       ],
-      "leader_avg": 0.046935,
-      "rank_avg": 0.03555,
-      "breadth_gap": 0.011385,
-      "avg": 0.038396,
-      "value_delta_total": 124486752362.11636,
+      "leader_avg": 0.023779,
+      "rank_avg": -0.018015,
+      "breadth_gap": 0.041794,
+      "avg": -0.007566,
+      "value_delta_total": -28447550030.217373,
       "mcap_coverage": "8/8",
-      "advance_decline": "7/8"
+      "advance_decline": "3/8"
     },
     {
       "id": 6,
@@ -1757,81 +1757,81 @@
         {
           "ticker": "SPY",
           "tier": "leader",
-          "chg_w": 0.017391442988182737,
-          "mcap": 796865200128.0,
-          "value_delta": 13621734085.544014
+          "chg_w": 0.031365955191662964,
+          "mcap": 783604776960.0,
+          "value_delta": 23831029324.14798
         },
         {
           "ticker": "IVV",
           "tier": "leader",
-          "chg_w": 0.01787085298552782,
-          "mcap": 870018121728.0,
-          "value_delta": 15274988867.735262
+          "chg_w": 0.031235663295425375,
+          "mcap": 853376565248.0,
+          "value_delta": 25848391405.618855
         },
         {
           "ticker": "QQQ",
           "tier": "leader",
-          "chg_w": 0.009224253394692683,
-          "mcap": 463833595904.0,
-          "value_delta": 4239413199.9884877
+          "chg_w": 0.060306312858591005,
+          "mcap": 462439645184.0,
+          "value_delta": 26301861624.775066
         },
         {
           "ticker": "SCHD",
           "tier": "rank",
-          "chg_w": 0.04298237933371074,
-          "mcap": 121091694592.0,
-          "value_delta": 4990313599.008437
+          "chg_w": 0.008500969942694114,
+          "mcap": 123371577344.0,
+          "value_delta": 1039937592.5674129
         },
         {
           "ticker": "VYM",
           "tier": "rank",
-          "chg_w": 0.020814696923163956,
-          "mcap": 100987871232.0,
-          "value_delta": 2059170914.1192024
+          "chg_w": 0.024880035528041633,
+          "mcap": 99554156544.0,
+          "value_delta": 2416781346.0262957
         },
         {
           "ticker": "GRID",
           "tier": "rank",
-          "chg_w": 0.008069779178029535,
-          "mcap": 11146576896.0,
-          "value_delta": 89230344.96182455
+          "chg_w": 0.09772022387557966,
+          "mcap": 10213790720.0,
+          "value_delta": 909242531.9931486
         },
         {
           "ticker": "BIL",
           "tier": "rank",
-          "chg_w": 0.0010920440586912328,
-          "mcap": 48510820352.0,
-          "value_delta": 52918164.18084879
+          "chg_w": -0.0025097744333359984,
+          "mcap": 51916959744.0,
+          "value_delta": -130627704.29454927
         },
         {
           "ticker": "EDV",
           "tier": "rank",
-          "chg_w": 0.018112803431950875,
-          "mcap": 4339247616.0,
-          "value_delta": 77197672.83765693
+          "chg_w": -0.03724638986536288,
+          "mcap": 4302319616.0,
+          "value_delta": -166445362.60998765
         },
         {
           "ticker": "IEF",
           "tier": "rank",
-          "chg_w": 0.009249107796826195,
-          "mcap": 43529359360.0,
-          "value_delta": 398918100.5334859
+          "chg_w": -0.018140323845679096,
+          "mcap": 45579825152.0,
+          "value_delta": -842108917.5646667
         },
         {
           "ticker": "TLT",
           "tier": "rank",
-          "chg_w": 0.011449884087323614,
-          "mcap": 47518568448.0,
-          "value_delta": 537922945.3529502
+          "chg_w": -0.02881803476105871,
+          "mcap": 49064390656.0,
+          "value_delta": -1455895358.5046222
         }
       ],
-      "leader_avg": 0.014829,
-      "rank_avg": 0.015967,
-      "breadth_gap": -0.001138,
-      "avg": 0.015626,
-      "value_delta_total": 41341807894.26216,
+      "leader_avg": 0.040969,
+      "rank_avg": 0.006341,
+      "breadth_gap": 0.034628,
+      "avg": 0.016729,
+      "value_delta_total": 77752166482.15492,
       "mcap_coverage": "10/10",
-      "advance_decline": "10/10"
+      "advance_decline": "6/10"
     },
     {
       "id": 7,
@@ -1842,60 +1842,60 @@
         {
           "ticker": "WMT",
           "tier": "leader",
-          "chg_w": 0.05625201456509754,
-          "mcap": 1056219675803.3253,
-          "value_delta": 56250292324.123665
+          "chg_w": -0.04471730647798844,
+          "mcap": 998043953193.4957,
+          "value_delta": -46718984480.82619
         },
         {
           "ticker": "PG",
           "tier": "leader",
-          "chg_w": 0.029848044829656972,
-          "mcap": 400651995513.6426,
-          "value_delta": 11612080814.466919
+          "chg_w": 0.011083520269579372,
+          "mcap": 405959703349.82434,
+          "value_delta": 4450139390.572345
         },
         {
           "ticker": "KO",
           "tier": "leader",
-          "chg_w": 0.013633106857261046,
-          "mcap": 419005293993.182,
-          "value_delta": 5635514377.068918
+          "chg_w": -0.0280766263611969,
+          "mcap": 408035429910.568,
+          "value_delta": -11787203208.045147
         },
         {
           "ticker": "COST",
           "tier": "rank",
-          "chg_w": 0.0036386848952447703,
-          "mcap": 486471856590.3003,
-          "value_delta": 1763700247.0879874
+          "chg_w": 0.007775002729371705,
+          "mcap": 485341855113.17505,
+          "value_delta": 3744421361.8747687
         },
         {
           "ticker": "PEP",
           "tier": "rank",
-          "chg_w": 0.040287813694356966,
-          "mcap": 197052370220.71155,
-          "value_delta": 7631358432.711539
+          "chg_w": -0.030709361452562978,
+          "mcap": 190116002259.1596,
+          "value_delta": -6023313131.38653
         },
         {
           "ticker": "MO",
           "tier": "rank",
-          "chg_w": 0.029592917453690637,
-          "mcap": 127901663379.06868,
-          "value_delta": 3676194059.228023
+          "chg_w": 0.011143136965437339,
+          "mcap": 128300884685.18405,
+          "value_delta": 1413918839.5467064
         },
         {
           "ticker": "PM",
           "tier": "rank",
-          "chg_w": 0.007348658637557071,
-          "mcap": 292715531882.8395,
-          "value_delta": 2135374384.3043044
+          "chg_w": 0.0202365211551776,
+          "mcap": 293105195790.0895,
+          "value_delta": 5813778836.87468
         }
       ],
-      "leader_avg": 0.033244,
-      "rank_avg": 0.020217,
-      "breadth_gap": 0.013027,
-      "avg": 0.0258,
-      "value_delta_total": 88704514638.99135,
+      "leader_avg": -0.02057,
+      "rank_avg": 0.002111,
+      "breadth_gap": -0.022681,
+      "avg": -0.007609,
+      "value_delta_total": -49107242391.389366,
       "mcap_coverage": "7/7",
-      "advance_decline": "7/7"
+      "advance_decline": "4/7"
     },
     {
       "id": 8,
@@ -1906,46 +1906,46 @@
         {
           "ticker": "RACE",
           "tier": "leader",
-          "chg_w": 0.021384132936929978,
-          "mcap": 72527109782.44666,
-          "value_delta": 1518458439.9794304
+          "chg_w": -0.023047443848259297,
+          "mcap": 70070375072.3117,
+          "value_delta": -1653041414.07532
         },
         {
           "ticker": "EL",
           "tier": "rank",
-          "chg_w": 0.10071730704629367,
-          "mcap": 40588256912.88071,
-          "value_delta": 3713887214.9999986
+          "chg_w": 0.05948359279956672,
+          "mcap": 42077435324.62967,
+          "value_delta": 2362393382.8807087
         },
         {
           "ticker": "M",
           "tier": "rank",
-          "chg_w": 0.02821052952816605,
-          "mcap": 6377933715.246197,
-          "value_delta": 174988372.74619636
+          "chg_w": -0.1525704882725345,
+          "mcap": 5296897325.517666,
+          "value_delta": -953648887.7243806
         },
         {
           "ticker": "SIG",
           "tier": "rank",
-          "chg_w": 0.034220553248257346,
-          "mcap": 4064693207.6009674,
-          "value_delta": 134493604.7844621
+          "chg_w": -0.027024434461525915,
+          "mcap": 3768780355.7876587,
+          "value_delta": -104678022.07191452
         },
         {
           "ticker": "RL",
           "tier": "rank",
-          "chg_w": 0.06077407641966803,
-          "mcap": 23633591683.502563,
-          "value_delta": 1354020369.626922
+          "chg_w": 0.009607961332671833,
+          "mcap": 23910187248.74872,
+          "value_delta": 227541940.37820587
         }
       ],
-      "leader_avg": 0.021384,
-      "rank_avg": 0.055981,
-      "breadth_gap": -0.034596,
-      "avg": 0.049061,
-      "value_delta_total": 6895848002.13701,
+      "leader_avg": -0.023047,
+      "rank_avg": -0.027626,
+      "breadth_gap": 0.004578,
+      "avg": -0.02671,
+      "value_delta_total": -121433000.61270061,
       "mcap_coverage": "5/5",
-      "advance_decline": "5/5"
+      "advance_decline": "2/5"
     },
     {
       "id": 9,
@@ -1956,74 +1956,74 @@
         {
           "ticker": "XOM",
           "tier": "leader",
-          "chg_w": 0.007865098204276721,
-          "mcap": 653409821202.8025,
-          "value_delta": 5099028054.999998
+          "chg_w": 0.020812204251167365,
+          "mcap": 658264105870.2017,
+          "value_delta": 13420614453.402317
         },
         {
           "ticker": "CVX",
           "tier": "leader",
-          "chg_w": 0.028813544543545788,
-          "mcap": 414543839635.9463,
-          "value_delta": 11609953476.946352
+          "chg_w": 0.0065418577993678895,
+          "mcap": 414309698721.2322,
+          "value_delta": 2692739614.2858706
         },
         {
           "ticker": "OXY",
           "tier": "leader",
-          "chg_w": 0.006690146561360022,
-          "mcap": 54164296505.78804,
-          "value_delta": 359958904.19157434
+          "chg_w": 0.019462450828765077,
+          "mcap": 54994210975.0,
+          "value_delta": 1049888719.3908507
         },
         {
           "ticker": "COP",
           "tier": "rank",
-          "chg_w": 0.01340838199080907,
-          "mcap": 161743439405.80023,
-          "value_delta": 2140023566.6098118
+          "chg_w": 0.018441639428113055,
+          "mcap": 162582887193.30957,
+          "value_delta": 2944002745.6892195
         },
         {
           "ticker": "LIN",
           "tier": "rank",
-          "chg_w": 0.04390347949204476,
-          "mcap": 244512604808.32996,
-          "value_delta": 10283473847.574972
+          "chg_w": 0.006728864099888154,
+          "mcap": 242460513765.92004,
+          "value_delta": 1620579189.5900786
         },
         {
           "ticker": "FCX",
           "tier": "rank",
-          "chg_w": 0.03359123700647837,
-          "mcap": 72851703103.0416,
-          "value_delta": 2367646645.638625
+          "chg_w": 0.1085478999089422,
+          "mcap": 77228256911.97227,
+          "value_delta": 7562113556.041583
         },
         {
           "ticker": "EOG",
           "tier": "rank",
-          "chg_w": -0.005284691390007312,
-          "mcap": 77098602526.51172,
-          "value_delta": -409606967.3671848
+          "chg_w": 0.009709409110045586,
+          "mcap": 77643012544.0,
+          "value_delta": 746618548.3906243
         },
         {
           "ticker": "SLB",
           "tier": "rank",
-          "chg_w": 0.03590808666418521,
-          "mcap": 73240587820.49028,
-          "value_delta": 2538767105.5478387
+          "chg_w": 0.01298435824755706,
+          "mcap": 72546857731.19244,
+          "value_delta": 929900232.7597183
         },
         {
           "ticker": "NUE",
           "tier": "rank",
-          "chg_w": 0.0376672497276076,
-          "mcap": 57754417444.75,
-          "value_delta": 2096481377.1803637
+          "chg_w": 0.05862928957598701,
+          "mcap": 59137822760.3497,
+          "value_delta": 3275186667.939879
         }
       ],
-      "leader_avg": 0.014456,
-      "rank_avg": 0.026532,
-      "breadth_gap": -0.012076,
-      "avg": 0.022507,
-      "value_delta_total": 36085726011.32236,
+      "leader_avg": 0.015606,
+      "rank_avg": 0.03584,
+      "breadth_gap": -0.020235,
+      "avg": 0.029095,
+      "value_delta_total": 34241643727.490147,
       "mcap_coverage": "9/9",
-      "advance_decline": "8/9"
+      "advance_decline": "9/9"
     },
     {
       "id": 10,
@@ -2034,81 +2034,81 @@
         {
           "ticker": "NEE",
           "tier": "leader",
-          "chg_w": 0.013844086645664166,
-          "mcap": 178166142462.0799,
-          "value_delta": 2432866696.2288365
+          "chg_w": 0.023767693387858335,
+          "mcap": 183388446044.9361,
+          "value_delta": 4257528719.281948
         },
         {
           "ticker": "CEG",
           "tier": "leader",
-          "chg_w": -0.05527116908007357,
-          "mcap": 83717986948.448,
-          "value_delta": -4897903885.462403
+          "chg_w": 0.1199422023423875,
+          "mcap": 92648840804.0,
+          "value_delta": 9922392412.089596
         },
         {
           "ticker": "EQIX",
           "tier": "rank",
-          "chg_w": -0.03259171266011429,
-          "mcap": 97490624265.3186,
-          "value_delta": -3284431666.22791
+          "chg_w": 0.03947993018848761,
+          "mcap": 100655283933.49768,
+          "value_delta": 3822934399.5860615
         },
         {
           "ticker": "BE",
           "tier": "rank",
-          "chg_w": -0.030277772407415027,
-          "mcap": 48197954703.961655,
-          "value_delta": -1504891464.2828677
+          "chg_w": 0.4859048569736779,
+          "mcap": 67167284441.565735,
+          "value_delta": 21964333440.81026
         },
         {
           "ticker": "GEV",
           "tier": "rank",
-          "chg_w": -0.027727866565215753,
-          "mcap": 194619692754.27576,
-          "value_delta": -5550286474.41515
+          "chg_w": 0.17676925125655596,
+          "mcap": 222696640438.84546,
+          "value_delta": 33452538248.845463
         },
         {
           "ticker": "LNG",
           "tier": "rank",
-          "chg_w": 0.03273864504719848,
-          "mcap": 62290363671.46649,
-          "value_delta": 1974654590.3759105
+          "chg_w": 0.07126070474901591,
+          "mcap": 66062010212.31885,
+          "value_delta": 4394472217.637694
         },
         {
           "ticker": "CCJ",
           "tier": "rank",
-          "chg_w": 0.04151747195992472,
-          "mcap": 27861045198.28647,
-          "value_delta": 1110610425.5911722
+          "chg_w": 0.10593014684942248,
+          "mcap": 29646729747.615883,
+          "value_delta": 2839675222.4511733
         },
         {
           "ticker": "SPGI",
           "tier": "rank",
-          "chg_w": 0.041973493016206787,
-          "mcap": 133713473168.94531,
-          "value_delta": 5386338107.299803
+          "chg_w": 0.0007162762009780277,
+          "mcap": 133664195123.29102,
+          "value_delta": 95671954.34569782
         },
         {
           "ticker": "PWR",
           "tier": "rank",
-          "chg_w": -0.011626946487244494,
-          "mcap": 87483146708.35876,
-          "value_delta": -1029127475.3988621
+          "chg_w": 0.20303475788642,
+          "mcap": 102502652614.96948,
+          "value_delta": 17299251846.188965
         },
         {
           "ticker": "LPX",
           "tier": "rank",
-          "chg_w": 0.09250682253914344,
-          "mcap": 5607460815.110657,
-          "value_delta": 474805623.01024586
+          "chg_w": 0.0015075722221407073,
+          "mcap": 5574594954.680328,
+          "value_delta": 8391453.78073858
         }
       ],
-      "leader_avg": -0.020714,
-      "rank_avg": 0.013314,
-      "breadth_gap": -0.034028,
-      "avg": 0.006509,
-      "value_delta_total": -4887365523.281226,
+      "leader_avg": 0.071855,
+      "rank_avg": 0.135575,
+      "breadth_gap": -0.06372,
+      "avg": 0.122831,
+      "value_delta_total": 98057189915.0176,
       "mcap_coverage": "10/10",
-      "advance_decline": "5/10"
+      "advance_decline": "10/10"
     },
     {
       "id": 11,
@@ -2119,37 +2119,37 @@
         {
           "ticker": "ADM",
           "tier": "leader",
-          "chg_w": 0.010278600769213053,
-          "mcap": 32276839456.20099,
-          "value_delta": 328385404.3920908
+          "chg_w": 0.008550850037654767,
+          "mcap": 31996048875.789124,
+          "value_delta": 271273794.2009869
         },
         {
           "ticker": "CNI",
           "tier": "leader",
-          "chg_w": 0.011719369585919459,
-          "mcap": 75586188549.04175,
-          "value_delta": 875561450.9582499
+          "chg_w": 0.018987353614766667,
+          "mcap": 77241361830.13916,
+          "value_delta": 1439280915.0695815
         },
         {
           "ticker": "AWK",
           "tier": "rank",
-          "chg_w": 0.03695707966450423,
-          "mcap": 30614331581.64543,
-          "value_delta": 1091092691.6131139
+          "chg_w": 0.01596442357936212,
+          "mcap": 30916971517.03232,
+          "value_delta": 485815858.935362
         },
         {
           "ticker": "XYL",
           "tier": "rank",
-          "chg_w": 0.006509898787155244,
-          "mcap": 21984014129.094727,
-          "value_delta": 142188076.92626727
+          "chg_w": 0.03837382957790192,
+          "mcap": 22960979980.92627,
+          "value_delta": 848539040.21045
         }
       ],
-      "leader_avg": 0.010999,
-      "rank_avg": 0.021733,
-      "breadth_gap": -0.010735,
-      "avg": 0.016366,
-      "value_delta_total": 2437227623.889722,
+      "leader_avg": 0.013769,
+      "rank_avg": 0.027169,
+      "breadth_gap": -0.0134,
+      "avg": 0.020469,
+      "value_delta_total": 3044909608.4163804,
       "mcap_coverage": "4/4",
       "advance_decline": "4/4"
     }
@@ -2164,60 +2164,60 @@
         {
           "ticker": "RKLB",
           "tier": "leader",
-          "chg_w": -0.0021572976413142264,
-          "mcap": 34240824474.01182,
-          "value_delta": -74027348.89961402
+          "chg_w": 0.27881753472392656,
+          "mcap": 40465817000.261826,
+          "value_delta": 8822665493.899616
         },
         {
           "ticker": "SPCX",
           "tier": "leader",
-          "chg_w": -0.03496349486361994,
-          "mcap": 1814294251149.9692,
-          "value_delta": -65732298616.219246
+          "chg_w": 0.08866919990019051,
+          "mcap": 1884236853589.6711,
+          "value_delta": 153466061357.81732
         },
         {
           "ticker": "PL",
           "tier": "rank",
-          "chg_w": -0.0369733706745069,
-          "mcap": 4075097407.4015036,
-          "value_delta": -156454746.30759448
+          "chg_w": 0.14891611449880737,
+          "mcap": 4435306833.233308,
+          "value_delta": 574879794.8606018
         },
         {
           "ticker": "LUNR",
           "tier": "rank",
-          "chg_w": 0.022494915443312724,
-          "mcap": 1773946070.0,
-          "value_delta": 39026860.909470454
+          "chg_w": 0.22975922854637187,
+          "mcap": 1993915342.0775967,
+          "value_delta": 372528573.19399166
         },
         {
           "ticker": "BKSY",
           "tier": "rank",
-          "chg_w": -0.07397558431455031,
-          "mcap": 715169703.5209427,
-          "value_delta": -57131427.42879487
+          "chg_w": 0.09079522761554126,
+          "mcap": 715991756.4958115,
+          "value_delta": 59597468.76047129
         },
         {
           "ticker": "IRDM",
           "tier": "rank",
-          "chg_w": 0.010304574806679456,
-          "mcap": 4675905961.03949,
-          "value_delta": 47691779.25750719
+          "chg_w": 0.08356611334019903,
+          "mcap": 4933441164.742493,
+          "value_delta": 380473787.8515013
         },
         {
           "ticker": "ASTS",
           "tier": "rank",
-          "chg_w": 0.05088067253338746,
-          "mcap": 8359742195.070522,
-          "value_delta": 404755093.71156615
+          "chg_w": 0.16794768850900899,
+          "mcap": 9461920171.187164,
+          "value_delta": 1360598284.702537
         }
       ],
-      "leader_avg": -0.01856,
-      "rank_avg": -0.005454,
-      "breadth_gap": -0.013107,
-      "avg": -0.009199,
-      "value_delta_total": -65528438404.97671,
+      "leader_avg": 0.183743,
+      "rank_avg": 0.144197,
+      "breadth_gap": 0.039546,
+      "avg": 0.155496,
+      "value_delta_total": 165036804761.08606,
       "mcap_coverage": "7/7",
-      "advance_decline": "3/7"
+      "advance_decline": "7/7"
     },
     {
       "id": 102,
@@ -2228,46 +2228,46 @@
         {
           "ticker": "IONQ",
           "tier": "leader",
-          "chg_w": 0.0995156459705473,
-          "mcap": 11558160625.284225,
-          "value_delta": 1046113190.9052573
+          "chg_w": 0.47153772482648315,
+          "mcap": 16034228594.919312,
+          "value_delta": 5137988339.298279
         },
         {
           "ticker": "QNT",
           "tier": "leader",
-          "chg_w": 0.21673825363808352,
-          "mcap": 1549800682.3536873,
-          "value_delta": 276066847.0610619
+          "chg_w": 0.7282240266270317,
+          "mcap": 2557945605.762291,
+          "value_delta": 1077844897.548771
         },
         {
           "ticker": "RGTI",
           "tier": "rank",
-          "chg_w": 0.058312566859251236,
-          "mcap": 2923939052.007059,
-          "value_delta": 161107783.08958042
+          "chg_w": 0.5324840610344281,
+          "mcap": 4123679615.007059,
+          "value_delta": 1432832956.3973951
         },
         {
           "ticker": "QBTS",
           "tier": "rank",
-          "chg_w": 0.03693570219425335,
-          "mcap": 2880877457.943495,
-          "value_delta": 102617000.86087388
+          "chg_w": 0.5200000490461076,
+          "mcap": 4043870376.0042734,
+          "value_delta": 1383429425.0042732
         },
         {
           "ticker": "QUBT",
           "tier": "rank",
-          "chg_w": -0.010245940484079563,
-          "mcap": 1096080373.8264809,
-          "value_delta": -11346631.183797795
+          "chg_w": 0.35294113980491026,
+          "mcap": 1409246225.8367596,
+          "value_delta": 367629421.9897213
         }
       ],
-      "leader_avg": 0.158127,
-      "rank_avg": 0.028334,
-      "breadth_gap": 0.129793,
-      "avg": 0.080251,
-      "value_delta_total": 1574558190.7329757,
+      "leader_avg": 0.599881,
+      "rank_avg": 0.468475,
+      "breadth_gap": 0.131406,
+      "avg": 0.521037,
+      "value_delta_total": 9399725040.23844,
       "mcap_coverage": "5/5",
-      "advance_decline": "4/5"
+      "advance_decline": "5/5"
     },
     {
       "id": 103,
@@ -2278,60 +2278,60 @@
         {
           "ticker": "CRSP",
           "tier": "leader",
-          "chg_w": 0.08836369380278764,
-          "mcap": 4109924343.201954,
-          "value_delta": 333682663.50965476
+          "chg_w": 0.1106672681507117,
+          "mcap": 4585228474.913448,
+          "value_delta": 456873740.4231033
         },
         {
           "ticker": "VRTX",
           "tier": "leader",
-          "chg_w": 0.02671615813998085,
-          "mcap": 135533636247.14539,
-          "value_delta": 3526717711.1784616
+          "chg_w": -0.055608727555687576,
+          "mcap": 135072195823.5,
+          "value_delta": -7953475595.403071
         },
         {
           "ticker": "UNH",
           "tier": "leader",
-          "chg_w": 0.06333209870489598,
-          "mcap": 314871309012.8428,
-          "value_delta": 18753746685.56438
+          "chg_w": 0.04847048921390207,
+          "mcap": 325229328208.44763,
+          "value_delta": 15035258318.802433
         },
         {
           "ticker": "NTLA",
           "tier": "rank",
-          "chg_w": 0.08403352926397578,
-          "mcap": 1448499801.0059814,
-          "value_delta": 112286702.51495354
+          "chg_w": 0.11736178359844884,
+          "mcap": 1616930122.4910278,
+          "value_delta": 169833804.8742522
         },
         {
           "ticker": "RXRX",
           "tier": "rank",
-          "chg_w": -0.0036764670434089597,
-          "mcap": 1689326894.5695963,
-          "value_delta": -6233672.54510099
+          "chg_w": 0.32447818678100626,
+          "mcap": 2175553798.954899,
+          "value_delta": 532979522.78479815
         },
         {
           "ticker": "BIOA",
           "tier": "rank",
-          "chg_w": 0.1358810745864425,
-          "mcap": 245838262.9177637,
-          "value_delta": 29408683.784869198
+          "chg_w": 0.07861066209670109,
+          "mcap": 271155207.48294497,
+          "value_delta": 19762172.895423908
         },
         {
           "ticker": "TEM",
           "tier": "rank",
-          "chg_w": -0.0620701346259831,
-          "mcap": 10198075496.837719,
-          "value_delta": -674886196.0614058
+          "chg_w": 0.17117279219175963,
+          "mcap": 12819501691.236526,
+          "value_delta": 1873634628.1485796
         }
       ],
-      "leader_avg": 0.059471,
-      "rank_avg": 0.038542,
-      "breadth_gap": 0.020929,
-      "avg": 0.047511,
-      "value_delta_total": 22074722577.945812,
+      "leader_avg": 0.03451,
+      "rank_avg": 0.172906,
+      "breadth_gap": -0.138396,
+      "avg": 0.113593,
+      "value_delta_total": 10134866592.52552,
       "mcap_coverage": "7/7",
-      "advance_decline": "5/7"
+      "advance_decline": "6/7"
     },
     {
       "id": 104,
@@ -2342,53 +2342,53 @@
         {
           "ticker": "CEG",
           "tier": "leader",
-          "chg_w": -0.05527116908007357,
-          "mcap": 83717986948.448,
-          "value_delta": -4897903885.462403
+          "chg_w": 0.1199422023423875,
+          "mcap": 92648840804.0,
+          "value_delta": 9922392412.089596
         },
         {
           "ticker": "GEV",
           "tier": "leader",
-          "chg_w": -0.027727866565215753,
-          "mcap": 194619692754.27576,
-          "value_delta": -5550286474.41515
+          "chg_w": 0.17676925125655596,
+          "mcap": 222696640438.84546,
+          "value_delta": 33452538248.845463
         },
         {
           "ticker": "VST",
           "tier": "rank",
-          "chg_w": -0.012082158530520304,
-          "mcap": 41626758387.82519,
-          "value_delta": -509092024.5000022
+          "chg_w": 0.10220904679418585,
+          "mcap": 45383857425.06015,
+          "value_delta": 4208494587.0751863
         },
         {
           "ticker": "OKLO",
           "tier": "rank",
-          "chg_w": 0.0004798574284363699,
-          "mcap": 4071788088.5470676,
-          "value_delta": 1952940.6282402817
+          "chg_w": 0.16692347789508255,
+          "mcap": 4436979418.865278,
+          "value_delta": 634691177.2500001
         },
         {
           "ticker": "SMR",
           "tier": "rank",
-          "chg_w": -0.08661415450450294,
-          "mcap": 1428684051.9904556,
-          "value_delta": -135478628.03817743
+          "chg_w": 0.2030769494863658,
+          "mcap": 1605321810.6293538,
+          "value_delta": 270975066.3793539
         },
         {
           "ticker": "CCJ",
           "tier": "rank",
-          "chg_w": 0.04151747195992472,
-          "mcap": 27861045198.28647,
-          "value_delta": 1110610425.5911722
+          "chg_w": 0.10593014684942248,
+          "mcap": 29646729747.615883,
+          "value_delta": 2839675222.4511733
         }
       ],
-      "leader_avg": -0.0415,
-      "rank_avg": -0.014175,
-      "breadth_gap": -0.027325,
-      "avg": -0.023283,
-      "value_delta_total": -9980197646.19632,
+      "leader_avg": 0.148356,
+      "rank_avg": 0.144535,
+      "breadth_gap": 0.003821,
+      "avg": 0.145809,
+      "value_delta_total": 51328766714.090775,
       "mcap_coverage": "6/6",
-      "advance_decline": "2/6"
+      "advance_decline": "6/6"
     },
     {
       "id": 105,
@@ -2399,30 +2399,30 @@
         {
           "ticker": "PLTR",
           "tier": "leader",
-          "chg_w": 0.1203149816135951,
-          "mcap": 414843175686.6583,
-          "value_delta": 44551621530.02491
+          "chg_w": 0.11113153824528488,
+          "mcap": 437974366143.46387,
+          "value_delta": 43804683195.64711
         },
         {
           "ticker": "SNOW",
           "tier": "rank",
-          "chg_w": 0.028668276227773237,
-          "mcap": 97475115014.64844,
-          "value_delta": 2716564306.640625
+          "chg_w": 0.059352995885279425,
+          "mcap": 100057602832.03125,
+          "value_delta": 5605986401.367194
         },
         {
           "ticker": "PANW",
           "tier": "rank",
-          "chg_w": 0.013905395257588937,
-          "mcap": 301109968017.5781,
-          "value_delta": 4129628997.8027396
+          "chg_w": 0.29698990470947884,
+          "mcap": 379228113006.5918,
+          "value_delta": 86837160980.2246
         }
       ],
-      "leader_avg": 0.120315,
-      "rank_avg": 0.021287,
-      "breadth_gap": 0.099028,
-      "avg": 0.054296,
-      "value_delta_total": 51397814834.46828,
+      "leader_avg": 0.111132,
+      "rank_avg": 0.178171,
+      "breadth_gap": -0.06704,
+      "avg": 0.155825,
+      "value_delta_total": 136247830577.23889,
       "mcap_coverage": "3/3",
       "advance_decline": "3/3"
     },
@@ -2435,67 +2435,67 @@
         {
           "ticker": "BLK",
           "tier": "leader",
-          "chg_w": 0.027425274241994924,
-          "mcap": 180205949337.99512,
-          "value_delta": 4810274483.73778
+          "chg_w": 0.014450107904359077,
+          "mcap": 178877911687.49817,
+          "value_delta": 2547986446.499993
         },
         {
           "ticker": "JPM",
           "tier": "leader",
-          "chg_w": 0.008556586796358623,
-          "mcap": 857655624334.6642,
-          "value_delta": 7276344120.973416
+          "chg_w": 0.013165415029054994,
+          "mcap": 852211657258.3225,
+          "value_delta": 11073927311.349085
         },
         {
           "ticker": "ICE",
           "tier": "rank",
-          "chg_w": 0.04453417832923412,
-          "mcap": 99750641027.78094,
-          "value_delta": 4252912856.420109
+          "chg_w": -0.006467543514280805,
+          "mcap": 98727929110.52063,
+          "value_delta": -642683762.7989467
         },
         {
           "ticker": "BNY",
           "tier": "rank",
-          "chg_w": 0.0333494563970862,
-          "mcap": 100705990477.62787,
-          "value_delta": 3250100938.8139243
+          "chg_w": 0.005640131899972145,
+          "mcap": 99582251231.4418,
+          "value_delta": 558506978.8139299
         },
         {
           "ticker": "CME",
           "tier": "rank",
-          "chg_w": 0.0221671137052033,
-          "mcap": 112069101265.05505,
-          "value_delta": 2430374130.8770814
+          "chg_w": 0.017129648120781216,
+          "mcap": 113493671132.47888,
+          "value_delta": 1911365629.7669647
         },
         {
           "ticker": "GS",
           "tier": "rank",
-          "chg_w": -0.04089534645567905,
-          "mcap": 234459818074.838,
-          "value_delta": -9997152505.383917
+          "chg_w": 0.051858203198457575,
+          "mcap": 243026328710.86798,
+          "value_delta": 11981566240.146063
         },
         {
           "ticker": "BAC",
           "tier": "rank",
-          "chg_w": 0.01029442048881224,
-          "mcap": 338593253818.6433,
-          "value_delta": 3450104503.000018
+          "chg_w": -0.02163162787919659,
+          "mcap": 327690937276.71173,
+          "value_delta": -7245214191.858333
         },
         {
           "ticker": "NDAQ",
           "tier": "rank",
-          "chg_w": 0.04992787487998096,
-          "mcap": 60568634305.41762,
-          "value_delta": 2880258032.579523
+          "chg_w": 0.042121996348978064,
+          "mcap": 61922744772.74715,
+          "value_delta": 2502883192.538337
         }
       ],
-      "leader_avg": 0.017991,
-      "rank_avg": 0.019896,
-      "breadth_gap": -0.001905,
-      "avg": 0.01942,
-      "value_delta_total": 18353216561.017937,
+      "leader_avg": 0.013808,
+      "rank_avg": 0.014775,
+      "breadth_gap": -0.000967,
+      "avg": 0.014533,
+      "value_delta_total": 22688337844.457092,
       "mcap_coverage": "8/8",
-      "advance_decline": "7/8"
+      "advance_decline": "6/8"
     },
     {
       "id": 107,
@@ -2506,37 +2506,37 @@
         {
           "ticker": "V",
           "tier": "leader",
-          "chg_w": 0.06789309523578302,
-          "mcap": 801473065781.9441,
-          "value_delta": 50954994864.94404
+          "chg_w": 0.013996493128493492,
+          "mcap": 802909711323.6925,
+          "value_delta": 11082799924.357025
         },
         {
           "ticker": "MA",
           "tier": "leader",
-          "chg_w": 0.0645810406586691,
-          "mcap": 581039640135.4933,
-          "value_delta": 35247804714.49324
+          "chg_w": 0.01039448261473197,
+          "mcap": 580926382986.8837,
+          "value_delta": 5976308553.041426
         },
         {
           "ticker": "AXP",
           "tier": "rank",
-          "chg_w": 0.017003660422355127,
-          "mcap": 212162654402.47528,
-          "value_delta": 3547225905.0345883
+          "chg_w": 0.0021447001464187654,
+          "mcap": 209923013117.9901,
+          "value_delta": 449258392.4307956
         },
         {
           "ticker": "XYZ",
           "tier": "rank",
-          "chg_w": 0.04647712235243939,
-          "mcap": 46959269144.48547,
-          "value_delta": 2085599055.1452646
+          "chg_w": 0.026544077699921065,
+          "mcap": 47225260300.36926,
+          "value_delta": 1221137022.7966352
         }
       ],
-      "leader_avg": 0.066237,
-      "rank_avg": 0.03174,
-      "breadth_gap": 0.034497,
-      "avg": 0.048989,
-      "value_delta_total": 91835624539.61714,
+      "leader_avg": 0.012195,
+      "rank_avg": 0.014344,
+      "breadth_gap": -0.002149,
+      "avg": 0.01327,
+      "value_delta_total": 18729503892.62588,
       "mcap_coverage": "4/4",
       "advance_decline": "4/4"
     },
@@ -2549,32 +2549,32 @@
         {
           "ticker": "COIN",
           "tier": "leader",
-          "chg_w": -0.016809054697228265,
-          "mcap": 28340276505.11815,
-          "value_delta": -484517539.73629797
+          "chg_w": -0.06112614628488511,
+          "mcap": 25782660917.645554,
+          "value_delta": -1678601120.5119796
         },
         {
           "ticker": "CRCL",
           "tier": "leader",
-          "chg_w": -0.049922900911034684,
-          "mcap": 12645502731.041382,
-          "value_delta": -664472578.506897
+          "chg_w": -0.05510668784309658,
+          "mcap": 11701387230.027588,
+          "value_delta": -682431217.4931037
         },
         {
           "ticker": "SECZ",
           "tier": "rank",
-          "chg_w": 0.03495441059882931,
-          "mcap": 1113681383.2523847,
-          "value_delta": 37613324.74920522
+          "chg_w": -0.05685136089391807,
+          "mcap": 1058079056.7587438,
+          "value_delta": -63779166.73569196
         }
       ],
-      "leader_avg": -0.033366,
-      "rank_avg": 0.034954,
-      "breadth_gap": -0.06832,
-      "avg": -0.010593,
-      "value_delta_total": -1111376793.49399,
+      "leader_avg": -0.058116,
+      "rank_avg": -0.056851,
+      "breadth_gap": -0.001265,
+      "avg": -0.057695,
+      "value_delta_total": -2424811504.740775,
       "mcap_coverage": "3/3",
-      "advance_decline": "1/3"
+      "advance_decline": "0/3"
     },
     {
       "id": 109,
@@ -2585,35 +2585,35 @@
         {
           "ticker": "TWST",
           "tier": "leader",
-          "chg_w": -0.01558865302229484,
-          "mcap": 7491474489.70163,
-          "value_delta": -118631298.59674086
+          "chg_w": 0.09355048245489872,
+          "mcap": 8057357841.366486,
+          "value_delta": 689286617.7329712
         },
         {
           "ticker": "DNA",
           "tier": "rank",
-          "chg_w": -0.09024387662570943,
-          "mcap": 483535769.8925772,
-          "value_delta": -47964659.14453696
+          "chg_w": 0.13389121728478148,
+          "mcap": 526963249.9277315,
+          "value_delta": 62224444.39257716
         }
       ],
-      "leader_avg": -0.015589,
-      "rank_avg": -0.090244,
-      "breadth_gap": 0.074655,
-      "avg": -0.052916,
-      "value_delta_total": -166595957.7412778,
+      "leader_avg": 0.09355,
+      "rank_avg": 0.133891,
+      "breadth_gap": -0.040341,
+      "avg": 0.113721,
+      "value_delta_total": 751511062.1255484,
       "mcap_coverage": "2/2",
-      "advance_decline": "0/2"
+      "advance_decline": "2/2"
     }
   ],
   "windows": {
     "sectors": {
-      "curr": "2026-11-27",
-      "prev": "2026-11-22"
+      "curr": "2026-12-03",
+      "prev": "2026-11-28"
     },
     "themes": {
-      "curr": "2026-11-27",
-      "prev": "2026-11-19"
+      "curr": "2026-12-03",
+      "prev": "2026-11-25"
     }
   },
   "divergence": [
@@ -2621,10 +2621,10 @@
       "code": "A",
       "title": "美債殖利率飆升 + 黃金/防禦股暴漲",
       "truth": "Smart Money 不計代價逃離信用體系，定價地緣危機或通膨爆發",
-      "hit": false,
+      "hit": true,
       "evidence": {
-        "2Y Δbp": -2.0,
-        "Gold %": -0.004613
+        "2Y Δbp": 25.0,
+        "Gold %": 0.066491
       }
     },
     {
@@ -2633,18 +2633,18 @@
       "truth": "用少數權值股拉指數，護盤掩護出貨，暗中抽離流動性",
       "hit": false,
       "evidence": {
-        "龍頭−其餘 平均差": -0.0222
+        "龍頭−其餘 平均差": -0.009
       }
     },
     {
       "code": "C",
       "title": "DXY 強勢大漲 + 風險資產同步暴漲",
       "truth": "全球法幣信任危機，資金進行逃命式搶購",
-      "hit": false,
+      "hit": true,
       "evidence": {
-        "DXY %": 0.001097,
-        "BTC %": 0.006667,
-        "NDX %": 0.007894
+        "DXY %": 0.013215,
+        "BTC %": -0.110593,
+        "NDX %": 0.060049
       }
     },
     {
@@ -2653,8 +2653,8 @@
       "truth": "媒體造神誘多，私下準備關門",
       "hit": false,
       "evidence": {
-        "HY OAS Δ": 0.010000000000000231,
-        "S&P %": 0.016954
+        "HY OAS Δ": -0.29000000000000004,
+        "S&P %": 0.031074
       }
     },
     {
@@ -2663,8 +2663,8 @@
       "truth": "資金從博弈型市場撤退，轉向實體過路費資產",
       "hit": false,
       "evidence": {
-        "Frontier 平均 %": 0.0172,
-        "Infra 龍頭 %": -0.020714
+        "Frontier 平均 %": 0.1306,
+        "Infra 龍頭 %": 0.071855
       }
     },
     {
@@ -2673,9 +2673,9 @@
       "truth": "有第四條水管在動 —— 通貨、其他負債或資本項，不在 WALCL−TGA−RRP 的視野內",
       "hit": false,
       "evidence": {
-        "Δ淨流動性": -50746,
-        "Δ準備金": -73131,
-        "缺口": 22385
+        "Δ淨流動性": -22384,
+        "Δ準備金": -17426,
+        "缺口": -4958
       }
     }
   ],
