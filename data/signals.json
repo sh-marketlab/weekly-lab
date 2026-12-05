@@ -109,7 +109,11 @@
      "peers": -10.77,
      "excess": 10.9
     },
-    "4": null,
+    "4": {
+     "ret": 1.1,
+     "peers": -4.33,
+     "excess": 5.43
+    },
     "8": null
    },
    "perf_confirm": null,
@@ -351,7 +355,11 @@
      "peers": -9.33,
      "excess": 0.82
     },
-    "4": null,
+    "4": {
+     "ret": -15.03,
+     "peers": -1.64,
+     "excess": -13.39
+    },
     "8": null
    },
    "perf_confirm": null,
@@ -1727,6 +1735,128 @@
    "snapshots": [],
    "name": null
   },
+  "CVX@2025-W51": {
+   "key": "CVX@2025-W51",
+   "t": "CVX",
+   "sec": "石油",
+   "start": "2025-W51",
+   "start_date": "2025-12-19",
+   "weeks": [
+    "2025-W51"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "CVX",
+    "sec": "石油",
+    "rel": 0.1,
+    "peers": -0.03,
+    "rv": 2.37,
+    "clv": -0.161,
+    "ret": -1.49,
+    "peers_ret": -1.7
+   },
+   "perf": {
+    "1": {
+     "ret": 1.54,
+     "peers": 0.81,
+     "excess": 0.73
+    },
+    "2": {
+     "ret": 5.52,
+     "peers": 5.44,
+     "excess": 0.08
+    },
+    "4": {
+     "ret": 12.53,
+     "peers": 9.34,
+     "excess": 3.19
+    },
+    "8": {
+     "ret": 24.36,
+     "peers": 20.33,
+     "excess": 4.02
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W15",
+    "date": "2026-04-10",
+    "ret": 28.86,
+    "excess": -10.76
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-05",
+   "backfill": true,
+   "news": {
+    "2025-W51": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
+  "XOM@2025-W51": {
+   "key": "XOM@2025-W51",
+   "t": "XOM",
+   "sec": "石油",
+   "start": "2025-W51",
+   "start_date": "2025-12-19",
+   "weeks": [
+    "2025-W51"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "XOM",
+    "sec": "石油",
+    "rel": 0.35,
+    "peers": -0.11,
+    "rv": 2.73,
+    "clv": -0.031,
+    "ret": -1.79,
+    "peers_ret": -1.6
+   },
+   "perf": {
+    "1": {
+     "ret": 2.07,
+     "peers": 0.63,
+     "excess": 1.45
+    },
+    "2": {
+     "ret": 5.11,
+     "peers": 5.57,
+     "excess": -0.47
+    },
+    "4": {
+     "ret": 11.31,
+     "peers": 9.74,
+     "excess": 1.57
+    },
+    "8": {
+     "ret": 28.07,
+     "peers": 19.1,
+     "excess": 8.97
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W08",
+    "date": "2026-02-20",
+    "ret": 27.06,
+    "excess": 1.65
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-05",
+   "backfill": true,
+   "news": {
+    "2025-W51": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
   "BE@2026-W31": {
    "key": "BE@2026-W31",
    "t": "BE",
@@ -1820,7 +1950,11 @@
      "peers": -13.56,
      "excess": -9.69
     },
-    "4": null,
+    "4": {
+     "ret": -24.61,
+     "peers": -3.19,
+     "excess": -21.43
+    },
     "8": null
    },
    "perf_confirm": null,
@@ -2170,67 +2304,6 @@
    "snapshots": [],
    "name": "IonQ, Inc."
   },
-  "VRTX@2025-W51": {
-   "key": "VRTX@2025-W51",
-   "t": "VRTX",
-   "sec": "長壽",
-   "start": "2025-W51",
-   "start_date": "2025-12-19",
-   "weeks": [
-    "2025-W51"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "VRTX",
-    "sec": "長壽",
-    "rel": 8.38,
-    "peers": -0.8,
-    "rv": 2.64,
-    "clv": 0.183,
-    "ret": 0.92,
-    "peers_ret": -1.43
-   },
-   "perf": {
-    "1": {
-     "ret": 1.47,
-     "peers": 0.15,
-     "excess": 1.32
-    },
-    "2": {
-     "ret": -0.89,
-     "peers": -1.04,
-     "excess": 0.15
-    },
-    "4": {
-     "ret": -3.25,
-     "peers": 13.07,
-     "excess": -16.32
-    },
-    "8": {
-     "ret": 7.73,
-     "peers": 4.46,
-     "excess": 3.28
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W13",
-    "date": "2026-03-27",
-    "ret": -5.07,
-    "excess": 0.3
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-03",
-   "backfill": true,
-   "news": {
-    "2025-W51": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
   "TWST@2026-W06": {
    "key": "TWST@2026-W06",
    "t": "TWST",
@@ -2329,7 +2402,11 @@
      "peers": -4.23,
      "excess": -15.03
     },
-    "8": null
+    "8": {
+     "ret": -26.38,
+     "peers": -11.3,
+     "excess": -15.08
+    }
    },
    "perf_confirm": null,
    "exit": {
@@ -2519,7 +2596,11 @@
      "peers": -5.25,
      "excess": -7.91
     },
-    "8": null
+    "8": {
+     "ret": -15.0,
+     "peers": -13.19,
+     "excess": -1.8
+    }
    },
    "perf_confirm": null,
    "exit": {
@@ -2632,7 +2713,11 @@
      "peers": 6.0,
      "excess": -2.8
     },
-    "2": null,
+    "2": {
+     "ret": 11.1,
+     "peers": 14.23,
+     "excess": -3.13
+    },
     "4": null,
     "8": null
    },
@@ -3029,6 +3114,140 @@
    "snapshots": [],
    "name": "Snowflake Inc."
   },
+  "SNOW@2026-W49": {
+   "key": "SNOW@2026-W49",
+   "t": "SNOW",
+   "sec": "AI軟體",
+   "start": "2026-W49",
+   "start_date": "2026-12-04",
+   "weeks": [
+    "2026-W49"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "SNOW",
+    "sec": "AI軟體",
+    "rel": 5.23,
+    "peers": -4.95,
+    "rv": 2.25,
+    "clv": -0.026,
+    "ret": 6.12,
+    "peers_ret": -2.5
+   },
+   "perf": {
+    "1": null,
+    "2": null,
+    "4": null,
+    "8": null
+   },
+   "perf_confirm": null,
+   "exit": null,
+   "status": "首次・等下週確認",
+   "first_seen": "2026-12-05",
+   "backfill": false,
+   "news": {
+    "2026-W49": {
+     "window": [
+      "2026-11-27",
+      "2026-12-05"
+     ],
+     "query": "(\"SNOW\" OR \"Snowflake\") stock",
+     "checked": "2026-12-05",
+     "status": "有消息",
+     "tags": [
+      "財報",
+      "合約／訂單"
+     ],
+     "earnings": "2026-12-02",
+     "headlines": [
+      {
+       "title": "Snowflake Stock Surges After a Revenue Beat. Its Microsoft Deal Just Got Bigger.",
+       "source": "Barron's",
+       "date": "2026-12-02",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeWg1YnNrX2JzdUVFNDFVWGxKRTNsdDBMTmhabFVHejhLYjF6LU5hZE9SM21tYmJIbURuSFczYUc4MzVyMjlKQU9aTmE4U0dLUWxyNDA4V21Yazg0LXgwQVlaUWt6QWJRNWxOX1FqeHBLTklPcEVUUV9Bc1RGRmYyQw?oc=5",
+       "tags": [
+        "財報",
+        "合約／訂單"
+       ]
+      },
+      {
+       "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+       "source": "Yahoo Finance",
+       "date": "2026-12-03",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUS12dkY0U0c5WHJFYU43TkNsbUpkeV85SkxsN0R4TWdRU0dKX1JWUnVKSDBxb3U1Z2VKYk8yZTV1UjFQN0dZalZROGVtS3JzY0NNVkFQNktDVU9OdTZHd3pHQ2F1LVVvTDYzdVdJc2M1cXFiOGVIaVBmT1V5M2JDY3hwcmtfTG02TkNUdlNLdUpza1dLaGZEdzdHV0xWTHZzT0RNT3QzUXl6U3o0QzlCVnRLNVJYenJBQ28xeFM2OA?oc=5",
+       "tags": [
+        "財報",
+        "合約／訂單"
+       ]
+      },
+      {
+       "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+       "source": "MarketWatch",
+       "date": "2026-12-03",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3h6S3ZSVmtuVjdqX2YxeGNOVVdMc3VuQlN4d2NWaFBJVUxvQzBjajNGeGdQRXlhXzlsczhmNDlSOXZLenpBN2gxMWVuN09ZX1EyaGg4alBUanBKNFBGbkdaTWt5aXlueWtGLURjV0NrbjNSNVJXYmh5VFozc2ZWWDlIOWtyeE5oclZPbXhzcFZrUVVfWXNHOHN1MzBDUDZMelN3N2JoX1FJYTU4ZEhObm5pdVM?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+       "source": "CNBC",
+       "date": "2026-12-02",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNm1jNFJfQW1SYWJUSEFreW9Bc3lQdDRrQ29LX2h5SFNKOWFYX1hpZmJnRER1S1FOVVVzME5aT0JQVXFLZFpvaHlpTjljV0ZGRU80UzFZT3VzbFROaUdidHVCd3hlVmYtRHpfbDdxVWhfWlMyUWw4Ym5abzRGWC00NtIBhgFBVV95cUxQa1d4bE0xYWlxaEU3bzBYLUVXYTRoWnBreWp2VEktVlVqUmtfUFdQLW5PT2R2czFCcFE0Q0RsdkFndEdKN3ExRmJ0MHhJZzFCMG1PS3ZxeWNsY24ySzJTb3ZKRUZkc2I1Ri16UVlSWTlPMHEwd1dvV0ZsRjVhVHlDTUtjd3ZiZw?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "Snowflake Stock Surges on Soaring Sales",
+       "source": "The Motley Fool",
+       "date": "2026-12-03",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0hyZjN2bElmS1BNbGpyM2hHeVZCUVQtMzVzQ212ZG1mcVZXNjBwaGJ1S2dRdlB0cjg1cXBkbDYxVThGRDFYT2Vjd1pWVldtbkxfRFgyT1k5eTFraGFsbkg4NW53ZjFoallNa2pVN0NBVEJyMmN0N3pLSFROUlg3UVROZnl2cU4wVUE?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss",
+       "source": "SiliconANGLE",
+       "date": "2026-12-03",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZkswWmZLd1czLTVvbEdCUFAwbnBjUmtFcUZ1dzdXOVdEeWg4YnRHbVNPemxNaVZ5LUUtM2RHbHF5Z3dMY3V2alZEc0xhVnYwOVRjUVMzU2JzRUlxQ09obk9nMk40ZlllNVJfWXZrSEpKSUNTTm0zSWhuM2cxNXdlUVBPYno0TjJ5ZGdhbmFBM2NkWjVnVC00OGNIdGJtTnFxWVFnV3lEX1R2cUVUeVl4b2VSZVl2RzBmdDVmNnpB?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "Snowflake Earnings Mixed As AI Drives Revenue Beat, Impacts Margins",
+       "source": "Investor's Business Daily",
+       "date": "2026-12-03",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQmZtMUtYa3VmM1JFaEQ1bDNIUF9XaXloZFVVcE82OGtpWHpqZlM5aXpQQ2pKZ19EeFNMMGxiSGJCX2VBd3Uwd3JKLWtHbkExTWNuNmxXNmU4ejBjUUg1OFozeVJ5a3oyQ01xZ1htU3ROb3BLNmczSXJVUmtlU3VjcnNWa19MUQ?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "Snowflake Just Proved Why It Is One of the Best AI Stocks to Buy in December. This Is Where the Stock Will Be in 2027",
+       "source": "Nasdaq",
+       "date": "2026-12-04",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYThQVG1tbXNlZ19VQm5veWpWbTVobUoxV29vYVpsamd1aWhQa0huVkRPd1ktd0cxTm5ROWtnUFlhLS02S2RGc0t4NXZvWVc2aS1zNjhBR0owZUxuN0JVRE9oaG43R3UyaGtoNlhtR25CS0laaHRJRm1pTk5nU0JKQTBUZVBaWWhWdHZTNUdwaktYZXBqNDhKSG9ROFpWLUhCRmZFT1BZTm43MVpmWHVJV0ZZZ3FFTFlw?oc=5",
+       "tags": []
+      }
+     ]
+    }
+   },
+   "snapshots": [
+    {
+     "date": "2026-12-05",
+     "name": "Snowflake Inc.",
+     "type": "EQUITY",
+     "short_pct_float": 0.051,
+     "short_chg": -0.057,
+     "inst_pct": 0.839,
+     "inst_top_up": 7,
+     "inst_top_down": 3
+    }
+   ],
+   "name": "Snowflake Inc."
+  },
   "BSY@2026-W38": {
    "key": "BSY@2026-W38",
    "t": "BSY",
@@ -3176,7 +3395,11 @@
      "peers": -12.91,
      "excess": 5.37
     },
-    "4": null,
+    "4": {
+     "ret": -3.89,
+     "peers": -7.74,
+     "excess": 3.85
+    },
     "8": null
    },
    "perf_confirm": null,
@@ -3303,7 +3526,11 @@
      "peers": 9.38,
      "excess": -2.55
     },
-    "2": null,
+    "2": {
+     "ret": 35.91,
+     "peers": 37.92,
+     "excess": -2.01
+    },
     "4": null,
     "8": null
    },
@@ -3627,14 +3854,18 @@
     "peers_ret": 5.35
    },
    "perf": {
-    "1": null,
+    "1": {
+     "ret": 23.99,
+     "peers": 26.87,
+     "excess": -2.88
+    },
     "2": null,
     "4": null,
     "8": null
    },
    "perf_confirm": null,
    "exit": null,
-   "status": "首次・等下週確認",
+   "status": "未確認",
    "first_seen": "2026-11-28",
    "backfill": false,
    "news": {
@@ -3742,128 +3973,6 @@
     }
    ],
    "name": "Zscaler, Inc."
-  },
-  "EQIX@2025-W51": {
-   "key": "EQIX@2025-W51",
-   "t": "EQIX",
-   "sec": "資料中心",
-   "start": "2025-W51",
-   "start_date": "2025-12-19",
-   "weeks": [
-    "2025-W51"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "EQIX",
-    "sec": "資料中心",
-    "rel": 3.6,
-    "peers": -0.62,
-    "rv": 1.66,
-    "clv": 0.178,
-    "ret": 1.09,
-    "peers_ret": -3.09
-   },
-   "perf": {
-    "1": {
-     "ret": 0.63,
-     "peers": 2.83,
-     "excess": -2.2
-    },
-    "2": {
-     "ret": 0.74,
-     "peers": 2.87,
-     "excess": -2.13
-    },
-    "4": {
-     "ret": 5.7,
-     "peers": 8.29,
-     "excess": -2.59
-    },
-    "8": {
-     "ret": 26.06,
-     "peers": 16.58,
-     "excess": 9.48
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W04",
-    "date": "2026-01-23",
-    "ret": 4.32,
-    "excess": -1.08
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-03",
-   "backfill": true,
-   "news": {
-    "2025-W51": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": "Equinix, Inc."
-  },
-  "DLR@2025-W51": {
-   "key": "DLR@2025-W51",
-   "t": "DLR",
-   "sec": "資料中心",
-   "start": "2025-W51",
-   "start_date": "2025-12-19",
-   "weeks": [
-    "2025-W51"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "DLR",
-    "sec": "資料中心",
-    "rel": 2.79,
-    "peers": -0.21,
-    "rv": 1.67,
-    "clv": -0.127,
-    "ret": -1.59,
-    "peers_ret": -1.75
-   },
-   "perf": {
-    "1": {
-     "ret": 3.35,
-     "peers": 1.48,
-     "excess": 1.87
-    },
-    "2": {
-     "ret": 3.36,
-     "peers": 1.56,
-     "excess": 1.8
-    },
-    "4": {
-     "ret": 9.07,
-     "peers": 6.61,
-     "excess": 2.47
-    },
-    "8": {
-     "ret": 20.65,
-     "peers": 19.28,
-     "excess": 1.37
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W20",
-    "date": "2026-05-15",
-    "ret": 26.54,
-    "excess": 5.86
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-03",
-   "backfill": true,
-   "news": {
-    "2025-W51": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
   },
   "DLR@2026-W25": {
    "key": "DLR@2026-W25",
