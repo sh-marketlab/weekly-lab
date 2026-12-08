@@ -14,7 +14,8 @@
   "PANW": "Palo Alto Networks, Inc.",
   "ZS": "Zscaler, Inc.",
   "EQIX": "Equinix, Inc.",
-  "META": "Meta Platforms, Inc."
+  "META": "Meta Platforms, Inc.",
+  "COIN": "Coinbase Global, Inc."
  },
  "episodes": {
   "AAPL@2026-W26": {
@@ -32,32 +33,32 @@
     "t": "AAPL",
     "sec": "科技",
     "rel": 0.74,
-    "peers": -6.31,
+    "peers": -2.8,
     "rv": 1.9,
     "clv": -0.124,
     "ret": -4.78,
-    "peers_ret": -6.44
+    "peers_ret": -5.65
    },
    "perf": {
     "1": {
      "ret": 8.76,
-     "peers": 4.29,
-     "excess": 4.47
+     "peers": 4.36,
+     "excess": 4.4
     },
     "2": {
      "ret": 11.11,
-     "peers": 10.02,
-     "excess": 1.1
+     "peers": 8.89,
+     "excess": 2.22
     },
     "4": {
      "ret": 17.35,
-     "peers": -1.37,
-     "excess": 18.73
+     "peers": -0.76,
+     "excess": 18.11
     },
     "8": {
      "ret": 9.1,
-     "peers": 4.06,
-     "excess": 5.05
+     "peers": 8.35,
+     "excess": 0.76
     }
    },
    "perf_confirm": null,
@@ -65,7 +66,7 @@
     "week": "2026-W31",
     "date": "2026-07-31",
     "ret": 8.86,
-    "excess": 6.72
+    "excess": 2.98
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -93,27 +94,27 @@
     "t": "AAPL",
     "sec": "科技",
     "rel": 2.15,
-    "peers": -7.29,
+    "peers": -5.11,
     "rv": 1.54,
     "clv": -0.063,
     "ret": -0.66,
-    "peers_ret": -2.01
+    "peers_ret": -1.4
    },
    "perf": {
     "1": {
      "ret": 4.14,
-     "peers": 1.44,
-     "excess": 2.7
+     "peers": 0.99,
+     "excess": 3.15
     },
     "2": {
      "ret": 0.13,
-     "peers": -11.22,
-     "excess": 11.36
+     "peers": -10.77,
+     "excess": 10.9
     },
     "4": {
      "ret": 1.1,
-     "peers": -2.19,
-     "excess": 3.29
+     "peers": -4.33,
+     "excess": 5.43
     },
     "8": null
    },
@@ -217,32 +218,32 @@
     "t": "GOOG",
     "sec": "科技",
     "rel": 29.54,
-    "peers": -5.07,
+    "peers": -5.47,
     "rv": 1.57,
     "clv": 0.595,
     "ret": 11.95,
-    "peers_ret": -1.14
+    "peers_ret": -1.35
    },
    "perf": {
     "1": {
      "ret": 3.61,
-     "peers": 4.91,
-     "excess": -1.3
+     "peers": 4.12,
+     "excess": -0.51
     },
     "2": {
      "ret": 2.64,
-     "peers": 5.64,
-     "excess": -3.01
+     "peers": 5.0,
+     "excess": -2.37
     },
     "4": {
      "ret": -1.77,
-     "peers": 6.84,
-     "excess": -8.61
+     "peers": 7.18,
+     "excess": -8.95
     },
     "8": {
      "ret": -12.61,
-     "peers": -5.42,
-     "excess": -7.19
+     "peers": -6.15,
+     "excess": -6.46
     }
    },
    "perf_confirm": null,
@@ -250,7 +251,7 @@
     "week": "2026-W21",
     "date": "2026-05-22",
     "ret": -1.0,
-    "excess": -6.48
+    "excess": -5.77
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -262,6 +263,194 @@
    },
    "snapshots": [],
    "name": null
+  },
+  "MSFT@2026-W26": {
+   "key": "MSFT@2026-W26",
+   "t": "MSFT",
+   "sec": "科技",
+   "start": "2026-W26",
+   "start_date": "2026-06-26",
+   "weeks": [
+    "2026-W26"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "MSFT",
+    "sec": "科技",
+    "rel": 14.77,
+    "peers": -5.14,
+    "rv": 1.84,
+    "clv": 0.011,
+    "ret": -1.69,
+    "peers_ret": -6.16
+   },
+   "perf": {
+    "1": {
+     "ret": 4.7,
+     "peers": 5.04,
+     "excess": -0.34
+    },
+    "2": {
+     "ret": 3.25,
+     "peers": 10.2,
+     "excess": -6.95
+    },
+    "4": {
+     "ret": 2.34,
+     "peers": 1.75,
+     "excess": 0.59
+    },
+    "8": {
+     "ret": 29.81,
+     "peers": 4.9,
+     "excess": 24.91
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W34",
+    "date": "2026-08-21",
+    "ret": 29.81,
+    "excess": 24.91
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-08",
+   "backfill": true,
+   "news": {
+    "2026-W26": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": "Microsoft Corporation"
+  },
+  "MSFT@2026-W45": {
+   "key": "MSFT@2026-W45",
+   "t": "MSFT",
+   "sec": "科技",
+   "start": "2026-W45",
+   "start_date": "2026-11-06",
+   "weeks": [
+    "2026-W45"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "MSFT",
+    "sec": "科技",
+    "rel": 5.77,
+    "peers": -5.72,
+    "rv": 1.52,
+    "clv": -0.108,
+    "ret": 1.67,
+    "peers_ret": -1.78
+   },
+   "perf": {
+    "1": {
+     "ret": -1.27,
+     "peers": 1.89,
+     "excess": -3.16
+    },
+    "2": {
+     "ret": -8.51,
+     "peers": -9.33,
+     "excess": 0.82
+    },
+    "4": {
+     "ret": -15.03,
+     "peers": -1.64,
+     "excess": -13.39
+    },
+    "8": null
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W47",
+    "date": "2026-11-20",
+    "ret": -8.51,
+    "excess": 0.82
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-08",
+   "backfill": true,
+   "news": {
+    "2026-W45": {
+     "window": [
+      "2026-10-30",
+      "2026-11-07"
+     ],
+     "query": "(\"MSFT\" OR \"Microsoft\") stock",
+     "checked": "2026-12-08",
+     "status": "有消息",
+     "tags": [
+      "財報"
+     ],
+     "earnings": null,
+     "headlines": [
+      {
+       "title": "Microsoft Just Revealed a $677 Billion Reason to Buy Its Stock",
+       "source": "Yahoo Finance",
+       "date": "2026-11-02",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRUJBeDZkZHk3ZlR5WXA2U2JGdS1nYnBfc0UwazNMaTlvWnRhLVY1dG9sVl9tZVBCZjFxbk1maTdaWk1GOG5OdnJBWWxDS3hMdVRzdTdJYUxyeXlWMmYyeGRjQlBVS25XZERVMC1MT3ZQVURXTkpzSmUtc3V1MVdnbWd4MGdDTnN0YXVZY0JoM0F2S2VIS3E1QmFyN1VBaXU5Tmc?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Microsoft: The Selloff Proved Why It's Different",
+       "source": "Seeking Alpha",
+       "date": "2026-11-06",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2RXQmpheW5IZ2NETUxCVGxIbUk4ZnZpNnpSLU40d3QxdXNIX1lsMkdka0pSaUdLU3BJLWlvMkNxNkZKUGlhVnBaT3BlNkcyclRic0hleFRuVXFnb2tZSzNtRFQxQS1GbHc4ZHBURVl0MF9qNVlVZWU5Q0NqeXpYS2RfYkVzZUJxYldMTXAyc1A?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Microsoft Shares Are Down 2% Since Earnings. Is the Stock a Buy?",
+       "source": "Morningstar",
+       "date": "2026-11-04",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWFBMb3NlLVBVVU5zTE1NTk9jRFZvMURNbDBqWS1mQUhDY2pLN21GMzJoQmtabmFScVBHb2xINGJkeEFsQmdMSHQyM0NsRk5MdlJ0bktOYWRGcnhwbkw1VFc1dmVpck53SUluZWNVM3lCT2pHWTZ0dmVPYl90WFRPMVFUN2xBWDFNOVlJa1VRRUNOYTdy?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "What's Going on With Microsoft Stock on Wednesday?",
+       "source": "Benzinga",
+       "date": "2026-11-04",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVhBNThEMG02b1Fmc2xKZnktTDJUbGU5SkdxNFlDR0RLUjFPY1dudnZaZnRKZzdSUllHNTNnMUQwSk0zSXFmNnRBZkVhXzdfQU1tMEFsSXo3RmZZWVVySUpEV0ZKZlk1LVZrcjFoeURsWUVRd0pGQUdiNV9vWlhYYk81QWVUY0VrdEJFcGFyYU1SUldPVTJHeDYzN0VuaEl1WS1R?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Microsoft stock jumps 6.6% as AI power stocks sink",
+       "source": "Opening Bell Daily",
+       "date": "2026-11-05",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Q1FNM2EteUExdS13eVhfMGZWWm9ESVVmSkJpM1VSSmN6azNaMjIwQ1lqejZWUGtUbUJ4TjQtVzVSRktpODdMSEpRbkdma19SV3lENW90Q2ZLWHEwN1NBZzlPamxvTU92S0N1WkJ4eGtZR1IzdnNYUzRPUjBxYUE?oc=5",
+       "tags": []
+      },
+      {
+       "title": "What Will Decide Microsoft Stock Over The Next Six Months?",
+       "source": "Trefis",
+       "date": "2026-11-04",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOXzhvMzhjRFFsQ3lUY2w3R295c0hKUFZ5eWRlQU8wbHdTVEY4LWR6YUtQc21JeTdiVXlLRmE3cDRMaTNLdnBsaXRjTWZWWklOY3dOc2tuUGtUX0wyYktscUNMT0lnRTNQaU81cFdHQUh2YzFUNEtuMFFWRUpoRXNNUkxLV1VqQ3dVdEdHRHdRUjdCV2JEYkJaZm9lVjlRVDdTNGVMQXlCcHhNSWxTOVVBTG1UeGRPazBjMmc?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Forget the 12-Month Squeeze: Microsoft Is Primed for an Explosive AI Payoff",
+       "source": "24/7 Wall St.",
+       "date": "2026-11-04",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdkpnZnA5b1dlU3FEaXp5Y2NZOFVFc2h2YmduaWJpcXd1SDIzSV9mOGQzTldKMG93YkpEU2NnejRvc2MzU3BnbGdXZC05TEVuRExQdm5RVGh1T3FqR1BGQ1hvUUMzM1R2TjNIQndxUURkUWpiOEJvRmZOT3Jrb2FvWkZyX3EySE56Q3VDQkJGTzF4TUttY2VVT0VhZTdibTgzN3FISHRNdFl2Q2NYY3JTNVE1NWV3SzRKTnc?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Why The Blue Tsunami Rattled AI Stocks",
+       "source": "Investor's Business Daily",
+       "date": "2026-11-06",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR3I4UU9QU2JrM2NTakhrNVFBVGFuU2p2RlhnWjR1VUZYb01NYXdSN0JzVGhycjdKb1ZBeXJtRlppWlJ0aWxYcEczLW1Nb3dqVUp3WFExRGE3VlRYdld1b0xjd0FKTHg1N3ZpSy0tUkZsVWRjQnlWU1dHaHlUZXlRbHk2OVBZYWNDbTdmRG9XdXVRR19EeklsekNRM3hsSUdBWWpPTGl3RkZCX19FOEx4WDN2MA?oc=5",
+       "tags": []
+      }
+     ]
+    }
+   },
+   "snapshots": [],
+   "name": "Microsoft Corporation"
   },
   "AMZN@2026-W26": {
    "key": "AMZN@2026-W26",
@@ -278,32 +467,32 @@
     "t": "AMZN",
     "sec": "科技",
     "rel": 0.8,
-    "peers": -6.32,
+    "peers": -2.81,
     "rv": 2.17,
     "clv": 0.014,
     "ret": -4.79,
-    "peers_ret": -6.43
+    "peers_ret": -5.64
    },
    "perf": {
     "1": {
      "ret": 4.29,
-     "peers": 5.18,
-     "excess": -0.9
+     "peers": 5.1,
+     "excess": -0.81
     },
     "2": {
      "ret": 5.44,
-     "peers": 11.15,
-     "excess": -5.72
+     "peers": 9.84,
+     "excess": -4.4
     },
     "4": {
      "ret": -0.25,
-     "peers": 2.15,
-     "excess": -2.4
+     "peers": 2.18,
+     "excess": -2.43
     },
     "8": {
      "ret": 11.15,
-     "peers": 3.65,
-     "excess": 7.5
+     "peers": 8.01,
+     "excess": 3.14
     }
    },
    "perf_confirm": null,
@@ -311,7 +500,7 @@
     "week": "2026-W34",
     "date": "2026-08-21",
     "ret": 11.15,
-    "excess": 7.5
+    "excess": 3.14
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -324,189 +513,62 @@
    "snapshots": [],
    "name": null
   },
-  "AMZN@2026-W31": {
-   "key": "AMZN@2026-W31",
-   "t": "AMZN",
-   "sec": "科技",
-   "start": "2026-W31",
-   "start_date": "2026-07-31",
-   "weeks": [
-    "2026-W31"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "AMZN",
-    "sec": "科技",
-    "rel": 55.31,
-    "peers": -4.85,
-    "rv": 1.71,
-    "clv": 0.083,
-    "ret": 17.0,
-    "peers_ret": -1.09
-   },
-   "perf": {
-    "1": {
-     "ret": 1.07,
-     "peers": 4.81,
-     "excess": -3.74
-    },
-    "2": {
-     "ret": -3.29,
-     "peers": 4.71,
-     "excess": -8.0
-    },
-    "4": {
-     "ret": -1.9,
-     "peers": 4.8,
-     "excess": -6.69
-    },
-    "8": {
-     "ret": -8.07,
-     "peers": 14.63,
-     "excess": -22.69
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W34",
-    "date": "2026-08-21",
-    "ret": -4.77,
-    "excess": -8.45
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-05",
-   "backfill": true,
-   "news": {
-    "2026-W31": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
-  "META@2026-W39": {
-   "key": "META@2026-W39",
+  "META@2026-W05": {
+   "key": "META@2026-W05",
    "t": "META",
    "sec": "科技",
-   "start": "2026-W39",
-   "start_date": "2026-09-25",
+   "start": "2026-W05",
+   "start_date": "2026-01-30",
    "weeks": [
-    "2026-W39"
+    "2026-W05"
    ],
    "confirmed": null,
    "confirm_date": null,
    "at_start": {
     "t": "META",
     "sec": "科技",
-    "rel": 33.63,
-    "peers": -0.09,
-    "rv": 1.63,
-    "clv": 0.093,
-    "ret": 12.99,
-    "peers_ret": 0.46
+    "rel": 39.24,
+    "peers": -6.33,
+    "rv": 1.88,
+    "clv": 0.16,
+    "ret": 8.76,
+    "peers_ret": -0.37
    },
    "perf": {
     "1": {
-     "ret": -3.14,
-     "peers": 0.38,
-     "excess": -3.52
+     "ret": -7.68,
+     "peers": -3.96,
+     "excess": -3.73
     },
     "2": {
-     "ret": -4.39,
-     "peers": 2.1,
-     "excess": -6.49
+     "ret": -10.71,
+     "peers": -6.99,
+     "excess": -3.71
     },
     "4": {
-     "ret": -14.51,
-     "peers": -2.39,
-     "excess": -12.12
+     "ret": -9.54,
+     "peers": -6.77,
+     "excess": -2.76
     },
     "8": {
-     "ret": -25.39,
-     "peers": -14.9,
-     "excess": -10.48
+     "ret": -26.56,
+     "peers": -14.16,
+     "excess": -12.4
     }
    },
    "perf_confirm": null,
    "exit": {
-    "week": "2026-W41",
-    "date": "2026-10-09",
-    "ret": -4.39,
-    "excess": -6.49
+    "week": "2026-W07",
+    "date": "2026-02-13",
+    "ret": -10.71,
+    "excess": -3.71
    },
    "status": "未確認",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-08",
    "backfill": true,
    "news": {
-    "2026-W39": {
-     "window": [
-      "2026-09-18",
-      "2026-09-26"
-     ],
-     "query": "(\"META\" OR \"Meta Platforms\") stock",
-     "checked": "2026-12-05",
-     "status": "有新聞・無明確催化劑",
-     "tags": [],
-     "earnings": null,
-     "headlines": [
-      {
-       "title": "Meta (META) Stock Trades Up, Here Is Why",
-       "source": "Yahoo Finance",
-       "date": "2026-09-21",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUFYa0JKa0VRd25SY21oTll0Mi1WcFpEOXhhVERJb0g3Z2U5a3dyY3NlMVVtRFZDRzcySWFwbU9SbG02amw0NXFQQlYtRzZOTkNzNlNJR0dXQURzVzdGUEVFS0VsRVBEdWRJd29UbTMyN093MERUUmVrbmVOc1oySkZLVFpNdmRfT00xbHVCcVpRRjl2b3c?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Meta Stock Is Surging: What's Happening Today?",
-       "source": "Benzinga",
-       "date": "2026-09-21",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2wtRW5PV3dNTnM5YzhpemwySWwzekVXVGYyb1hhRHozWXd4aHFwU0tLcUF1ZVFkR1c2YnhiUVpIT2oxcExTekM0UzFkRzM1TUxHUDF5S3NrRFppTW1iNHRvSjhGcHBoUHFmRFlzNm5HNndMN0k1cTl3YTBRUE01dkdXdlBCQmhUZmtVb0xOZjZKNGx4S1J4UVhfeTdUdjJCNHZSbGJSNA?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Why Meta Platforms Stock Skyrocketed Today",
-       "source": "The Motley Fool",
-       "date": "2026-09-21",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdS1ROWZPNXVURnpCRlBnZXlCWWNRa0Y4RlllWWZvRzRWQ044T0RfOFhRV3NrYUlCZ0NpTmpWcjl0MndPMGd2U2ZOOUlLT3l2cVdMZ0FuaUhpSmE2ejAwM3BBYlR6ZVNBT2pqTm5zN2xocnhkM0JDYlRsdmhLa3Q3Ukx1MllZQzROcDRNZ1Rn?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Meta’s Best Month Since 2013 Has It on Cusp of $2 Trillion Level",
-       "source": "Bloomberg.com",
-       "date": "2026-09-25",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUhUQ2ROdldVM1FWX19aS0xtSmpPSFNnZVltQzlrbjhBRVpnbWwwWUlNYkp3d3JvUEl5LUNUN2xpemFFNzlrRGN4bEhpSG4tOFVJc0lCZDZTMG05dVRxWFFOVkswcnFwS3hKNjhJbWVOQkZXcGFhNnZHdDVDN0s2YUc2Wjg3VHpvNVF4SVNWOUxtTlk5R09YLTQyUW94S0lBQXVlNEMwcUFBZFJIYXI3X29PaTI?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Here’s How Much Traders See Meta Stock Moving After Connect Event This Week",
-       "source": "Investopedia",
-       "date": "2026-09-21",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSS1nYWJMMFVGUGFfdzY2UlRKdHZOLXFOVDVVN193eExJeG9yM0UwcC1fVWx1MnZ4ZkpRZHJLNmxiSDhQRmRmdVNEMWlZXzBlenhrd0pXWXhlVVZITTBJUEtzTFRheU9jZEprYnFHZV9hOE40LWxKdmdpMklVcndSRXVXSXpDNDlldlpzSl9paG9vMjRoX1ExSWZJdjlFZEd3eHhxUEVDQUtaQ3dQakJIS0w5V0Y?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Meta Stock Is Having Its Best Month Since 2013. History Says Every 20% Month Has Led to Gains a Year Later.",
-       "source": "Yahoo Finance",
-       "date": "2026-09-26",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU3ZqdV9CSGpVeXFIZ2xnQjlUbTVpZlhaZ0RCYVFjLWwyZWV2M05BdXJuQ0ktZU9tVW0xQ2lId0xNRkJVSDh0LVUweWR1RHdoQTNtNEZNYjVPQlpGWXpVSEZvR1JrUkk1VGJ0NGlsVUxRQ3Vwa2xCd0t6dVpkeDZpWDFqQThJNUhvWVA5bHlkNE9WbkxQdzZfUQ?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Meta Platforms Jumps 33% in a Month: Should You Buy or Hold the Stock?",
-       "source": "Yahoo Finance",
-       "date": "2026-09-22",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVnVNdEx4eldzYnNScnRQQkx0OWNmckV1ZDRtMkJYVGR2UElBSzJacDZnenJqSDZpUXAxOXNFUml1b3YxYnk4eklZcmRiRkFLbXRmdldERjFHbmpGMnlYVmtkZVJxVlRleTVibW5ZOVN3NmUzYmRFWjduU19QbHZGUDJOZEpsY2IxUzRBRWd1YzRJS1lRZTRuajBB?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Why Meta Platforms Stock Skyrocketed Today",
-       "source": "Yahoo Finance",
-       "date": "2026-09-21",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZVZFZURBMUF1MDRySGpfMUFaM0I4Ynk5T3JKOG1FdTdxSHI5dUU5YURzUG9RekEtUWdkQS00dEl3bkZUMWZodWhQd1liREtNcE1xQWRpcFpVcWwtMUVWQWVRT3JiemxyUjJ3SUdDS2FoQUNlRkx5MmFYeGtGdmdIRmNxZXRjZlA0RDh4cEtVVXMxZVU0b25NdXY0Sll0REtZcm1n?oc=5",
-       "tags": []
-      }
-     ]
+    "2026-W05": {
+     "status": "未查（回溯）"
     }
    },
    "snapshots": [],
@@ -1586,7 +1648,7 @@
     "4": {
      "ret": -15.51,
      "peers": -3.5,
-     "excess": -12.02
+     "excess": -12.01
     },
     "8": {
      "ret": -10.61,
@@ -1667,128 +1729,6 @@
    "backfill": true,
    "news": {
     "2026-W34": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
-  "CVX@2025-W51": {
-   "key": "CVX@2025-W51",
-   "t": "CVX",
-   "sec": "石油",
-   "start": "2025-W51",
-   "start_date": "2025-12-19",
-   "weeks": [
-    "2025-W51"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "CVX",
-    "sec": "石油",
-    "rel": 0.1,
-    "peers": -0.03,
-    "rv": 2.37,
-    "clv": -0.161,
-    "ret": -1.49,
-    "peers_ret": -1.7
-   },
-   "perf": {
-    "1": {
-     "ret": 1.54,
-     "peers": 0.81,
-     "excess": 0.73
-    },
-    "2": {
-     "ret": 5.52,
-     "peers": 5.44,
-     "excess": 0.08
-    },
-    "4": {
-     "ret": 12.53,
-     "peers": 9.34,
-     "excess": 3.19
-    },
-    "8": {
-     "ret": 24.36,
-     "peers": 20.33,
-     "excess": 4.02
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W15",
-    "date": "2026-04-10",
-    "ret": 28.86,
-    "excess": -10.76
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-05",
-   "backfill": true,
-   "news": {
-    "2025-W51": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
-  "XOM@2025-W51": {
-   "key": "XOM@2025-W51",
-   "t": "XOM",
-   "sec": "石油",
-   "start": "2025-W51",
-   "start_date": "2025-12-19",
-   "weeks": [
-    "2025-W51"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "XOM",
-    "sec": "石油",
-    "rel": 0.35,
-    "peers": -0.11,
-    "rv": 2.73,
-    "clv": -0.031,
-    "ret": -1.79,
-    "peers_ret": -1.6
-   },
-   "perf": {
-    "1": {
-     "ret": 2.07,
-     "peers": 0.63,
-     "excess": 1.45
-    },
-    "2": {
-     "ret": 5.11,
-     "peers": 5.57,
-     "excess": -0.47
-    },
-    "4": {
-     "ret": 11.31,
-     "peers": 9.74,
-     "excess": 1.57
-    },
-    "8": {
-     "ret": 28.07,
-     "peers": 19.1,
-     "excess": 8.97
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W08",
-    "date": "2026-02-20",
-    "ret": 27.06,
-    "excess": 1.65
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-05",
-   "backfill": true,
-   "news": {
-    "2025-W51": {
      "status": "未查（回溯）"
     }
    },
@@ -3066,7 +3006,7 @@
    "at_start": {
     "t": "SNOW",
     "sec": "AI軟體",
-    "rel": 5.23,
+    "rel": 5.24,
     "peers": -4.95,
     "rv": 2.25,
     "clv": -0.026,
@@ -3175,6 +3115,16 @@
    "snapshots": [
     {
      "date": "2026-12-05",
+     "name": "Snowflake Inc.",
+     "type": "EQUITY",
+     "short_pct_float": 0.051,
+     "short_chg": -0.057,
+     "inst_pct": 0.839,
+     "inst_top_up": 7,
+     "inst_top_down": 3
+    },
+    {
+     "date": "2026-12-08",
      "name": "Snowflake Inc.",
      "type": "EQUITY",
      "short_pct_float": 0.051,
