@@ -1,0 +1,3652 @@
+{
+  "generated_at": "2026-12-11T15:27:21+00:00",
+  "iso_week": "2026-W50",
+  "stage": "thu",
+  "as_of": "2026-12-10",
+  "as_of_label": "2026-W50 週四收盤",
+  "macro": [
+    {
+      "id": 1,
+      "name": "Fed 總資產負債表",
+      "axis": "liquidity",
+      "unit": "百萬美元",
+      "freq": "weekly",
+      "curr": 6743107.0,
+      "prev": 6737773.0,
+      "curr_date": "2026-12-09",
+      "prev_date": "2026-12-02",
+      "delta": 5334.0,
+      "delta_pct": 0.0007916562341889524,
+      "up_bias": "loosen",
+      "verdict": "增加（擴表/放水）",
+      "note": "是否在秘密縮表/擴表",
+      "source": "FRED:WALCL",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 2,
+      "name": "TGA 財政部一般帳戶",
+      "axis": "liquidity",
+      "unit": "百萬美元",
+      "freq": "weekly",
+      "curr": 823025.0,
+      "prev": 944665.0,
+      "curr_date": "2026-12-09",
+      "prev_date": "2026-12-02",
+      "delta": -121640.0,
+      "delta_pct": -0.12876522365071216,
+      "up_bias": "tighten",
+      "verdict": "減少（放水）",
+      "note": "政府在回收/放出市場資金",
+      "source": "FRED:WDTGAL",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 3,
+      "name": "ON RRP 隔夜逆回購 （十億美元）",
+      "axis": "liquidity",
+      "unit": "十億美元",
+      "freq": "daily",
+      "curr": 2.645,
+      "prev": 0.94,
+      "curr_date": "2026-12-10",
+      "prev_date": "2026-12-03",
+      "delta": 1.705,
+      "delta_pct": 1.8138297872340428,
+      "up_bias": "tighten",
+      "verdict": "增加（抽水）",
+      "note": "貨幣市場資金是否在釋放（注意：單位是十億，且不參與",
+      "source": "FRED:RRPONTSYD",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 4,
+      "name": "淨流動性 (資產-TGA-RRP)",
+      "axis": "liquidity",
+      "unit": "百萬美元",
+      "freq": "weekly",
+      "curr": 5590205.0,
+      "prev": 5458969.0,
+      "curr_date": "2026-12-09",
+      "prev_date": "2026-12-02",
+      "delta": 131236.0,
+      "delta_pct": 0.02404043693964923,
+      "up_bias": "loosen",
+      "verdict": "上升",
+      "note": "真正的市場總血量 = WALCL − WDTGAL − WLRRAL（三條都是週三、都是百萬）",
+      "source": "計算：WALCL−WDTGAL−WLRRAL",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 5,
+      "name": "HY OAS 高收益債利差",
+      "axis": "credit",
+      "unit": "%",
+      "freq": "daily",
+      "curr": 3.76,
+      "prev": 3.48,
+      "curr_date": "2026-12-10",
+      "prev_date": "2026-12-03",
+      "delta": 0.2799999999999998,
+      "delta_pct": 0.08045977011494247,
+      "up_bias": "risk_off",
+      "verdict": "擴大（風險升）",
+      "note": "Smart Money 看到的真實企業違約率",
+      "source": "FRED:BAMLH0A0HYM2",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 6,
+      "name": "SOFR",
+      "axis": "funding",
+      "unit": "%",
+      "freq": "daily",
+      "curr": 4.15,
+      "prev": 3.93,
+      "curr_date": "2026-12-10",
+      "prev_date": "2026-12-03",
+      "delta": 0.2200000000000002,
+      "delta_pct": 0.05597964376590336,
+      "up_bias": "tighten",
+      "verdict": "上升（緊縮）",
+      "note": "隔夜融資市場的實際資金成本",
+      "source": "FRED:SOFR",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 7,
+      "name": "2 年期美債殖利率",
+      "axis": "rates",
+      "unit": "%",
+      "freq": "daily",
+      "curr": 4.78,
+      "prev": 4.86,
+      "curr_date": "2026-12-09",
+      "prev_date": "2026-12-03",
+      "delta": -0.08000000000000007,
+      "delta_pct": -0.01646090534979425,
+      "up_bias": "tighten",
+      "verdict": "下降（寬鬆）",
+      "note": "市場對 Fed 近期利率路徑的真實定價",
+      "source": "FRED:DGS2",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 8,
+      "name": "DXY 美元指數",
+      "axis": "fx",
+      "unit": "index",
+      "freq": "daily",
+      "curr": 105.66999816894531,
+      "prev": 105.04000091552734,
+      "curr_date": "2026-12-10",
+      "prev_date": "2026-12-03",
+      "delta": 0.6299972534179688,
+      "delta_pct": 0.005997688955892236,
+      "up_bias": "tighten",
+      "verdict": "上升（全球抽水/資金回流）",
+      "note": "全球美元流動性總閥門",
+      "source": "Yahoo:DX-Y.NYB",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 9,
+      "name": "10Y / 2Y 利差",
+      "axis": "rates",
+      "unit": "%",
+      "freq": "daily",
+      "curr": 0.15,
+      "prev": 0.22,
+      "curr_date": "2026-12-10",
+      "prev_date": "2026-12-03",
+      "delta": -0.07,
+      "delta_pct": -0.31818181818181823,
+      "up_bias": "expand",
+      "verdict": "縮小/平坦化",
+      "note": "衰退預警與長短期資金成本結構",
+      "source": "FRED:T10Y2Y",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 10,
+      "name": "美國主權 CDS (5Y)",
+      "axis": "credit",
+      "unit": "bp",
+      "freq": "weekly",
+      "curr": 32.85,
+      "prev": 32.85,
+      "curr_date": "2026-09-04",
+      "prev_date": "2026-09-04",
+      "delta": 0.0,
+      "delta_pct": 0.0,
+      "up_bias": "risk_off",
+      "verdict": null,
+      "note": "對美國主權違約風險的即時定價",
+      "source": "手動",
+      "stale": true,
+      "manual_url": "https://www.worldgovernmentbonds.com/sovereign-cds/"
+    },
+    {
+      "id": 11,
+      "name": "CNN Fear & Greed",
+      "axis": "sentiment",
+      "unit": "index",
+      "freq": "daily",
+      "curr": 24.4857142857143,
+      "prev": 41.9428571428571,
+      "curr_date": "2026-12-10",
+      "prev_date": "2026-12-03",
+      "delta": -17.4571428571428,
+      "delta_pct": -0.4162125340599445,
+      "up_bias": "risk_on",
+      "verdict": "下降（恐慌/超賣）",
+      "note": "市場情緒擺盪",
+      "source": "CNN Fear & Greed",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 12,
+      "name": "VIX",
+      "axis": "sentiment",
+      "unit": "index",
+      "freq": "daily",
+      "curr": 26.23,
+      "prev": 18.46,
+      "curr_date": "2026-12-10",
+      "prev_date": "2026-12-03",
+      "delta": 7.77,
+      "delta_pct": 0.4209100758396533,
+      "up_bias": "risk_off",
+      "verdict": "上升（股市恐慌）",
+      "note": "股市選擇權隱含波動度",
+      "source": "FRED:VIXCLS",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 13,
+      "name": "MOVE 指數",
+      "axis": "sentiment",
+      "unit": "index",
+      "freq": "daily",
+      "curr": 86.08999633789062,
+      "prev": 92.72000122070312,
+      "curr_date": "2026-12-10",
+      "prev_date": "2026-12-03",
+      "delta": -6.6300048828125,
+      "delta_pct": -0.0715056600035086,
+      "up_bias": "risk_off",
+      "verdict": "下降（債市穩定）",
+      "note": "美債波動度，金融體系底層資產穩定度",
+      "source": "Yahoo:^MOVE",
+      "stale": false,
+      "manual_url": "https://www.investing.com/indices/ice-bofaml-move"
+    },
+    {
+      "id": 14,
+      "name": "Manufacturing PMI",
+      "axis": "macro",
+      "unit": "index",
+      "freq": "monthly",
+      "curr": 53.9,
+      "prev": 53.9,
+      "curr_date": "2026-09-04",
+      "prev_date": "2026-08-03",
+      "delta": 0.0,
+      "delta_pct": 0.0,
+      "up_bias": "expand",
+      "verdict": null,
+      "note": "製造業基本面與資本支出意願",
+      "source": "手動",
+      "stale": true,
+      "manual_url": "https://hk.investing.com/economic-calendar/manufacturing-pmi-829"
+    },
+    {
+      "id": 15,
+      "name": "Initial Jobless Claims",
+      "axis": "macro",
+      "unit": "人",
+      "freq": "weekly",
+      "curr": 193000.0,
+      "prev": 181000.0,
+      "curr_date": "2026-12-05",
+      "prev_date": "2026-11-28",
+      "delta": 12000.0,
+      "delta_pct": 0.06629834254143646,
+      "up_bias": "contract",
+      "verdict": "上升（勞動市場降溫）",
+      "note": "就業彈性與消費端衰退指標",
+      "source": "FRED:ICSA",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 16,
+      "name": "Michigan Consumer Sentiment",
+      "axis": "macro",
+      "unit": "index",
+      "freq": "monthly",
+      "curr": 48.0,
+      "prev": 48.1,
+      "curr_date": "2026-10-01",
+      "prev_date": "2026-09-01",
+      "delta": -0.10000000000000142,
+      "delta_pct": -0.0020790020790021086,
+      "up_bias": "expand",
+      "verdict": "下降（消費信心受挫）",
+      "note": "終端消費信心前瞻指標",
+      "source": "FRED:UMCSENT",
+      "stale": true,
+      "manual_url": null
+    },
+    {
+      "id": 17,
+      "name": "Inflation Rate (CPI YoY)",
+      "axis": "macro",
+      "unit": "%",
+      "freq": "monthly",
+      "curr": 3.73,
+      "prev": 4.08,
+      "curr_date": "2026-11-01",
+      "prev_date": "2026-10-01",
+      "delta": -0.3500000000000001,
+      "delta_pct": -0.08578431372549021,
+      "up_bias": "tighten",
+      "verdict": "下降（通膨降溫）",
+      "note": "Fed 政策轉向的核心約束",
+      "source": "FRED:CPIAUCSL",
+      "stale": true,
+      "manual_url": null
+    },
+    {
+      "id": 18,
+      "name": "銀行準備金餘額",
+      "axis": "liquidity",
+      "unit": "百萬美元",
+      "freq": "weekly",
+      "curr": 3042910.0,
+      "prev": 2911233.0,
+      "curr_date": "2026-12-09",
+      "prev_date": "2026-12-02",
+      "delta": 131677.0,
+      "delta_pct": 0.04523066343367226,
+      "up_bias": "loosen",
+      "verdict": "增加（血量真的變多）",
+      "note": "直接觀測值，用來交叉檢核第 4 項的近似公式",
+      "source": "FRED:WRBWFRBL",
+      "stale": false,
+      "manual_url": null
+    },
+    {
+      "id": 19,
+      "name": "MMF 貨幣基金總資產",
+      "axis": "liquidity",
+      "unit": "十億美元",
+      "freq": "weekly",
+      "curr": 8090.79,
+      "prev": 8075.61,
+      "curr_date": "2026-12-09",
+      "prev_date": "2026-12-02",
+      "delta": 15.180000000000291,
+      "delta_pct": 0.0018797341624967392,
+      "up_bias": "risk_off",
+      "verdict": "增加（資金停泊現金／T-bill）",
+      "note": "與 RRP、淨流動性一起看；機構型大減＝資金流回風險資產",
+      "source": "liquidity-dashboard（ICI 手動）",
+      "stale": false,
+      "manual_url": "https://www.ici.org/research/stats/mmf",
+      "sub": "零售 3,126.82（+11.84）｜機構 4,963.98（+3.34）"
+    }
+  ],
+  "blood": {
+    "net": 131236.0,
+    "components": {
+      "fed_assets": 5334.0,
+      "tga": -121640.0,
+      "on_rrp": -4262.0
+    },
+    "dates": {
+      "curr": "2026-12-09",
+      "prev": "2026-12-02"
+    },
+    "reading": "放血（注入）"
+  },
+  "sectors": [
+    {
+      "group": "原物料",
+      "name": "Gold",
+      "tickers": [
+        "GC=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.006656,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 121222176768.0,
+      "base_kind": "ETF 資產",
+      "base_of": "GLD",
+      "base_parts": {
+        "GLD": 121222176768.0
+      },
+      "value_delta": -812261219.2430899,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "原物料",
+      "name": "Silver",
+      "tickers": [
+        "SI=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.044049,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 21983102976.0,
+      "base_kind": "ETF 資產",
+      "base_of": "SLV",
+      "base_parts": {
+        "SLV": 21983102976.0
+      },
+      "value_delta": -1012953282.113648,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "原物料",
+      "name": "Copper",
+      "tickers": [
+        "HG=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.025454,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 485560736.0,
+      "base_kind": "ETF 資產",
+      "base_of": "CPER",
+      "base_parts": {
+        "CPER": 485560736.0
+      },
+      "value_delta": -12682277.669955036,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": "銅博士，工業活力領先指標"
+    },
+    {
+      "group": "原物料",
+      "name": "Palladium",
+      "tickers": [
+        "PA=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.044451,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 475943776.0,
+      "base_kind": "ETF 資產",
+      "base_of": "PALL",
+      "base_parts": {
+        "PALL": 475943776.0
+      },
+      "value_delta": -22140336.902635027,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "原物料",
+      "name": "Platinum",
+      "tickers": [
+        "PL=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.038087,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 1505150592.0,
+      "base_kind": "ETF 資產",
+      "base_of": "PPLT",
+      "base_parts": {
+        "PPLT": 1505150592.0
+      },
+      "value_delta": -59596523.38361578,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "股票",
+      "name": "S&P 500",
+      "tickers": [
+        "^GSPC"
+      ],
+      "is_basket": false,
+      "chg_w": -0.04853,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 783604776960.0,
+      "base_kind": "ETF 資產",
+      "base_of": "SPY",
+      "base_parts": {
+        "SPY": 783604776960.0
+      },
+      "value_delta": -39967986195.95867,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "股票",
+      "name": "Nasdaq 100",
+      "tickers": [
+        "^NDX"
+      ],
+      "is_basket": false,
+      "chg_w": -0.059066,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 462439645184.0,
+      "base_kind": "ETF 資產",
+      "base_of": "QQQ",
+      "base_parts": {
+        "QQQ": 462439645184.0
+      },
+      "value_delta": -29029092457.5349,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "股票",
+      "name": "Russell 2000",
+      "tickers": [
+        "^RUT"
+      ],
+      "is_basket": false,
+      "chg_w": -0.045226,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 76071895040.0,
+      "base_kind": "ETF 資產",
+      "base_of": "IWM",
+      "base_parts": {
+        "IWM": 76071895040.0
+      },
+      "value_delta": -3603394651.591937,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "股票",
+      "name": "DJIA",
+      "tickers": [
+        "^DJI"
+      ],
+      "is_basket": false,
+      "chg_w": -0.039257,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 44444381184.0,
+      "base_kind": "ETF 資產",
+      "base_of": "DIA",
+      "base_parts": {
+        "DIA": 44444381184.0
+      },
+      "value_delta": -1816045573.2077029,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "股票",
+      "name": "Euro Stoxx 50",
+      "tickers": [
+        "^STOXX50E"
+      ],
+      "is_basket": false,
+      "chg_w": -0.016083,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 3910483200.0,
+      "base_kind": "ETF 資產",
+      "base_of": "FEZ",
+      "base_parts": {
+        "FEZ": 3910483200.0
+      },
+      "value_delta": -63920332.00524028,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "股票",
+      "name": "DAX",
+      "tickers": [
+        "^GDAXI"
+      ],
+      "is_basket": false,
+      "chg_w": -0.008044,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 2098679808.0,
+      "base_kind": "ETF 資產",
+      "base_of": "EWG",
+      "base_parts": {
+        "EWG": 2098679808.0
+      },
+      "value_delta": -17018678.62642295,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "股票",
+      "name": "Nikkei 225",
+      "tickers": [
+        "^N225"
+      ],
+      "is_basket": false,
+      "chg_w": -0.029149,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 23281797120.0,
+      "base_kind": "ETF 資產",
+      "base_of": "EWJ",
+      "base_parts": {
+        "EWJ": 23281797120.0
+      },
+      "value_delta": -699016743.3013717,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "債券",
+      "name": "30Y T-Bond",
+      "tickers": [
+        "ZB=F"
+      ],
+      "is_basket": false,
+      "chg_w": 0.016191,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 49064390656.0,
+      "base_kind": "ETF 資產",
+      "base_of": "TLT",
+      "base_parts": {
+        "TLT": 49064390656.0
+      },
+      "value_delta": 781744326.7174144,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "債券",
+      "name": "10Y T-Note",
+      "tickers": [
+        "ZN=F"
+      ],
+      "is_basket": false,
+      "chg_w": 0.008874,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 45579825152.0,
+      "base_kind": "ETF 資產",
+      "base_of": "IEF",
+      "base_parts": {
+        "IEF": 45579825152.0
+      },
+      "value_delta": 400917625.3911271,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "債券",
+      "name": "5Y T-Note",
+      "tickers": [
+        "ZF=F"
+      ],
+      "is_basket": false,
+      "chg_w": 0.005702,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 17394251776.0,
+      "base_kind": "ETF 資產",
+      "base_of": "IEI",
+      "base_parts": {
+        "IEI": 17394251776.0
+      },
+      "value_delta": 98619694.13081805,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "債券",
+      "name": "2Y T-Note",
+      "tickers": [
+        "ZT=F"
+      ],
+      "is_basket": false,
+      "chg_w": 0.001611,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 27037310976.0,
+      "base_kind": "ETF 資產",
+      "base_of": "SHY",
+      "base_parts": {
+        "SHY": 27037310976.0
+      },
+      "value_delta": 43487050.34423144,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "不動產REITs",
+      "name": "IT & Telecom",
+      "tickers": [
+        "AMT",
+        "CCI",
+        "EQIX",
+        "DLR",
+        "SBAC"
+      ],
+      "is_basket": true,
+      "chg_w": 0.003784,
+      "members_ok": 5,
+      "members_total": 5,
+      "base": 302544302252.53424,
+      "base_kind": "成分股市值和",
+      "base_of": "5/5 檔",
+      "base_parts": {
+        "AMT": 87706961257.12952,
+        "CCI": 36761575378.83277,
+        "EQIX": 97559421871.3407,
+        "DLR": 61496873598.75897,
+        "SBAC": 19019470146.47229
+      },
+      "value_delta": 1140511942.5330446,
+      "net_flow": 1806529553.4934387,
+      "flow_note": null,
+      "note": null
+    },
+    {
+      "group": "不動產REITs",
+      "name": "Warehousing",
+      "tickers": [
+        "PLD",
+        "PSA",
+        "EXR",
+        "FR"
+      ],
+      "is_basket": true,
+      "chg_w": -0.025083,
+      "members_ok": 4,
+      "members_total": 4,
+      "base": 221909851481.7254,
+      "base_kind": "成分股市值和",
+      "base_of": "4/4 檔",
+      "base_parts": {
+        "PLD": 119593545369.92645,
+        "PSA": 62054445369.55847,
+        "EXR": 33040349884.262375,
+        "FR": 7221510857.978088
+      },
+      "value_delta": -5709373007.872586,
+      "net_flow": 1762291508.3477173,
+      "flow_note": null,
+      "note": null
+    },
+    {
+      "group": "不動產REITs",
+      "name": "Healthcare",
+      "tickers": [
+        "WELL",
+        "VTR",
+        "OHI",
+        "DOC"
+      ],
+      "is_basket": true,
+      "chg_w": -0.011528,
+      "members_ok": 4,
+      "members_total": 4,
+      "base": 260769333579.34625,
+      "base_kind": "成分股市值和",
+      "base_of": "4/4 檔",
+      "base_parts": {
+        "WELL": 185207150938.33917,
+        "VTR": 47091422613.83057,
+        "OHI": 14583349282.76062,
+        "DOC": 13887410744.415894
+      },
+      "value_delta": -3041207922.4325056,
+      "net_flow": 2085730787.5491772,
+      "flow_note": null,
+      "note": null
+    },
+    {
+      "group": "不動產REITs",
+      "name": "Housing",
+      "tickers": [
+        "AVB",
+        "EQR",
+        "MAA",
+        "INVH"
+      ],
+      "is_basket": true,
+      "chg_w": -0.020214,
+      "members_ok": 2,
+      "members_total": 4,
+      "base": 79322838182.29639,
+      "base_kind": "成分股市值和",
+      "base_of": "4/4 檔",
+      "base_parts": {
+        "AVB": 26283393069.78,
+        "EQR": 23868961019.728024,
+        "MAA": 13467392152.536507,
+        "INVH": 15703091940.251854
+      },
+      "value_delta": -1636512310.868842,
+      "net_flow": 276213658.5847168,
+      "flow_note": null,
+      "note": null
+    },
+    {
+      "group": "不動產REITs",
+      "name": "Retail",
+      "tickers": [
+        "SPG",
+        "O",
+        "KIM",
+        "REG"
+      ],
+      "is_basket": true,
+      "chg_w": -0.014789,
+      "members_ok": 4,
+      "members_total": 4,
+      "base": 160287281156.00464,
+      "base_kind": "成分股市值和",
+      "base_of": "4/4 檔",
+      "base_parts": {
+        "SPG": 73578027453.40941,
+        "O": 56280005590.86127,
+        "KIM": 16731491718.480587,
+        "REG": 13697756393.253387
+      },
+      "value_delta": -2406071999.8215127,
+      "net_flow": 1385297573.870205,
+      "flow_note": null,
+      "note": null
+    },
+    {
+      "group": "不動產REITs",
+      "name": "Tourism",
+      "tickers": [
+        "HST",
+        "PK",
+        "RHP",
+        "APLE"
+      ],
+      "is_basket": true,
+      "chg_w": -0.011359,
+      "members_ok": 4,
+      "members_total": 4,
+      "base": 35125556885.334076,
+      "base_kind": "成分股市值和",
+      "base_of": "4/4 檔",
+      "base_parts": {
+        "HST": 17334447871.167408,
+        "PK": 3416198512.5987854,
+        "RHP": 9663057625.952148,
+        "APLE": 4711852875.61573
+      },
+      "value_delta": -403575413.7857016,
+      "net_flow": 192776946.37064362,
+      "flow_note": null,
+      "note": null
+    },
+    {
+      "group": "不動產REITs",
+      "name": "Office",
+      "tickers": [
+        "BXP",
+        "VNO",
+        "SLG",
+        "KRC"
+      ],
+      "is_basket": true,
+      "chg_w": -0.004771,
+      "members_ok": 4,
+      "members_total": 4,
+      "base": 24455951523.49467,
+      "base_kind": "成分股市值和",
+      "base_of": "4/4 檔",
+      "base_parts": {
+        "BXP": 10100267083.43341,
+        "VNO": 6831356312.690277,
+        "SLG": 3551794784.2097282,
+        "KRC": 3972533343.161255
+      },
+      "value_delta": -117238690.51102115,
+      "net_flow": 465354388.0444212,
+      "flow_note": null,
+      "note": null
+    },
+    {
+      "group": "加密幣",
+      "name": "BTC",
+      "tickers": [
+        "BTC-USD"
+      ],
+      "is_basket": false,
+      "chg_w": 0.089689,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": null,
+      "base_kind": "流通市值",
+      "base_of": "BTC-USD",
+      "base_parts": {
+        "BTC-USD": null
+      },
+      "value_delta": null,
+      "net_flow": null,
+      "flow_note": "資料不足",
+      "note": null
+    },
+    {
+      "group": "加密幣",
+      "name": "ETH",
+      "tickers": [
+        "ETH-USD"
+      ],
+      "is_basket": false,
+      "chg_w": 0.090502,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": null,
+      "base_kind": "流通市值",
+      "base_of": "ETH-USD",
+      "base_parts": {
+        "ETH-USD": null
+      },
+      "value_delta": null,
+      "net_flow": null,
+      "flow_note": "資料不足",
+      "note": null
+    },
+    {
+      "group": "貨幣",
+      "name": "USD",
+      "tickers": [
+        "DX-Y.NYB"
+      ],
+      "is_basket": false,
+      "chg_w": 0.005998,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 486067616.0,
+      "base_kind": "ETF 資產",
+      "base_of": "UUP",
+      "base_parts": {
+        "UUP": 486067616.0
+      },
+      "value_delta": 2898051.0505667008,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": "方向相反，正值代表美元升"
+    },
+    {
+      "group": "貨幣",
+      "name": "EUR",
+      "tickers": [
+        "6E=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.005082,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 326481152.0,
+      "base_kind": "ETF 資產",
+      "base_of": "FXE",
+      "base_parts": {
+        "FXE": 326481152.0
+      },
+      "value_delta": -1667652.223061599,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "貨幣",
+      "name": "JPY",
+      "tickers": [
+        "6J=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.006104,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 381598752.0,
+      "base_kind": "ETF 資產",
+      "base_of": "FXY",
+      "base_parts": {
+        "FXY": 381598752.0
+      },
+      "value_delta": -2343584.019060344,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "貨幣",
+      "name": "GBP",
+      "tickers": [
+        "6B=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.004471,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 100323248.0,
+      "base_kind": "ETF 資產",
+      "base_of": "FXB",
+      "base_parts": {
+        "FXB": 100323248.0
+      },
+      "value_delta": -450559.6942007717,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "貨幣",
+      "name": "CAD",
+      "tickers": [
+        "6C=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.010123,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 61675068.0,
+      "base_kind": "ETF 資產",
+      "base_of": "FXC",
+      "base_parts": {
+        "FXC": 61675068.0
+      },
+      "value_delta": -630721.5071811952,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "貨幣",
+      "name": "CHF",
+      "tickers": [
+        "6S=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.016379,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 355067648.0,
+      "base_kind": "ETF 資產",
+      "base_of": "FXF",
+      "base_parts": {
+        "FXF": 355067648.0
+      },
+      "value_delta": -5912493.741585429,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "貨幣",
+      "name": "NZD",
+      "tickers": [
+        "6N=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.006859,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": null,
+      "base_kind": null,
+      "base_of": null,
+      "base_parts": {},
+      "value_delta": null,
+      "net_flow": null,
+      "flow_note": "需要兩週快照",
+      "note": null
+    },
+    {
+      "group": "貨幣",
+      "name": "AUD",
+      "tickers": [
+        "6A=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.017662,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 85247080.0,
+      "base_kind": "ETF 資產",
+      "base_of": "FXA",
+      "base_parts": {
+        "FXA": 85247080.0
+      },
+      "value_delta": -1532704.5548070013,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "能源",
+      "name": "Crude Oil WTI",
+      "tickers": [
+        "CL=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.029042,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 1922691840.0,
+      "base_kind": "ETF 資產",
+      "base_of": "USO",
+      "base_parts": {
+        "USO": 1922691840.0
+      },
+      "value_delta": -57508992.579782024,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": "北美供需與美國本土經濟熱度"
+    },
+    {
+      "group": "能源",
+      "name": "Crude Oil Brent",
+      "tickers": [
+        "BZ=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.029697,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 668907136.0,
+      "base_kind": "ETF 資產",
+      "base_of": "BNO",
+      "base_parts": {
+        "BNO": 668907136.0
+      },
+      "value_delta": -20472507.266072556,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": "全球需求、地緣風險與 OPEC+ 政策"
+    },
+    {
+      "group": "能源",
+      "name": "Natural Gas",
+      "tickers": [
+        "NG=F"
+      ],
+      "is_basket": false,
+      "chg_w": 0.086089,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 455838144.0,
+      "base_kind": "ETF 資產",
+      "base_of": "UNG",
+      "base_parts": {
+        "UNG": 455838144.0
+      },
+      "value_delta": 36132075.712778606,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "能源",
+      "name": "Heating Oil",
+      "tickers": [
+        "HO=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.066851,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": null,
+      "base_kind": null,
+      "base_of": null,
+      "base_parts": {},
+      "value_delta": null,
+      "net_flow": null,
+      "flow_note": "需要兩週快照",
+      "note": "柴油/物流/冬季供暖"
+    },
+    {
+      "group": "能源",
+      "name": "Gasoline RBOB",
+      "tickers": [
+        "RB=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.01365,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 130361912.0,
+      "base_kind": "ETF 資產",
+      "base_of": "UGA",
+      "base_parts": {
+        "UGA": 130361912.0
+      },
+      "value_delta": -1804065.594160288,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": "終端出行與零售通膨"
+    },
+    {
+      "group": "穀物",
+      "name": "Soybean",
+      "tickers": [
+        "ZS=F"
+      ],
+      "is_basket": false,
+      "chg_w": 0.007924,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 37624828.0,
+      "base_kind": "ETF 資產",
+      "base_of": "SOYB",
+      "base_parts": {
+        "SOYB": 37624828.0
+      },
+      "value_delta": 295795.2554676742,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "穀物",
+      "name": "Corn",
+      "tickers": [
+        "ZC=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.040556,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 134731216.0,
+      "base_kind": "ETF 資產",
+      "base_of": "CORN",
+      "base_parts": {
+        "CORN": 134731216.0
+      },
+      "value_delta": -5695130.925927933,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "穀物",
+      "name": "Wheat",
+      "tickers": [
+        "ZW=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.036509,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 210746128.0,
+      "base_kind": "ETF 資產",
+      "base_of": "WEAT",
+      "base_parts": {
+        "WEAT": 210746128.0
+      },
+      "value_delta": -7985679.562291709,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "穀物",
+      "name": "Sugar",
+      "tickers": [
+        "SB=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.038567,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": 39208864.0,
+      "base_kind": "ETF 資產",
+      "base_of": "CANE",
+      "base_parts": {
+        "CANE": 39208864.0
+      },
+      "value_delta": -1572827.4959232728,
+      "net_flow": null,
+      "flow_note": "來源規模未更新",
+      "note": null
+    },
+    {
+      "group": "穀物",
+      "name": "Coffee",
+      "tickers": [
+        "KC=F"
+      ],
+      "is_basket": false,
+      "chg_w": 0.015253,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": null,
+      "base_kind": null,
+      "base_of": null,
+      "base_parts": {},
+      "value_delta": null,
+      "net_flow": null,
+      "flow_note": "需要兩週快照",
+      "note": null
+    },
+    {
+      "group": "穀物",
+      "name": "Cocoa",
+      "tickers": [
+        "CC=F"
+      ],
+      "is_basket": false,
+      "chg_w": -0.018872,
+      "members_ok": 1,
+      "members_total": 1,
+      "base": null,
+      "base_kind": null,
+      "base_of": null,
+      "base_parts": {},
+      "value_delta": null,
+      "net_flow": null,
+      "flow_note": "需要兩週快照",
+      "note": null
+    }
+  ],
+  "themes": [
+    {
+      "id": 1,
+      "name": "Big Tech & Hyperscalers",
+      "zh": "科技巨頭與超大規模業者",
+      "positioning": "美股最重要的核心資金池與 AI 基礎設施巨頭",
+      "stocks": [
+        {
+          "ticker": "MSFT",
+          "tier": "leader",
+          "chg_w": -0.05461236121691382,
+          "mcap": 3264740779923.0,
+          "value_delta": -188594810677.07574
+        },
+        {
+          "ticker": "AAPL",
+          "tier": "leader",
+          "chg_w": -0.01562638988715137,
+          "mcap": 4931060102676.88,
+          "value_delta": -78277868209.5836
+        },
+        {
+          "ticker": "NVDA",
+          "tier": "rank",
+          "chg_w": -0.1660357734828466,
+          "mcap": 2999280029296.875,
+          "value_delta": -597133262700.8295
+        },
+        {
+          "ticker": "GOOGL",
+          "tier": "rank",
+          "chg_w": -0.06763560058513907,
+          "mcap": 3267868109985.3516,
+          "value_delta": -237057766674.26846
+        },
+        {
+          "ticker": "AMZN",
+          "tier": "rank",
+          "chg_w": -0.03435350271112092,
+          "mcap": 2741130560571.0,
+          "value_delta": -97517503981.52327
+        },
+        {
+          "ticker": "META",
+          "tier": "rank",
+          "chg_w": 0.03478831691943407,
+          "mcap": 1726562010791.3198,
+          "value_delta": 58044901967.26895
+        },
+        {
+          "ticker": "TSLA",
+          "tier": "rank",
+          "chg_w": -0.18101990036883187,
+          "mcap": 1372476618835.264,
+          "value_delta": -303359728657.6309
+        }
+      ],
+      "leader_avg": -0.035119,
+      "rank_avg": -0.082851,
+      "breadth_gap": 0.047732,
+      "avg": -0.069214,
+      "value_delta_total": -1443896038933.6423,
+      "mcap_coverage": "7/7",
+      "advance_decline": "1/7"
+    },
+    {
+      "id": 2,
+      "name": "Semiconductor & Hardware Engine",
+      "zh": "半導體與 AI 算力硬體",
+      "positioning": "AI 供應鏈心臟",
+      "stocks": [
+        {
+          "ticker": "AVGO",
+          "tier": "leader",
+          "chg_w": -0.06225291718807224,
+          "mcap": 1607185667985.0906,
+          "value_delta": -106694009641.61528
+        },
+        {
+          "ticker": "AMD",
+          "tier": "leader",
+          "chg_w": -0.16919842119771678,
+          "mcap": 686421071445.7834,
+          "value_delta": -139794343834.66837
+        },
+        {
+          "ticker": "QCOM",
+          "tier": "rank",
+          "chg_w": -0.10098794408510903,
+          "mcap": 164790596160.88867,
+          "value_delta": -18511279577.79365
+        },
+        {
+          "ticker": "TXN",
+          "tier": "rank",
+          "chg_w": -0.0843091196627126,
+          "mcap": 249463869581.34912,
+          "value_delta": -22968536308.13741
+        },
+        {
+          "ticker": "AMAT",
+          "tier": "rank",
+          "chg_w": -0.13711925865200603,
+          "mcap": 240483832183.54312,
+          "value_delta": -38214973641.99751
+        },
+        {
+          "ticker": "LRCX",
+          "tier": "rank",
+          "chg_w": -0.15677447113619314,
+          "mcap": 224219942545.53223,
+          "value_delta": -41687498430.13942
+        },
+        {
+          "ticker": "MU",
+          "tier": "rank",
+          "chg_w": -0.06744180488926022,
+          "mcap": 849648027680.5483,
+          "value_delta": -61445813041.80358
+        },
+        {
+          "ticker": "ADI",
+          "tier": "rank",
+          "chg_w": -0.1038563461113089,
+          "mcap": 160856746110.01685,
+          "value_delta": -18642093626.22556
+        },
+        {
+          "ticker": "ARM",
+          "tier": "rank",
+          "chg_w": -0.15314818804114627,
+          "mcap": 161671651306.15234,
+          "value_delta": -29237370819.205685
+        },
+        {
+          "ticker": "CDNS",
+          "tier": "rank",
+          "chg_w": -0.02896807733883544,
+          "mcap": 81762195530.51758,
+          "value_delta": -2439151121.8601713
+        },
+        {
+          "ticker": "SNPS",
+          "tier": "rank",
+          "chg_w": 0.038549084257744726,
+          "mcap": 83606181895.44678,
+          "value_delta": 3103311917.7601113
+        }
+      ],
+      "leader_avg": -0.115726,
+      "rank_avg": -0.088228,
+      "breadth_gap": -0.027497,
+      "avg": -0.093228,
+      "value_delta_total": -476531758125.68646,
+      "mcap_coverage": "11/11",
+      "advance_decline": "1/11"
+    },
+    {
+      "id": 3,
+      "name": "Software & Cloud Ecosystem",
+      "zh": "軟體、數據與雲端生態",
+      "positioning": "企業級 SaaS、資料庫與資安",
+      "stocks": [
+        {
+          "ticker": "MSFT",
+          "tier": "leader",
+          "chg_w": -0.05461236121691382,
+          "mcap": 3264740779923.0,
+          "value_delta": -188594810677.07574
+        },
+        {
+          "ticker": "AMZN",
+          "tier": "leader",
+          "chg_w": -0.03435350271112092,
+          "mcap": 2741130560571.0,
+          "value_delta": -97517503981.52327
+        },
+        {
+          "ticker": "GOOG",
+          "tier": "rank",
+          "chg_w": -0.06742195925106675,
+          "mcap": 3221082026367.1875,
+          "value_delta": -232872372752.48962
+        },
+        {
+          "ticker": "ORCL",
+          "tier": "rank",
+          "chg_w": -0.1014950325692745,
+          "mcap": 304272720555.16595,
+          "value_delta": -34370616526.46827
+        },
+        {
+          "ticker": "CRM",
+          "tier": "rank",
+          "chg_w": -0.07360020972490788,
+          "mcap": 132510120971.67969,
+          "value_delta": -10527606759.596176
+        },
+        {
+          "ticker": "NOW",
+          "tier": "rank",
+          "chg_w": -0.08888892366675571,
+          "mcap": 80345158770.96558,
+          "value_delta": -7838555441.261668
+        },
+        {
+          "ticker": "SAP",
+          "tier": "rank",
+          "chg_w": -0.014441138541128384,
+          "mcap": 226120155317.94214,
+          "value_delta": -3313280025.765504
+        },
+        {
+          "ticker": "PLTR",
+          "tier": "rank",
+          "chg_w": -0.004951362348676547,
+          "mcap": 427396673703.2444,
+          "value_delta": -2126725989.1122823
+        },
+        {
+          "ticker": "SNOW",
+          "tier": "rank",
+          "chg_w": -0.014879485635507228,
+          "mcap": 96904205651.85547,
+          "value_delta": -1463663292.959837
+        },
+        {
+          "ticker": "PANW",
+          "tier": "rank",
+          "chg_w": -0.049338633855596115,
+          "mcap": 367225097015.38086,
+          "value_delta": -19058715594.71313
+        }
+      ],
+      "leader_avg": -0.044483,
+      "rank_avg": -0.051877,
+      "breadth_gap": 0.007394,
+      "avg": -0.050398,
+      "value_delta_total": -597683851040.9656,
+      "mcap_coverage": "10/10",
+      "advance_decline": "0/10"
+    },
+    {
+      "id": 4,
+      "name": "Financials & Fintech Network",
+      "zh": "金融、支付與清算網絡",
+      "positioning": "商銀、投銀與全球數位支付通道",
+      "stocks": [
+        {
+          "ticker": "JPM",
+          "tier": "leader",
+          "chg_w": -0.055249168876007726,
+          "mcap": 812669592768.7826,
+          "value_delta": -47525038446.23362
+        },
+        {
+          "ticker": "BLK",
+          "tier": "leader",
+          "chg_w": -0.0580993193902386,
+          "mcap": 169632582226.24878,
+          "value_delta": -10463457322.669655
+        },
+        {
+          "ticker": "V",
+          "tier": "rank",
+          "chg_w": 0.00041833755252174143,
+          "mcap": 807120366137.0083,
+          "value_delta": 337507566.4708929
+        },
+        {
+          "ticker": "MA",
+          "tier": "rank",
+          "chg_w": -0.005233702960172559,
+          "mcap": 579231939064.4692,
+          "value_delta": -3047477506.153218
+        },
+        {
+          "ticker": "BAC",
+          "tier": "rank",
+          "chg_w": -0.045693870434763806,
+          "mcap": 315339556838.64166,
+          "value_delta": -15099017397.808434
+        },
+        {
+          "ticker": "BNY",
+          "tier": "rank",
+          "chg_w": -0.055003710301398945,
+          "mcap": 94057750110.79071,
+          "value_delta": -5474651377.039122
+        },
+        {
+          "ticker": "CME",
+          "tier": "rank",
+          "chg_w": 0.010565176754705474,
+          "mcap": 112985411134.23303,
+          "value_delta": 1181230925.8168602
+        },
+        {
+          "ticker": "ICE",
+          "tier": "rank",
+          "chg_w": 0.025133037186495732,
+          "mcap": 100829233669.73969,
+          "value_delta": 2472015618.8336897
+        },
+        {
+          "ticker": "GS",
+          "tier": "rank",
+          "chg_w": -0.061632852136165206,
+          "mcap": 229631425972.162,
+          "value_delta": -15082411777.711473
+        },
+        {
+          "ticker": "NDAQ",
+          "tier": "rank",
+          "chg_w": 0.005287653057973074,
+          "mcap": 62250170763.50285,
+          "value_delta": 327425990.7557027
+        },
+        {
+          "ticker": "BRK-B",
+          "tier": "rank",
+          "chg_w": -0.018991807545150285,
+          "mcap": 1195318266436.419,
+          "value_delta": -23140738931.604744
+        }
+      ],
+      "leader_avg": -0.056674,
+      "rank_avg": -0.016128,
+      "breadth_gap": -0.040546,
+      "avg": -0.0235,
+      "value_delta_total": -115514612657.34311,
+      "mcap_coverage": "11/11",
+      "advance_decline": "4/11"
+    },
+    {
+      "id": 5,
+      "name": "Healthcare & Bio-Pharma",
+      "zh": "醫療保健與生技醫療",
+      "positioning": "大型製藥、醫材與醫療保險",
+      "stocks": [
+        {
+          "ticker": "LLY",
+          "tier": "leader",
+          "chg_w": -0.01507600664240849,
+          "mcap": 1225861100466.7742,
+          "value_delta": -18763975918.89858
+        },
+        {
+          "ticker": "UNH",
+          "tier": "leader",
+          "chg_w": -0.04669810769492444,
+          "mcap": 305776684980.0808,
+          "value_delta": -14978668018.02925
+        },
+        {
+          "ticker": "JNJ",
+          "tier": "rank",
+          "chg_w": -0.027195711886733864,
+          "mcap": 624985879504.4753,
+          "value_delta": -17472102168.922264
+        },
+        {
+          "ticker": "ABBV",
+          "tier": "rank",
+          "chg_w": 0.0260504281596885,
+          "mcap": 517699472332.219,
+          "value_delta": 13143888976.770824
+        },
+        {
+          "ticker": "MRK",
+          "tier": "rank",
+          "chg_w": -0.02290721031496279,
+          "mcap": 345368597669.6931,
+          "value_delta": -8096908693.342883
+        },
+        {
+          "ticker": "TMO",
+          "tier": "rank",
+          "chg_w": -0.02970440251793416,
+          "mcap": 248621710593.49854,
+          "value_delta": -7611246907.984777
+        },
+        {
+          "ticker": "ABT",
+          "tier": "rank",
+          "chg_w": 0.010478892257647754,
+          "mcap": 180390375337.96848,
+          "value_delta": 1870688563.5778637
+        },
+        {
+          "ticker": "ISRG",
+          "tier": "rank",
+          "chg_w": -0.05575175501566232,
+          "mcap": 138657518936.18024,
+          "value_delta": -8186830177.203776
+        }
+      ],
+      "leader_avg": -0.030887,
+      "rank_avg": -0.016505,
+      "breadth_gap": -0.014382,
+      "avg": -0.0201,
+      "value_delta_total": -60095154344.03284,
+      "mcap_coverage": "8/8",
+      "advance_decline": "2/8"
+    },
+    {
+      "id": 6,
+      "name": "ETF",
+      "zh": "指數型ETF",
+      "positioning": "實體經濟支柱",
+      "stocks": [
+        {
+          "ticker": "SPY",
+          "tier": "leader",
+          "chg_w": -0.048269694836601484,
+          "mcap": 783604776960.0,
+          "value_delta": -39742733052.79322
+        },
+        {
+          "ticker": "IVV",
+          "tier": "leader",
+          "chg_w": -0.04828279540193603,
+          "mcap": 853376565248.0,
+          "value_delta": -43293749342.35576
+        },
+        {
+          "ticker": "QQQ",
+          "tier": "leader",
+          "chg_w": -0.058855033234904264,
+          "mcap": 462439645184.0,
+          "value_delta": -28918924977.08574
+        },
+        {
+          "ticker": "SCHD",
+          "tier": "rank",
+          "chg_w": -0.034841294553257574,
+          "mcap": 123371577344.0,
+          "value_delta": -4453594462.2213125
+        },
+        {
+          "ticker": "VYM",
+          "tier": "rank",
+          "chg_w": -0.03487371260433303,
+          "mcap": 99172016128.0,
+          "value_delta": -3583465121.6191497
+        },
+        {
+          "ticker": "GRID",
+          "tier": "rank",
+          "chg_w": -0.0755403675971057,
+          "mcap": 10213790720.0,
+          "value_delta": -834599455.1901121
+        },
+        {
+          "ticker": "BIL",
+          "tier": "rank",
+          "chg_w": 0.0007657771799569613,
+          "mcap": 51916959744.0,
+          "value_delta": 39726401.45302487
+        },
+        {
+          "ticker": "EDV",
+          "tier": "rank",
+          "chg_w": 0.03316058926332066,
+          "mcap": 4296179712.0,
+          "value_delta": 137891294.2591286
+        },
+        {
+          "ticker": "IEF",
+          "tier": "rank",
+          "chg_w": 0.012501352594846749,
+          "mcap": 45579825152.0,
+          "value_delta": 562774028.8704839
+        },
+        {
+          "ticker": "TLT",
+          "tier": "rank",
+          "chg_w": 0.021034183640962434,
+          "mcap": 49064390656.0,
+          "value_delta": 1010768708.6538615
+        }
+      ],
+      "leader_avg": -0.051803,
+      "rank_avg": -0.011113,
+      "breadth_gap": -0.040689,
+      "avg": -0.02332,
+      "value_delta_total": -119075905978.02882,
+      "mcap_coverage": "10/10",
+      "advance_decline": "4/10"
+    },
+    {
+      "id": 7,
+      "name": "民生必需品",
+      "zh": "必需消費與大型通路",
+      "positioning": "景氣防禦屬性極強",
+      "stocks": [
+        {
+          "ticker": "WMT",
+          "tier": "leader",
+          "chg_w": -0.011266250068476258,
+          "mcap": 996301880149.8347,
+          "value_delta": -11352486072.45224
+        },
+        {
+          "ticker": "PG",
+          "tier": "leader",
+          "chg_w": -0.008107326396965542,
+          "mcap": 404847177343.8223,
+          "value_delta": -3309055803.077886
+        },
+        {
+          "ticker": "KO",
+          "tier": "leader",
+          "chg_w": 0.003479197009631285,
+          "mcap": 407777326273.15924,
+          "value_delta": 1413818700.3705268
+        },
+        {
+          "ticker": "COST",
+          "tier": "rank",
+          "chg_w": -0.026423007521981345,
+          "mcap": 470010240657.45483,
+          "value_delta": -12756139699.532381
+        },
+        {
+          "ticker": "PEP",
+          "tier": "rank",
+          "chg_w": -0.038276801291315166,
+          "mcap": 183220535660.64423,
+          "value_delta": -7292218847.780064
+        },
+        {
+          "ticker": "MO",
+          "tier": "rank",
+          "chg_w": 0.0024634052660728045,
+          "mcap": 127444215689.24039,
+          "value_delta": 313175274.43913597
+        },
+        {
+          "ticker": "PM",
+          "tier": "rank",
+          "chg_w": -0.03265088694499252,
+          "mcap": 284407894526.28577,
+          "value_delta": -9599605649.209978
+        }
+      ],
+      "leader_avg": -0.005298,
+      "rank_avg": -0.023722,
+      "breadth_gap": 0.018424,
+      "avg": -0.015826,
+      "value_delta_total": -42582512097.24288,
+      "mcap_coverage": "7/7",
+      "advance_decline": "2/7"
+    },
+    {
+      "id": 8,
+      "name": "Luxury industry",
+      "zh": "精品消費",
+      "positioning": "受可支配所得與景氣週期高度影響",
+      "stocks": [
+        {
+          "ticker": "RACE",
+          "tier": "leader",
+          "chg_w": -0.0009745948689436901,
+          "mcap": 71762131984.96088,
+          "value_delta": -70007234.3083486
+        },
+        {
+          "ticker": "EL",
+          "tier": "rank",
+          "chg_w": -0.0765521363980467,
+          "mcap": 39892583093.127594,
+          "value_delta": -3307022066.5233617
+        },
+        {
+          "ticker": "M",
+          "tier": "rank",
+          "chg_w": -0.07681015918802192,
+          "mcap": 4917251768.405476,
+          "value_delta": -409119418.7823935
+        },
+        {
+          "ticker": "SIG",
+          "tier": "rank",
+          "chg_w": 0.007288465208968642,
+          "mcap": 3792537049.931488,
+          "value_delta": 27441765.9854923
+        },
+        {
+          "ticker": "RL",
+          "tier": "rank",
+          "chg_w": -0.056209191149902304,
+          "mcap": 23409004107.11795,
+          "value_delta": -1394166137.3975403
+        }
+      ],
+      "leader_avg": -0.000975,
+      "rank_avg": -0.050571,
+      "breadth_gap": 0.049596,
+      "avg": -0.040652,
+      "value_delta_total": -5152873091.026152,
+      "mcap_coverage": "5/5",
+      "advance_decline": "1/5"
+    },
+    {
+      "id": 9,
+      "name": "Energy & Natural Resources",
+      "zh": "能源與自然資源",
+      "positioning": "油氣探勘煉化與金屬礦產上游",
+      "stocks": [
+        {
+          "ticker": "XOM",
+          "tier": "leader",
+          "chg_w": -0.0022309017862343072,
+          "mcap": 623345971708.6008,
+          "value_delta": -1393732922.9941185
+        },
+        {
+          "ticker": "CVX",
+          "tier": "leader",
+          "chg_w": -0.010596712572866984,
+          "mcap": 388670226478.14294,
+          "value_delta": -4162738013.869114
+        },
+        {
+          "ticker": "OXY",
+          "tier": "leader",
+          "chg_w": -0.04399996670809658,
+          "mcap": 49919744381.265854,
+          "value_delta": -2297559638.4542418
+        },
+        {
+          "ticker": "COP",
+          "tier": "rank",
+          "chg_w": -0.016798761187347133,
+          "mcap": 152355696166.66003,
+          "value_delta": -2603116080.8203855
+        },
+        {
+          "ticker": "LIN",
+          "tier": "rank",
+          "chg_w": -0.03817170277379778,
+          "mcap": 233588714132.695,
+          "value_delta": -9270343774.352354
+        },
+        {
+          "ticker": "FCX",
+          "tier": "rank",
+          "chg_w": -0.04570789852139723,
+          "mcap": 72201962989.59338,
+          "value_delta": -3458270263.644229
+        },
+        {
+          "ticker": "EOG",
+          "tier": "rank",
+          "chg_w": -0.012153638225166907,
+          "mcap": 72585196407.21875,
+          "value_delta": -893027753.8817334
+        },
+        {
+          "ticker": "SLB",
+          "tier": "rank",
+          "chg_w": -0.05228890366302508,
+          "mcap": 65816160668.89424,
+          "value_delta": -3631333322.9796047
+        },
+        {
+          "ticker": "NUE",
+          "tier": "rank",
+          "chg_w": -0.0379231702250582,
+          "mcap": 56798404692.5,
+          "value_delta": -2238881036.319418
+        }
+      ],
+      "leader_avg": -0.018943,
+      "rank_avg": -0.033841,
+      "breadth_gap": 0.014898,
+      "avg": -0.028875,
+      "value_delta_total": -29949002807.3152,
+      "mcap_coverage": "9/9",
+      "advance_decline": "0/9"
+    },
+    {
+      "id": 10,
+      "name": "Infrastructure, Utilities & Real Estate",
+      "zh": "未來能源",
+      "positioning": "電力、資料中心地產與通訊鐵塔等實體資產",
+      "stocks": [
+        {
+          "ticker": "NEE",
+          "tier": "leader",
+          "chg_w": -0.05729645467001998,
+          "mcap": 171496708586.21286,
+          "value_delta": -10423375872.770338
+        },
+        {
+          "ticker": "CEG",
+          "tier": "leader",
+          "chg_w": -0.11514230109256407,
+          "mcap": 80771505968.0896,
+          "value_delta": -10510409833.536968
+        },
+        {
+          "ticker": "EQIX",
+          "tier": "rank",
+          "chg_w": -0.037823080284902,
+          "mcap": 97636629617.66162,
+          "value_delta": -3838086328.1043305
+        },
+        {
+          "ticker": "BE",
+          "tier": "rank",
+          "chg_w": -0.20631216052585133,
+          "mcap": 52035577264.0,
+          "value_delta": -13526189813.691076
+        },
+        {
+          "ticker": "GEV",
+          "tier": "rank",
+          "chg_w": -0.1778366777330168,
+          "mcap": 182891852606.0,
+          "value_delta": -39560119712.23127
+        },
+        {
+          "ticker": "LNG",
+          "tier": "rank",
+          "chg_w": -0.008253263723335014,
+          "mcap": 62949938325.3288,
+          "value_delta": -523866047.0082729
+        },
+        {
+          "ticker": "CCJ",
+          "tier": "rank",
+          "chg_w": -0.08035847282542363,
+          "mcap": 27717318517.731766,
+          "value_delta": -2421945204.82756
+        },
+        {
+          "ticker": "SPGI",
+          "tier": "rank",
+          "chg_w": -0.0009977269511108888,
+          "mcap": 133388786584.47266,
+          "value_delta": -133218503.04217876
+        },
+        {
+          "ticker": "PWR",
+          "tier": "rank",
+          "chg_w": -0.12011233382392572,
+          "mcap": 90467315658.09448,
+          "value_delta": -12349576924.635588
+        },
+        {
+          "ticker": "LPX",
+          "tier": "rank",
+          "chg_w": -0.06460112201480328,
+          "mcap": 5488584287.309425,
+          "value_delta": -379056156.2322288
+        }
+      ],
+      "leader_avg": -0.086219,
+      "rank_avg": -0.087037,
+      "breadth_gap": 0.000817,
+      "avg": -0.086873,
+      "value_delta_total": -93665844396.0798,
+      "mcap_coverage": "10/10",
+      "advance_decline": "0/10"
+    },
+    {
+      "id": 11,
+      "name": "水資源及糧食",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "ADM",
+          "tier": "leader",
+          "chg_w": -0.06202590771122596,
+          "mcap": 29580756797.803955,
+          "value_delta": -1956102312.6893961
+        },
+        {
+          "ticker": "CNI",
+          "tier": "leader",
+          "chg_w": -0.055434776556482324,
+          "mcap": 73508225669.86084,
+          "value_delta": -4314061076.922426
+        },
+        {
+          "ticker": "AWK",
+          "tier": "rank",
+          "chg_w": 0.018225153614774614,
+          "mcap": 31578000449.83841,
+          "value_delta": 565212818.6016717
+        },
+        {
+          "ticker": "XYL",
+          "tier": "rank",
+          "chg_w": -0.04025176086832449,
+          "mcap": 22467910258.189453,
+          "value_delta": -942302276.8365179
+        }
+      ],
+      "leader_avg": -0.05873,
+      "rank_avg": -0.011013,
+      "breadth_gap": -0.047717,
+      "avg": -0.034872,
+      "value_delta_total": -6647252847.846669,
+      "mcap_coverage": "4/4",
+      "advance_decline": "1/4"
+    }
+  ],
+  "frontier": [
+    {
+      "id": 101,
+      "name": "太空經濟",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "RKLB",
+          "tier": "leader",
+          "chg_w": -0.05754203954279713,
+          "mcap": 37545117701.47442,
+          "value_delta": -2292327868.257545
+        },
+        {
+          "ticker": "SPCX",
+          "tier": "leader",
+          "chg_w": 0.0034596778761315505,
+          "mcap": 1912213811673.3174,
+          "value_delta": 6592834734.208426
+        },
+        {
+          "ticker": "PL",
+          "tier": "rank",
+          "chg_w": 0.013945863998840347,
+          "mcap": 4086012749.9136086,
+          "value_delta": 56199231.27166877
+        },
+        {
+          "ticker": "LUNR",
+          "tier": "rank",
+          "chg_w": -0.1218861132968505,
+          "mcap": 1683474779.8275967,
+          "value_delta": -233673787.48199105
+        },
+        {
+          "ticker": "BKSY",
+          "tier": "rank",
+          "chg_w": -0.05051659913389728,
+          "mcap": 632966287.5209427,
+          "value_delta": -33676527.8706287
+        },
+        {
+          "ticker": "IRDM",
+          "tier": "rank",
+          "chg_w": -0.01331898908799889,
+          "mcap": 4857134722.218018,
+          "value_delta": -65565389.06567846
+        },
+        {
+          "ticker": "ASTS",
+          "tier": "rank",
+          "chg_w": -0.1796643367598244,
+          "mcap": 7596934952.429478,
+          "value_delta": -1663829016.3378637
+        }
+      ],
+      "leader_avg": -0.027041,
+      "rank_avg": -0.070288,
+      "breadth_gap": 0.043247,
+      "avg": -0.057932,
+      "value_delta_total": 2359961376.4663887,
+      "mcap_coverage": "7/7",
+      "advance_decline": "2/7"
+    },
+    {
+      "id": 102,
+      "name": "量子電腦",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "IONQ",
+          "tier": "leader",
+          "chg_w": -0.133371795995625,
+          "mcap": 13556839109.877243,
+          "value_delta": -2086361800.543166
+        },
+        {
+          "ticker": "QNT",
+          "tier": "leader",
+          "chg_w": -0.07836155665732247,
+          "mcap": 2254094348.445225,
+          "value_delta": -191652532.80452174
+        },
+        {
+          "ticker": "RGTI",
+          "tier": "rank",
+          "chg_w": -0.11388195477712759,
+          "mcap": 3674634044.492941,
+          "value_delta": -472255937.3815547
+        },
+        {
+          "ticker": "QBTS",
+          "tier": "rank",
+          "chg_w": -0.1315789969013652,
+          "mcap": 3469899053.7585993,
+          "value_delta": -525742508.7756615
+        },
+        {
+          "ticker": "QUBT",
+          "tier": "rank",
+          "chg_w": -0.11111111964281906,
+          "mcap": 1256067245.9029617,
+          "value_delta": -157008419.3008127
+        }
+      ],
+      "leader_avg": -0.105867,
+      "rank_avg": -0.118857,
+      "breadth_gap": 0.012991,
+      "avg": -0.113661,
+      "value_delta_total": -3433021198.8057165,
+      "mcap_coverage": "5/5",
+      "advance_decline": "0/5"
+    },
+    {
+      "id": 103,
+      "name": "長壽科學與基因編輯",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "CRSP",
+          "tier": "leader",
+          "chg_w": -0.05606095832909319,
+          "mcap": 4251545811.4037933,
+          "value_delta": -252501191.3326869
+        },
+        {
+          "ticker": "VRTX",
+          "tier": "leader",
+          "chg_w": -0.015335491149988223,
+          "mcap": 134704563101.25769,
+          "value_delta": -2097933475.5499275
+        },
+        {
+          "ticker": "UNH",
+          "tier": "leader",
+          "chg_w": -0.04669810769492444,
+          "mcap": 305776684980.0808,
+          "value_delta": -14978668018.02925
+        },
+        {
+          "ticker": "NTLA",
+          "tier": "rank",
+          "chg_w": -0.13368062971642425,
+          "mcap": 1407795837.8802338,
+          "value_delta": -217235168.20175466
+        },
+        {
+          "ticker": "RXRX",
+          "tier": "rank",
+          "chg_w": -0.18767907438393217,
+          "mcap": 1779715220.7847981,
+          "value_delta": -411186385.54161054
+        },
+        {
+          "ticker": "BIOA",
+          "tier": "rank",
+          "chg_w": 0.14745760533837782,
+          "mcap": 342620681.088644,
+          "value_delta": 44029535.32896482
+        },
+        {
+          "ticker": "TEM",
+          "tier": "rank",
+          "chg_w": -0.1491187222317294,
+          "mcap": 10805894190.22979,
+          "value_delta": -1893755540.6609538
+        }
+      ],
+      "leader_avg": -0.039365,
+      "rank_avg": -0.080755,
+      "breadth_gap": 0.04139,
+      "avg": -0.063016,
+      "value_delta_total": -19807250243.98722,
+      "mcap_coverage": "7/7",
+      "advance_decline": "1/7"
+    },
+    {
+      "id": 104,
+      "name": "新世代能源與 SMR",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "CEG",
+          "tier": "leader",
+          "chg_w": -0.11514230109256407,
+          "mcap": 80771505968.0896,
+          "value_delta": -10510409833.536968
+        },
+        {
+          "ticker": "GEV",
+          "tier": "leader",
+          "chg_w": -0.1778366777330168,
+          "mcap": 182891852606.0,
+          "value_delta": -39560119712.23127
+        },
+        {
+          "ticker": "VST",
+          "tier": "rank",
+          "chg_w": -0.01570450257512035,
+          "mcap": 44813671664.669174,
+          "value_delta": -715005223.4309914
+        },
+        {
+          "ticker": "OKLO",
+          "tier": "rank",
+          "chg_w": -0.19014083738484022,
+          "mcap": 3596258033.8879623,
+          "value_delta": -844338800.5975451
+        },
+        {
+          "ticker": "SMR",
+          "tier": "rank",
+          "chg_w": -0.2890025804694699,
+          "mcap": 1168107637.943746,
+          "value_delta": -474806395.0144112
+        },
+        {
+          "ticker": "CCJ",
+          "tier": "rank",
+          "chg_w": -0.08035847282542363,
+          "mcap": 27717318517.731766,
+          "value_delta": -2421945204.82756
+        }
+      ],
+      "leader_avg": -0.146489,
+      "rank_avg": -0.143802,
+      "breadth_gap": -0.002688,
+      "avg": -0.144698,
+      "value_delta_total": -54526625169.63874,
+      "mcap_coverage": "6/6",
+      "advance_decline": "0/6"
+    },
+    {
+      "id": 105,
+      "name": "AI 數據整合及應用",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "PLTR",
+          "tier": "leader",
+          "chg_w": -0.004951362348676547,
+          "mcap": 427396673703.2444,
+          "value_delta": -2126725989.1122823
+        },
+        {
+          "ticker": "SNOW",
+          "tier": "rank",
+          "chg_w": -0.014879485635507228,
+          "mcap": 96904205651.85547,
+          "value_delta": -1463663292.959837
+        },
+        {
+          "ticker": "PANW",
+          "tier": "rank",
+          "chg_w": -0.049338633855596115,
+          "mcap": 367225097015.38086,
+          "value_delta": -19058715594.71313
+        }
+      ],
+      "leader_avg": -0.004951,
+      "rank_avg": -0.032109,
+      "breadth_gap": 0.027158,
+      "avg": -0.023056,
+      "value_delta_total": -22649104876.78525,
+      "mcap_coverage": "3/3",
+      "advance_decline": "0/3"
+    },
+    {
+      "id": 106,
+      "name": "代幣化與 RWA",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "BLK",
+          "tier": "leader",
+          "chg_w": -0.0580993193902386,
+          "mcap": 169632582226.24878,
+          "value_delta": -10463457322.669655
+        },
+        {
+          "ticker": "JPM",
+          "tier": "leader",
+          "chg_w": -0.055249168876007726,
+          "mcap": 812669592768.7826,
+          "value_delta": -47525038446.23362
+        },
+        {
+          "ticker": "ICE",
+          "tier": "rank",
+          "chg_w": 0.025133037186495732,
+          "mcap": 100829233669.73969,
+          "value_delta": 2472015618.8336897
+        },
+        {
+          "ticker": "BNY",
+          "tier": "rank",
+          "chg_w": -0.055003710301398945,
+          "mcap": 94057750110.79071,
+          "value_delta": -5474651377.039122
+        },
+        {
+          "ticker": "CME",
+          "tier": "rank",
+          "chg_w": 0.010565176754705474,
+          "mcap": 112985411134.23303,
+          "value_delta": 1181230925.8168602
+        },
+        {
+          "ticker": "GS",
+          "tier": "rank",
+          "chg_w": -0.061632852136165206,
+          "mcap": 229631425972.162,
+          "value_delta": -15082411777.711473
+        },
+        {
+          "ticker": "BAC",
+          "tier": "rank",
+          "chg_w": -0.045693870434763806,
+          "mcap": 315339556838.64166,
+          "value_delta": -15099017397.808434
+        },
+        {
+          "ticker": "NDAQ",
+          "tier": "rank",
+          "chg_w": 0.005287653057973074,
+          "mcap": 62250170763.50285,
+          "value_delta": 327425990.7557027
+        }
+      ],
+      "leader_avg": -0.056674,
+      "rank_avg": -0.020224,
+      "breadth_gap": -0.03645,
+      "avg": -0.029337,
+      "value_delta_total": -89663903786.05606,
+      "mcap_coverage": "8/8",
+      "advance_decline": "3/8"
+    },
+    {
+      "id": 107,
+      "name": "下一代支付網絡",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "V",
+          "tier": "leader",
+          "chg_w": 0.00041833755252174143,
+          "mcap": 807120366137.0083,
+          "value_delta": 337507566.4708929
+        },
+        {
+          "ticker": "MA",
+          "tier": "leader",
+          "chg_w": -0.005233702960172559,
+          "mcap": 579231939064.4692,
+          "value_delta": -3047477506.153218
+        },
+        {
+          "ticker": "AXP",
+          "tier": "rank",
+          "chg_w": -0.034753737199452184,
+          "mcap": 204008739407.96045,
+          "value_delta": -7345344280.54121
+        },
+        {
+          "ticker": "XYZ",
+          "tier": "rank",
+          "chg_w": -0.05657969332999324,
+          "mcap": 45417736199.63074,
+          "value_delta": -2723835354.9840293
+        }
+      ],
+      "leader_avg": -0.002408,
+      "rank_avg": -0.045667,
+      "breadth_gap": 0.043259,
+      "avg": -0.024037,
+      "value_delta_total": -12779149575.207565,
+      "mcap_coverage": "4/4",
+      "advance_decline": "1/4"
+    },
+    {
+      "id": 108,
+      "name": "加密基礎設施與託管",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "COIN",
+          "tier": "leader",
+          "chg_w": 0.03296363909437261,
+          "mcap": 26140357765.912323,
+          "value_delta": 834183592.317706
+        },
+        {
+          "ticker": "CRCL",
+          "tier": "leader",
+          "chg_w": 0.005919764397073868,
+          "mcap": 11524364961.917236,
+          "value_delta": 67820046.70256546
+        },
+        {
+          "ticker": "SECZ",
+          "tier": "rank",
+          "chg_w": -0.17310663398428117,
+          "mcap": 847935089.1273847,
+          "value_delta": -177511629.85290262
+        }
+      ],
+      "leader_avg": 0.019442,
+      "rank_avg": -0.173107,
+      "breadth_gap": 0.192548,
+      "avg": -0.044741,
+      "value_delta_total": 724492009.1673688,
+      "mcap_coverage": "3/3",
+      "advance_decline": "2/3"
+    },
+    {
+      "id": 109,
+      "name": "合成生物學",
+      "zh": null,
+      "positioning": null,
+      "stocks": [
+        {
+          "ticker": "TWST",
+          "tier": "leader",
+          "chg_w": -0.1483330405654868,
+          "mcap": 6825368897.732971,
+          "value_delta": -1188760125.5003068
+        },
+        {
+          "ticker": "DNA",
+          "tier": "rank",
+          "chg_w": -0.18204182020177773,
+          "mcap": 429737559.4277315,
+          "value_delta": -95640840.1546789
+        }
+      ],
+      "leader_avg": -0.148333,
+      "rank_avg": -0.182042,
+      "breadth_gap": 0.033709,
+      "avg": -0.165187,
+      "value_delta_total": -1284400965.6549857,
+      "mcap_coverage": "2/2",
+      "advance_decline": "0/2"
+    }
+  ],
+  "windows": {
+    "sectors": {
+      "curr": "2026-12-10",
+      "prev": "2026-12-05"
+    },
+    "themes": {
+      "curr": "2026-12-10",
+      "prev": "2026-12-03"
+    }
+  },
+  "divergence": [
+    {
+      "code": "A",
+      "title": "美債殖利率飆升 + 黃金/防禦股暴漲",
+      "truth": "Smart Money 不計代價逃離信用體系，定價地緣危機或通膨爆發",
+      "hit": false,
+      "evidence": {
+        "2Y Δbp": -8.0,
+        "Gold %": -0.006656
+      }
+    },
+    {
+      "code": "B",
+      "title": "龍頭大漲 + 廣度血洗",
+      "truth": "用少數權值股拉指數，護盤掩護出貨，暗中抽離流動性",
+      "hit": false,
+      "evidence": {
+        "龍頭−其餘 平均差": -0.0029
+      }
+    },
+    {
+      "code": "C",
+      "title": "DXY 強勢大漲 + 風險資產同步暴漲",
+      "truth": "全球法幣信任危機，資金進行逃命式搶購",
+      "hit": false,
+      "evidence": {
+        "DXY %": 0.005998,
+        "BTC %": 0.089689,
+        "NDX %": -0.059066
+      }
+    },
+    {
+      "code": "D",
+      "title": "信用利差飆升 + 風險資產仍收紅",
+      "truth": "媒體造神誘多，私下準備關門",
+      "hit": false,
+      "evidence": {
+        "HY OAS Δ": 0.2799999999999998,
+        "S&P %": -0.04853
+      }
+    },
+    {
+      "code": "E",
+      "title": "前沿科技重挫 + 基礎設施默漲（風險偏好背離）",
+      "truth": "資金從博弈型市場撤退，轉向實體過路費資產",
+      "hit": false,
+      "evidence": {
+        "Frontier 平均 %": -0.074,
+        "Infra 龍頭 %": -0.086219
+      }
+    },
+    {
+      "code": "F",
+      "title": "淨流動性與實際準備金背離",
+      "truth": "有第四條水管在動 —— 通貨、其他負債或資本項，不在 WALCL−TGA−RRP 的視野內",
+      "hit": false,
+      "evidence": {
+        "Δ淨流動性": 131236,
+        "Δ準備金": 131677,
+        "缺口": -441
+      }
+    }
+  ],
+  "pending_manual": [],
+  "manual_slots": [
+    {
+      "id": 10,
+      "name": "美國主權 CDS (5Y)",
+      "key": "sovereign_cds",
+      "mode": "required",
+      "unit": "bp",
+      "freq": "weekly",
+      "url": "https://www.worldgovernmentbonds.com/sovereign-cds/"
+    },
+    {
+      "id": 11,
+      "name": "CNN Fear & Greed",
+      "key": "fear_greed",
+      "mode": "fallback",
+      "unit": "index",
+      "freq": "daily",
+      "url": null
+    },
+    {
+      "id": 13,
+      "name": "MOVE 指數",
+      "key": "move_index",
+      "mode": "fallback",
+      "unit": "index",
+      "freq": "daily",
+      "url": "https://www.investing.com/indices/ice-bofaml-move"
+    },
+    {
+      "id": 14,
+      "name": "Manufacturing PMI",
+      "key": "manufacturing_pmi",
+      "mode": "required",
+      "unit": "index",
+      "freq": "monthly",
+      "url": "https://hk.investing.com/economic-calendar/manufacturing-pmi-829"
+    }
+  ],
+  "manual_current": {
+    "_說明": "無穩定免費來源的指標放這裡。每筆都是 append，不要覆蓋舊值 —— 保留歷史才能算 Delta。",
+    "_更新頻率": {
+      "sovereign_cds": "每週一次，30 秒",
+      "manufacturing_pmi": "每月一次（月初）",
+      "move_index": "只有 Yahoo ^MOVE 抓不到時才需要填",
+      "fear_greed": "只有 CNN endpoint 掛掉時才需要填"
+    },
+    "sovereign_cds": [
+      {
+        "date": "2026-07-30",
+        "value": 35.96,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-08-06",
+        "value": 35.97,
+        "src": "worldgovernmentbonds.com US 5Y CDS"
+      },
+      {
+        "date": "2026-08-07",
+        "value": 35.97,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-08-14",
+        "value": 34.18,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-09-04",
+        "value": 32.85,
+        "src": "手動輸入"
+      }
+    ],
+    "manufacturing_pmi": [
+      {
+        "date": "2026-06-01",
+        "value": 53.3,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-07-01",
+        "value": 53.9,
+        "src": "S&P Global US Mfg PMI"
+      },
+      {
+        "date": "2026-07-24",
+        "value": 53.8,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-08-03",
+        "value": 53.9,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-09-04",
+        "value": 53.9,
+        "src": "手動輸入"
+      }
+    ],
+    "move_index": [
+      {
+        "date": "2026-07-30",
+        "value": 77.09,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-08-02",
+        "value": 72.03,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-08-07",
+        "value": 72.03,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-08-14",
+        "value": 69.23,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-09-04",
+        "value": 74.68,
+        "src": "手動輸入"
+      }
+    ],
+    "fear_greed": [
+      {
+        "date": "2026-07-31",
+        "value": 45,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-08-07",
+        "value": 64,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-08-14",
+        "value": 66,
+        "src": "手動輸入"
+      },
+      {
+        "date": "2026-09-04",
+        "value": 35,
+        "src": "手動輸入"
+      }
+    ]
+  },
+  "universe": {
+    "themes": [
+      {
+        "id": 1,
+        "name": "Big Tech & Hyperscalers",
+        "zh": "科技巨頭與超大規模業者",
+        "positioning": "美股最重要的核心資金池與 AI 基礎設施巨頭",
+        "leader": [
+          "MSFT",
+          "AAPL"
+        ],
+        "rank": [
+          "NVDA",
+          "GOOGL",
+          "AMZN",
+          "META",
+          "TSLA"
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Semiconductor & Hardware Engine",
+        "zh": "半導體與 AI 算力硬體",
+        "positioning": "AI 供應鏈心臟",
+        "leader": [
+          "AVGO",
+          "AMD"
+        ],
+        "rank": [
+          "QCOM",
+          "TXN",
+          "AMAT",
+          "LRCX",
+          "MU",
+          "ADI",
+          "ARM",
+          "CDNS",
+          "SNPS"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Software & Cloud Ecosystem",
+        "zh": "軟體、數據與雲端生態",
+        "positioning": "企業級 SaaS、資料庫與資安",
+        "leader": [
+          "MSFT",
+          "AMZN"
+        ],
+        "rank": [
+          "GOOG",
+          "ORCL",
+          "CRM",
+          "NOW",
+          "SAP",
+          "PLTR",
+          "SNOW",
+          "PANW"
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Financials & Fintech Network",
+        "zh": "金融、支付與清算網絡",
+        "positioning": "商銀、投銀與全球數位支付通道",
+        "leader": [
+          "JPM",
+          "BLK"
+        ],
+        "rank": [
+          "V",
+          "MA",
+          "BAC",
+          "BNY",
+          "CME",
+          "ICE",
+          "GS",
+          "NDAQ",
+          "BRK-B"
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Healthcare & Bio-Pharma",
+        "zh": "醫療保健與生技醫療",
+        "positioning": "大型製藥、醫材與醫療保險",
+        "leader": [
+          "LLY",
+          "UNH"
+        ],
+        "rank": [
+          "JNJ",
+          "ABBV",
+          "MRK",
+          "TMO",
+          "ABT",
+          "ISRG"
+        ]
+      },
+      {
+        "id": 6,
+        "name": "ETF",
+        "zh": "指數型ETF",
+        "positioning": "實體經濟支柱",
+        "leader": [
+          "SPY",
+          "IVV",
+          "QQQ"
+        ],
+        "rank": [
+          "SCHD",
+          "VYM",
+          "GRID",
+          "BIL",
+          "EDV",
+          "IEF",
+          "TLT"
+        ]
+      },
+      {
+        "id": 7,
+        "name": "民生必需品",
+        "zh": "必需消費與大型通路",
+        "positioning": "景氣防禦屬性極強",
+        "leader": [
+          "WMT",
+          "PG",
+          "KO"
+        ],
+        "rank": [
+          "COST",
+          "PEP",
+          "MO",
+          "PM"
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Luxury industry",
+        "zh": "精品消費",
+        "positioning": "受可支配所得與景氣週期高度影響",
+        "leader": [
+          "RACE"
+        ],
+        "rank": [
+          "EL",
+          "M",
+          "SIG",
+          "RL"
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Energy & Natural Resources",
+        "zh": "能源與自然資源",
+        "positioning": "油氣探勘煉化與金屬礦產上游",
+        "leader": [
+          "XOM",
+          "CVX",
+          "OXY"
+        ],
+        "rank": [
+          "COP",
+          "LIN",
+          "FCX",
+          "EOG",
+          "SLB",
+          "NUE"
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Infrastructure, Utilities & Real Estate",
+        "zh": "未來能源",
+        "positioning": "電力、資料中心地產與通訊鐵塔等實體資產",
+        "leader": [
+          "NEE",
+          "CEG"
+        ],
+        "rank": [
+          "EQIX",
+          "BE",
+          "GEV",
+          "LNG",
+          "CCJ",
+          "SPGI",
+          "PWR",
+          "LPX"
+        ]
+      },
+      {
+        "id": 11,
+        "name": "水資源及糧食",
+        "leader": [
+          "ADM",
+          "CNI"
+        ],
+        "rank": [
+          "AWK",
+          "XYL"
+        ]
+      }
+    ],
+    "frontier": [
+      {
+        "id": 101,
+        "name": "太空經濟",
+        "leader": [
+          "RKLB",
+          "SPCX"
+        ],
+        "rank": [
+          "PL",
+          "LUNR",
+          "BKSY",
+          "IRDM",
+          "ASTS"
+        ]
+      },
+      {
+        "id": 102,
+        "name": "量子電腦",
+        "leader": [
+          "IONQ",
+          "QNT"
+        ],
+        "rank": [
+          "RGTI",
+          "QBTS",
+          "QUBT"
+        ]
+      },
+      {
+        "id": 103,
+        "name": "長壽科學與基因編輯",
+        "leader": [
+          "CRSP",
+          "VRTX",
+          "UNH"
+        ],
+        "rank": [
+          "NTLA",
+          "RXRX",
+          "BIOA",
+          "TEM"
+        ]
+      },
+      {
+        "id": 104,
+        "name": "新世代能源與 SMR",
+        "leader": [
+          "CEG",
+          "GEV"
+        ],
+        "rank": [
+          "VST",
+          "OKLO",
+          "SMR",
+          "CCJ"
+        ]
+      },
+      {
+        "id": 105,
+        "name": "AI 數據整合及應用",
+        "leader": [
+          "PLTR"
+        ],
+        "rank": [
+          "SNOW",
+          "PANW"
+        ]
+      },
+      {
+        "id": 106,
+        "name": "代幣化與 RWA",
+        "leader": [
+          "BLK",
+          "JPM"
+        ],
+        "rank": [
+          "ICE",
+          "BNY",
+          "CME",
+          "GS",
+          "BAC",
+          "NDAQ"
+        ]
+      },
+      {
+        "id": 107,
+        "name": "下一代支付網絡",
+        "leader": [
+          "V",
+          "MA"
+        ],
+        "rank": [
+          "AXP",
+          "XYZ"
+        ]
+      },
+      {
+        "id": 108,
+        "name": "加密基礎設施與託管",
+        "leader": [
+          "COIN",
+          "CRCL"
+        ],
+        "rank": [
+          "SECZ"
+        ]
+      },
+      {
+        "id": 109,
+        "name": "合成生物學",
+        "leader": [
+          "TWST"
+        ],
+        "rank": [
+          "DNA"
+        ]
+      }
+    ]
+  },
+  "predictions": {
+    "slots": [
+      {
+        "id": "direction",
+        "label": "整體方向",
+        "hint": "週一大盤收在哪一邊",
+        "options": [
+          "多",
+          "震盪",
+          "空"
+        ],
+        "resolver": {
+          "type": "band3",
+          "metric": "spx_d",
+          "hi": 0.003,
+          "lo": -0.003,
+          "above": "多",
+          "mid": "震盪",
+          "below": "空"
+        }
+      },
+      {
+        "id": "open_style",
+        "label": "早盤手法",
+        "hint": "霸權開盤的操作方式",
+        "options": [
+          "開高走低",
+          "開高走高",
+          "開低走高",
+          "開低走低"
+        ],
+        "resolver": {
+          "type": "quadrant",
+          "gap": "spx_gap",
+          "intraday": "spx_intraday"
+        }
+      },
+      {
+        "id": "flow",
+        "label": "資金流向",
+        "hint": "風險偏好往哪邊移動",
+        "options": [
+          "Risk-on",
+          "中性",
+          "Risk-off"
+        ],
+        "resolver": {
+          "type": "band3",
+          "metric": "risk_app",
+          "hi": 0.005,
+          "lo": -0.005,
+          "above": "Risk-on",
+          "mid": "中性",
+          "below": "Risk-off"
+        }
+      },
+      {
+        "id": "leader",
+        "label": "龍頭股表現",
+        "hint": "七大權值股相對大盤",
+        "options": [
+          "領先大盤",
+          "同步",
+          "落後大盤"
+        ],
+        "resolver": {
+          "type": "band3",
+          "metric": "mega_rel",
+          "hi": 0.003,
+          "lo": -0.003,
+          "above": "領先大盤",
+          "mid": "同步",
+          "below": "落後大盤"
+        }
+      },
+      {
+        "id": "breadth",
+        "label": "市場廣度",
+        "hint": "中小型股相對大盤 —— 檢驗「護盤掩護出貨」是否成立",
+        "options": [
+          "廣度轉強",
+          "持平",
+          "廣度惡化"
+        ],
+        "resolver": {
+          "type": "band3",
+          "metric": "breadth",
+          "hi": 0.004,
+          "lo": -0.004,
+          "above": "廣度轉強",
+          "mid": "持平",
+          "below": "廣度惡化"
+        }
+      },
+      {
+        "id": "vol",
+        "label": "波動度",
+        "hint": "VIX 方向",
+        "options": [
+          "上升",
+          "下降"
+        ],
+        "resolver": {
+          "type": "sign2",
+          "metric": "vix_chg",
+          "pos": "上升",
+          "neg": "下降"
+        }
+      },
+      {
+        "id": "divergence",
+        "label": "背離是否兌現",
+        "hint": "本週雷達標記的背離，週一有沒有開始收斂",
+        "options": [
+          "開始兌現",
+          "尚未兌現",
+          "反向發展"
+        ],
+        "resolver": {
+          "type": "manual"
+        }
+      },
+      {
+        "id": "intent",
+        "label": "大魔王意圖判讀",
+        "hint": "你的角色扮演推論，週一自己評",
+        "options": [
+          "判讀正確",
+          "部分正確",
+          "判讀錯誤"
+        ],
+        "resolver": {
+          "type": "manual"
+        }
+      }
+    ],
+    "error_types": [
+      {
+        "id": "misread_liquidity",
+        "label": "漏看某條水管",
+        "note": "流動性訊號本身就在，但沒被納入判斷"
+      },
+      {
+        "id": "fooled_by_news",
+        "label": "被新聞敘事帶偏",
+        "note": "讓標題決定了方向而不是數據"
+      },
+      {
+        "id": "wrong_timing",
+        "label": "方向對但時間錯",
+        "note": "邏輯成立，只是還沒輪到它發生"
+      },
+      {
+        "id": "single_signal",
+        "label": "過度倚賴單一訊號",
+        "note": "一個指標壓過了其他所有證據"
+      },
+      {
+        "id": "ignored_positioning",
+        "label": "忽略部位與微結構",
+        "note": "用宏觀解釋了其實是籌碼/槓桿的事"
+      },
+      {
+        "id": "anchoring",
+        "label": "錨定上週結論",
+        "note": "延續了上週的看法而沒重新推導"
+      },
+      {
+        "id": "overfit_narrative",
+        "label": "敘事過度自洽",
+        "note": "故事太完整，反而忽略了反證"
+      },
+      {
+        "id": "wrong_reason_right_call",
+        "label": "對但理由錯（運氣）",
+        "note": "結果對，過程錯。這比錯更危險，因為會被誤記成能力"
+      },
+      {
+        "id": "right_reason_wrong_call",
+        "label": "理由對但結果錯",
+        "note": "推論健全，被外生事件打斷。這一類通常不需要修正方法"
+      },
+      {
+        "id": "other",
+        "label": "其他",
+        "note": ""
+      }
+    ],
+    "records": [
+      {
+        "week": "2026-W47",
+        "created_at": "2026-11-22T09:31:18Z",
+        "items": [
+          {
+            "id": "direction",
+            "call": "空",
+            "confidence": 3,
+            "rationale": "",
+            "actual": "多",
+            "verdict": "wrong",
+            "auto": true,
+            "error_type": null,
+            "note": ""
+          },
+          {
+            "id": "open_style",
+            "call": "開低走高",
+            "confidence": 3,
+            "rationale": "",
+            "actual": "開高走高",
+            "verdict": "wrong",
+            "auto": true,
+            "error_type": null,
+            "note": ""
+          },
+          {
+            "id": "flow",
+            "call": "Risk-off",
+            "confidence": 4,
+            "rationale": "",
+            "actual": "Risk-on",
+            "verdict": "wrong",
+            "auto": true,
+            "error_type": null,
+            "note": ""
+          },
+          {
+            "id": "leader",
+            "call": "同步",
+            "confidence": 3,
+            "rationale": "",
+            "actual": "領先大盤",
+            "verdict": "wrong",
+            "auto": true,
+            "error_type": null,
+            "note": ""
+          },
+          {
+            "id": "breadth",
+            "call": "廣度惡化",
+            "confidence": 4,
+            "rationale": "",
+            "actual": "廣度惡化",
+            "verdict": "correct",
+            "auto": true,
+            "error_type": null,
+            "note": ""
+          },
+          {
+            "id": "vol",
+            "call": "上升",
+            "confidence": 3,
+            "rationale": "",
+            "actual": "下降",
+            "verdict": "wrong",
+            "auto": true,
+            "error_type": null,
+            "note": ""
+          },
+          {
+            "id": "divergence",
+            "call": null,
+            "confidence": null,
+            "rationale": "",
+            "actual": null,
+            "verdict": null,
+            "auto": false,
+            "error_type": null,
+            "note": ""
+          },
+          {
+            "id": "intent",
+            "call": null,
+            "confidence": null,
+            "rationale": "",
+            "actual": null,
+            "verdict": null,
+            "auto": false,
+            "error_type": null,
+            "note": ""
+          }
+        ],
+        "hypothesis": "",
+        "scored_at": "2026-11-24T06:49:57+00:00",
+        "metrics": {
+          "spx_d": 0.04728818180899608,
+          "spx_gap": 0.04587584973629011,
+          "spx_intraday": 0.0013503821443647812,
+          "breadth": -0.013253705063248633,
+          "mega_rel": 0.04250967226428903,
+          "risk_app": 0.06166864168521069,
+          "vix_chg": -0.25828918105495247,
+          "gold": 0.03868692148205599,
+          "dxy": 0.004912842194631617,
+          "hyg": 0.002489123640167623,
+          "tlt": 0.002946660554408398,
+          "monday": "2026-11-23",
+          "probe_date": "2026-11-23"
+        }
+      }
+    ],
+    "current": null,
+    "last_scored": {
+      "week": "2026-W47",
+      "created_at": "2026-11-22T09:31:18Z",
+      "items": [
+        {
+          "id": "direction",
+          "call": "空",
+          "confidence": 3,
+          "rationale": "",
+          "actual": "多",
+          "verdict": "wrong",
+          "auto": true,
+          "error_type": null,
+          "note": ""
+        },
+        {
+          "id": "open_style",
+          "call": "開低走高",
+          "confidence": 3,
+          "rationale": "",
+          "actual": "開高走高",
+          "verdict": "wrong",
+          "auto": true,
+          "error_type": null,
+          "note": ""
+        },
+        {
+          "id": "flow",
+          "call": "Risk-off",
+          "confidence": 4,
+          "rationale": "",
+          "actual": "Risk-on",
+          "verdict": "wrong",
+          "auto": true,
+          "error_type": null,
+          "note": ""
+        },
+        {
+          "id": "leader",
+          "call": "同步",
+          "confidence": 3,
+          "rationale": "",
+          "actual": "領先大盤",
+          "verdict": "wrong",
+          "auto": true,
+          "error_type": null,
+          "note": ""
+        },
+        {
+          "id": "breadth",
+          "call": "廣度惡化",
+          "confidence": 4,
+          "rationale": "",
+          "actual": "廣度惡化",
+          "verdict": "correct",
+          "auto": true,
+          "error_type": null,
+          "note": ""
+        },
+        {
+          "id": "vol",
+          "call": "上升",
+          "confidence": 3,
+          "rationale": "",
+          "actual": "下降",
+          "verdict": "wrong",
+          "auto": true,
+          "error_type": null,
+          "note": ""
+        },
+        {
+          "id": "divergence",
+          "call": null,
+          "confidence": null,
+          "rationale": "",
+          "actual": null,
+          "verdict": null,
+          "auto": false,
+          "error_type": null,
+          "note": ""
+        },
+        {
+          "id": "intent",
+          "call": null,
+          "confidence": null,
+          "rationale": "",
+          "actual": null,
+          "verdict": null,
+          "auto": false,
+          "error_type": null,
+          "note": ""
+        }
+      ],
+      "hypothesis": "",
+      "scored_at": "2026-11-24T06:49:57+00:00",
+      "metrics": {
+        "spx_d": 0.04728818180899608,
+        "spx_gap": 0.04587584973629011,
+        "spx_intraday": 0.0013503821443647812,
+        "breadth": -0.013253705063248633,
+        "mega_rel": 0.04250967226428903,
+        "risk_app": 0.06166864168521069,
+        "vix_chg": -0.25828918105495247,
+        "gold": 0.03868692148205599,
+        "dxy": 0.004912842194631617,
+        "hyg": 0.002489123640167623,
+        "tlt": 0.002946660554408398,
+        "monday": "2026-11-23",
+        "probe_date": "2026-11-23"
+      }
+    },
+    "history": [
+      {
+        "week": "2026-W47",
+        "scored_at": "2026-11-24T06:49:57+00:00",
+        "hit": 1,
+        "n": 6
+      }
+    ],
+    "stats": {
+      "weeks_scored": 1,
+      "n": 6,
+      "hit": 1,
+      "rate": 0.1667,
+      "per_slot": {
+        "direction": {
+          "label": "整體方向",
+          "n": 1,
+          "hit": 0,
+          "rate": 0.0
+        },
+        "open_style": {
+          "label": "早盤手法",
+          "n": 1,
+          "hit": 0,
+          "rate": 0.0
+        },
+        "flow": {
+          "label": "資金流向",
+          "n": 1,
+          "hit": 0,
+          "rate": 0.0
+        },
+        "leader": {
+          "label": "龍頭股表現",
+          "n": 1,
+          "hit": 0,
+          "rate": 0.0
+        },
+        "breadth": {
+          "label": "市場廣度",
+          "n": 1,
+          "hit": 1,
+          "rate": 1.0
+        },
+        "vol": {
+          "label": "波動度",
+          "n": 1,
+          "hit": 0,
+          "rate": 0.0
+        }
+      },
+      "per_confidence": {
+        "3": {
+          "n": 4,
+          "hit": 0,
+          "rate": 0.0,
+          "stated": 0.6,
+          "gap": -0.6
+        },
+        "4": {
+          "n": 2,
+          "hit": 1,
+          "rate": 0.5,
+          "stated": 0.8,
+          "gap": -0.3
+        }
+      },
+      "per_error": {},
+      "lucky_calls": 0,
+      "unlucky_calls": 0
+    }
+  },
+  "th": {
+    "yield_spike_bp": 15,
+    "gold_surge": 0.02,
+    "breadth_gap": 0.02,
+    "dxy_surge": 0.01,
+    "risk_surge": 0.03,
+    "oas_widen": 0.15,
+    "equity_up": 0.005,
+    "stale_days": 10,
+    "reserve_gap": 25000
+  }
+}
