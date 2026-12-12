@@ -156,7 +156,7 @@ footer{margin-top:40px;color:var(--dim);font-size:11.5px;line-height:1.7}
 
   <div class="vbar">
     <span class="seg" id="segV" role="group" aria-label="版本">
-      <button aria-pressed="true" data-v="ext">新版（含奢侈品・美債）</button><button aria-pressed="false" data-v="base">原版</button>
+      <button aria-pressed="true" data-v="ext">新版（含核能・國防・奢侈品・美債）</button><button aria-pressed="false" data-v="base">原版</button>
     </span>
     <span id="vnote"></span>
   </div>
@@ -508,7 +508,7 @@ function loadVersion(v,fallback){
     const extra=D.groups.filter(g=>g.extended).flatMap(g=>g.sectors);
     $("#vnote").textContent=v==="ext"
       ? `共 ${D.universe} 檔；比原版多「${extra.join("、")||"—"}」。美債沒有股票的漲跌邏輯，放進合計會稀釋或抵銷股票的方向。`
-      : `共 ${D.universe} 檔，和你原本的 Excel 名單一樣（不含奢侈品與美債）。`;
+      : `共 ${D.universe} 檔，原本的 Excel 名單加上 TER（不含核能、國防、奢侈品與美債）。`;
     $("#asof").textContent=`截至 ${d.asof} · 更新 ${d.updated}`+(d.missing.length?` · 抓不到：${d.missing.join("、")}`:"");
     $("#err").style.display="none";
     try{ history.replaceState(null,"",v==="base"?"#base":"#ext"); }catch(e){}

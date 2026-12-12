@@ -12,7 +12,7 @@
 如果週五的翻轉比例明顯高於週二～週四，「週四是假象」才有數據支持。
 
 版本：
-  flow.json      原版：flow_universe.yaml 裡沒有 extended: true 的群組（原本 77 檔）
+  flow.json      原版：flow_universe.yaml 裡沒有 extended: true 的群組
   flow_ext.json  新版：全部群組（含奢侈精品、美國債券）
 
 用法：python src/flow.py
@@ -384,7 +384,7 @@ def compute(close: pd.DataFrame, vol: pd.DataFrame, sec_of: dict, order: list,
 VERSIONS = [
     # (檔名, 是否納入 extended 群組, 頁面標籤)
     ("flow.json", False, "原版"),
-    ("flow_ext.json", True, "新版（含奢侈品・美債）"),
+    ("flow_ext.json", True, "新版（含核能・國防・奢侈品・美債）"),
 ]
 
 
