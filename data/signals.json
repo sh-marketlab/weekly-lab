@@ -2179,138 +2179,127 @@
    "snapshots": [],
    "name": null
   },
-  "IONQ@2026-W39": {
-   "key": "IONQ@2026-W39",
-   "t": "IONQ",
+  "QNT@2026-W33": {
+   "key": "QNT@2026-W33",
+   "t": "QNT",
    "sec": "量子",
-   "start": "2026-W39",
-   "start_date": "2026-09-25",
+   "start": "2026-W33",
+   "start_date": "2026-08-14",
    "weeks": [
-    "2026-W39"
+    "2026-W33"
    ],
    "confirmed": null,
    "confirm_date": null,
    "at_start": {
-    "t": "IONQ",
+    "t": "QNT",
     "sec": "量子",
-    "rel": 32.82,
-    "peers": -0.92,
-    "rv": 1.74,
-    "clv": 0.053,
-    "ret": 16.23,
-    "peers_ret": 0.26
+    "rel": 74.83,
+    "peers": -0.47,
+    "rv": 1.69,
+    "clv": 0.148,
+    "ret": 8.31,
+    "peers_ret": 0.06
    },
    "perf": {
     "1": {
-     "ret": -3.76,
-     "peers": -8.36,
-     "excess": 4.6
+     "ret": -10.99,
+     "peers": -2.34,
+     "excess": -8.65
     },
     "2": {
-     "ret": -12.29,
-     "peers": -16.63,
-     "excess": 4.34
+     "ret": -21.5,
+     "peers": -14.64,
+     "excess": -6.85
     },
     "4": {
-     "ret": -31.24,
-     "peers": -28.71,
-     "excess": -2.54
+     "ret": -22.9,
+     "peers": -15.98,
+     "excess": -6.92
     },
     "8": {
-     "ret": -54.44,
-     "peers": -52.48,
-     "excess": -1.96
+     "ret": -35.05,
+     "peers": -24.3,
+     "excess": -10.75
     }
    },
    "perf_confirm": null,
    "exit": {
-    "week": "2026-W41",
-    "date": "2026-10-09",
-    "ret": -12.29,
-    "excess": 4.34
+    "week": "2026-W35",
+    "date": "2026-08-28",
+    "ret": -21.5,
+    "excess": -6.85
    },
    "status": "未確認",
-   "first_seen": "2026-11-19",
+   "first_seen": "2026-12-12",
    "backfill": true,
    "news": {
-    "2026-W39": {
-     "window": [
-      "2026-09-18",
-      "2026-09-26"
-     ],
-     "query": "(\"IONQ\" OR \"IonQ\") stock",
-     "checked": "2026-11-19",
-     "status": "有消息",
-     "tags": [
-      "產品／審批"
-     ],
-     "earnings": null,
-     "headlines": [
-      {
-       "title": "Why IonQ (IONQ) Stock Is Trading Up Today",
-       "source": "Yahoo Finance",
-       "date": "2026-09-23",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXJNcFlJaTNhVHVFMGdTZ3lCZUY3WDliZng3ZWRkYVR6VTJReEljT2xHTWk3ZWx1R2FUY3lGb0NmZ3dGT29hMThDT3V2allTV0lqRGRDOEEzS3prc2FhU0xEQjBQRWlaeHFqSG42YTcyd0pHUDE3cHA4eTdsN2N2YUN5amxad2JnQ0s1WXB2ZTFaZGxEcktJ?oc=5",
-       "tags": []
-      },
-      {
-       "title": "IonQ Breakthrough: CPU-Powered Quantum Error Correction",
-       "source": "IonQ",
-       "date": "2026-09-22",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdk02SF8tODN4MVZsRXpLR2xrc2MzZEVFckRyb1dVUWdBUjlxU0V0NGxsS1p2ZjhEVW53NWVXX2EzMXBCMWFLNjI2ZDJvbWdzTWd5LVQ4OUM4SlZITmpVTWNsZ0JEaElMUWNSUjVPM0dIVk1Sd1VTM1E0SVhKckF3M25vTVBVSTh1YWNkLXU0c2JBTjduSXRndmZkenZEcDhWbVBLaw?oc=5",
-       "tags": [
-        "產品／審批"
-       ]
-      },
-      {
-       "title": "IonQ shares rise after company says it made a major quantum computing breakthrough",
-       "source": "CNBC",
-       "date": "2026-09-23",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVUzSHNCT1dLMXhkUVZrYTZ2d09JeXdJYVhYdDJQdlBvWEJ3d3I5RXhkaUkwa3hOZ3FVZk1wOWl3RjJGbVNjdWd4bmFFeS1XV2xXR1kxempGTXRuaW5ES2Q4TktWSXJTTjVDWFJRUWltcnBiUW9BcTE2R2VwVlRzMlJORDg4QmtOcFR1X2RvZU1SdWRmYWZyeFJyaUhSc0d3MC16ejEtOGlzY0I4OTAtYnF5NnppekFKd0hGUw?oc=5",
-       "tags": [
-        "產品／審批"
-       ]
-      },
-      {
-       "title": "3 Things You Need to Know Before Buying IonQ Stock",
-       "source": "The Motley Fool",
-       "date": "2026-09-20",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQlhVbHR3RC1oc3F4akVrUy03dnY4NmI1SlhHZXN0X2RvVnN2T1h6RkdmQjRYRDhsT1NPcklpNTE2MWRINGVTUU5ib3FQNVV2T2VYb0NLYW85cUJvU0g4SW5GWG5kc20zZ3cwV3hyUk1jRWh1c3BfcU5HWkpKbUZlaU0wQWFuaGZHTzNCNENEVTJ0RjlxUDdiSA?oc=5",
-       "tags": []
-      },
-      {
-       "title": "IONQ Stock Surges On Tech Wins, But The Heavy Burn Persists",
-       "source": "Yahoo Finance",
-       "date": "2026-09-18",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYy1rS0NYbjEwZThwQnJTeXVTYXFEZ0hFVnZpOXZtSE5qTWM1YnJXd0tqaWhwQTdjaVNWdUREdHFqNk04eUF2YzV6QmdEX0ZsR2VKMEdkazB2NVVPcnhuS09iNG5pNjhlaDM3bkJJYTN0VVAwREItYUtsS2FHRURkN0tBZ2VQV0FMMXlYQ3pHeF9VY2tpOG1v?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Why IonQ Stock Is Up Today",
-       "source": "The Motley Fool",
-       "date": "2026-09-23",
-       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fR1JmcExHaGNUUkNBaVppNmxDcmNIRVdaUXlLMTE5ajVWQ1Ywd2JhT2I3RlhRRm1WMDRrd1hlTVh4STF5MVZic0xMWDAzM1IxZG1tZXJBcVdZVlVhc3ZXclhkNXFtRFk3aWxFY0VJXzBKTjV0bFBuZQ?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Where Will IonQ Stock Be in 5 Years?",
-       "source": "Yahoo Finance",
-       "date": "2026-09-22",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkdsU0RTcW1nYWxPMjFxLXp5cUFrQmV5X3h2S1RBazJFRXRodXRqc2FFSUFUYjgzRXB2U0hYZDg5NUltVWZQWUJwdFNyOThlVGZWSVkzSGdZUkZjQkduTXZyTUtJbTJtdGswTGdBMlRtSThha0tfSUMta2ZjVnhoM2N2bEhndEdBVDlnaGdYdzMtREk?oc=5",
-       "tags": []
-      },
-      {
-       "title": "$500 Invested in IonQ Now Could 10x if Quantum AI Hits by 2029",
-       "source": "The Motley Fool",
-       "date": "2026-09-25",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYldjVTRDX25RaGRTM3dfNGVKWlVGOGFNRy0wbzVvc3JicWRDYzdoR09idDJaZTQzaFVPdi1XV3RiNUkyc0NUOG5rMVFWcFgxdW9YeU1qUkZOdmNxM0gyTUVKQ3hzd3FIeEdTZG1oTlotOV9zOWJwQXQ5SVlHdGpWY3ZVUmdmNW5nTHI5azRTSFp6TXpaQllhdA?oc=5",
-       "tags": []
-      }
-     ]
+    "2026-W33": {
+     "status": "未查（回溯）"
     }
    },
    "snapshots": [],
-   "name": "IonQ, Inc."
+   "name": null
+  },
+  "QUBT@2026-W20": {
+   "key": "QUBT@2026-W20",
+   "t": "QUBT",
+   "sec": "量子",
+   "start": "2026-W20",
+   "start_date": "2026-05-15",
+   "weeks": [
+    "2026-W20"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "QUBT",
+    "sec": "量子",
+    "rel": 126.24,
+    "peers": -9.12,
+    "rv": 2.76,
+    "clv": -0.39,
+    "ret": 9.43,
+    "peers_ret": -9.84
+   },
+   "perf": {
+    "1": {
+     "ret": 17.18,
+     "peers": 44.47,
+     "excess": -27.29
+    },
+    "2": {
+     "ret": 13.85,
+     "peers": 48.11,
+     "excess": -34.26
+    },
+    "4": {
+     "ret": -5.47,
+     "peers": 14.84,
+     "excess": -20.31
+    },
+    "8": {
+     "ret": -17.56,
+     "peers": -1.28,
+     "excess": -16.29
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W23",
+    "date": "2026-06-05",
+    "ret": -5.24,
+    "excess": -22.43
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-12",
+   "backfill": true,
+   "news": {
+    "2026-W20": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
   },
   "TWST@2026-W06": {
    "key": "TWST@2026-W06",
@@ -4584,7 +4573,7 @@
     }
    },
    "snapshots": [],
-   "name": null
+   "name": "AeroVironment, Inc."
   },
   "AVAV@2026-W50": {
    "key": "AVAV@2026-W50",
