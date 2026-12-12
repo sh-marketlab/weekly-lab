@@ -120,7 +120,12 @@
     "8": null
    },
    "perf_confirm": null,
-   "exit": null,
+   "exit": {
+    "week": "2026-W50",
+    "date": "2026-12-11",
+    "ret": -1.01,
+    "excess": 6.94
+   },
    "status": "未確認",
    "first_seen": "2026-11-19",
    "backfill": true,
@@ -1238,32 +1243,32 @@
     "t": "V",
     "sec": "金融",
     "rel": 18.67,
-    "peers": -0.7,
+    "peers": -0.37,
     "rv": 1.54,
     "clv": -0.501,
     "ret": 6.01,
-    "peers_ret": -0.56
+    "peers_ret": -0.45
    },
    "perf": {
     "1": {
      "ret": -2.82,
-     "peers": 3.24,
-     "excess": -6.06
+     "peers": 2.43,
+     "excess": -5.24
     },
     "2": {
      "ret": -0.49,
-     "peers": 2.69,
-     "excess": -3.18
+     "peers": 2.44,
+     "excess": -2.93
     },
     "4": {
      "ret": -0.3,
-     "peers": 2.88,
-     "excess": -3.19
+     "peers": 3.07,
+     "excess": -3.38
     },
     "8": {
      "ret": 2.71,
-     "peers": -6.67,
-     "excess": 9.38
+     "peers": -4.67,
+     "excess": 7.38
     }
    },
    "perf_confirm": null,
@@ -1271,7 +1276,7 @@
     "week": "2026-W22",
     "date": "2026-05-29",
     "ret": -0.3,
-    "excess": -3.19
+    "excess": -3.38
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -1298,33 +1303,33 @@
    "at_start": {
     "t": "BLK",
     "sec": "金融",
-    "rel": 16.11,
-    "peers": -8.81,
+    "rel": 16.12,
+    "peers": -6.93,
     "rv": 1.7,
     "clv": 0.413,
     "ret": 7.19,
-    "peers_ret": -3.34
+    "peers_ret": -2.59
    },
    "perf": {
     "1": {
      "ret": -2.86,
-     "peers": -5.31,
-     "excess": 2.45
+     "peers": -4.92,
+     "excess": 2.07
     },
     "2": {
      "ret": -3.8,
-     "peers": -7.48,
-     "excess": 3.68
+     "peers": -6.51,
+     "excess": 2.71
     },
     "4": {
      "ret": -7.88,
-     "peers": -12.1,
-     "excess": 4.22
+     "peers": -10.72,
+     "excess": 2.84
     },
     "8": {
      "ret": -20.11,
-     "peers": -2.27,
-     "excess": -17.84
+     "peers": -2.48,
+     "excess": -17.63
     }
    },
    "perf_confirm": null,
@@ -1332,7 +1337,7 @@
     "week": "2026-W05",
     "date": "2026-01-30",
     "ret": -3.8,
-    "excess": 3.68
+    "excess": 2.71
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -1361,61 +1366,61 @@
     "t": "CRCL",
     "sec": "金融",
     "rel": 198.78,
-    "peers": -3.49,
+    "peers": -2.95,
     "rv": 2.2,
     "clv": 0.541,
     "ret": 32.4,
-    "peers_ret": -2.05
+    "peers_ret": -1.65
    },
    "perf": {
     "1": {
      "ret": 22.14,
-     "peers": -0.82,
-     "excess": 22.95
+     "peers": -1.16,
+     "excess": 23.3
     },
     "2": {
      "ret": 38.28,
-     "peers": -3.89,
-     "excess": 42.17
+     "peers": -3.68,
+     "excess": 41.96
     },
     "4": {
      "ret": 12.25,
-     "peers": -7.67,
-     "excess": 19.92
+     "peers": -7.11,
+     "excess": 19.36
     },
     "8": {
      "ret": 19.44,
-     "peers": 3.05,
-     "excess": 16.39
+     "peers": 4.41,
+     "excess": 15.03
     }
    },
    "perf_confirm": {
     "1": {
      "ret": 13.22,
-     "peers": -3.15,
-     "excess": 16.36
+     "peers": -2.58,
+     "excess": 15.8
     },
     "2": {
      "ret": 23.67,
-     "peers": -1.92,
-     "excess": 25.59
+     "peers": -1.68,
+     "excess": 25.35
     },
     "4": {
      "ret": -11.43,
-     "peers": -2.64,
-     "excess": -8.8
+     "peers": -1.4,
+     "excess": -10.03
     },
     "8": {
      "ret": -2.17,
-     "peers": 4.57,
-     "excess": -6.74
+     "peers": 6.28,
+     "excess": -8.45
     }
    },
    "exit": {
     "week": "2026-W14",
     "date": "2026-04-02",
     "ret": -11.43,
-    "excess": -8.8
+    "excess": -10.03
    },
    "status": "已確認・出場訊號",
    "first_seen": "2026-11-28",
@@ -2750,7 +2755,11 @@
      "peers": -5.82,
      "excess": 7.32
     },
-    "8": null
+    "8": {
+     "ret": -14.33,
+     "peers": -13.59,
+     "excess": -0.74
+    }
    },
    "perf_confirm": null,
    "exit": {
@@ -3015,14 +3024,18 @@
     "peers_ret": -2.5
    },
    "perf": {
-    "1": null,
+    "1": {
+     "ret": -9.61,
+     "peers": -4.75,
+     "excess": -4.87
+    },
     "2": null,
     "4": null,
     "8": null
    },
    "perf_confirm": null,
    "exit": null,
-   "status": "首次・等下週確認",
+   "status": "未確認",
    "first_seen": "2026-12-05",
    "backfill": false,
    "news": {
@@ -3748,7 +3761,11 @@
      "peers": 26.87,
      "excess": -2.88
     },
-    "2": null,
+    "2": {
+     "ret": 7.72,
+     "peers": 13.71,
+     "excess": -5.99
+    },
     "4": null,
     "8": null
    },
