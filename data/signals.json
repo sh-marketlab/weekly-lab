@@ -36,32 +36,32 @@
     "t": "AAPL",
     "sec": "科技",
     "rel": 0.74,
-    "peers": -1.75,
+    "peers": -2.8,
     "rv": 1.9,
     "clv": -0.124,
     "ret": -4.78,
-    "peers_ret": -5.05
+    "peers_ret": -5.65
    },
    "perf": {
     "1": {
      "ret": 8.76,
-     "peers": 4.99,
-     "excess": 3.76
+     "peers": 4.36,
+     "excess": 4.4
     },
     "2": {
      "ret": 11.11,
-     "peers": 8.75,
-     "excess": 2.36
+     "peers": 8.89,
+     "excess": 2.22
     },
     "4": {
      "ret": 17.35,
-     "peers": -2.39,
-     "excess": 19.74
+     "peers": -0.76,
+     "excess": 18.11
     },
     "8": {
      "ret": 9.1,
-     "peers": 7.71,
-     "excess": 1.39
+     "peers": 8.35,
+     "excess": 0.76
     }
    },
    "perf_confirm": null,
@@ -69,7 +69,7 @@
     "week": "2026-W31",
     "date": "2026-07-31",
     "ret": 8.86,
-    "excess": 2.65
+    "excess": 2.98
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -97,27 +97,27 @@
     "t": "AAPL",
     "sec": "科技",
     "rel": 2.15,
-    "peers": -0.72,
+    "peers": -5.11,
     "rv": 1.54,
     "clv": -0.063,
     "ret": -0.66,
-    "peers_ret": 0.08
+    "peers_ret": -1.4
    },
    "perf": {
     "1": {
      "ret": 4.14,
-     "peers": 3.74,
-     "excess": 0.4
+     "peers": 0.99,
+     "excess": 3.15
     },
     "2": {
      "ret": 0.13,
-     "peers": -6.38,
-     "excess": 6.51
+     "peers": -10.77,
+     "excess": 10.9
     },
     "4": {
      "ret": 1.1,
-     "peers": -0.09,
-     "excess": 1.19
+     "peers": -4.33,
+     "excess": 5.43
     },
     "8": null
    },
@@ -126,7 +126,7 @@
     "week": "2026-W50",
     "date": "2026-12-11",
     "ret": -1.01,
-    "excess": 2.22
+    "excess": 6.94
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -226,32 +226,32 @@
     "t": "GOOG",
     "sec": "科技",
     "rel": 29.54,
-    "peers": -5.34,
+    "peers": -5.47,
     "rv": 1.57,
     "clv": 0.595,
     "ret": 11.95,
-    "peers_ret": -0.68
+    "peers_ret": -1.35
    },
    "perf": {
     "1": {
      "ret": 3.61,
-     "peers": 3.25,
-     "excess": 0.36
+     "peers": 4.12,
+     "excess": -0.51
     },
     "2": {
      "ret": 2.64,
-     "peers": 3.3,
-     "excess": -0.66
+     "peers": 5.0,
+     "excess": -2.37
     },
     "4": {
      "ret": -1.77,
-     "peers": 7.33,
-     "excess": -9.11
+     "peers": 7.18,
+     "excess": -8.95
     },
     "8": {
      "ret": -12.61,
-     "peers": -6.81,
-     "excess": -5.8
+     "peers": -6.15,
+     "excess": -6.46
     }
    },
    "perf_confirm": null,
@@ -259,7 +259,7 @@
     "week": "2026-W21",
     "date": "2026-05-22",
     "ret": -1.0,
-    "excess": -5.02
+    "excess": -5.77
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -287,32 +287,32 @@
     "t": "MSFT",
     "sec": "科技",
     "rel": 14.77,
-    "peers": -4.56,
+    "peers": -5.14,
     "rv": 1.84,
     "clv": 0.011,
     "ret": -1.69,
-    "peers_ret": -5.67
+    "peers_ret": -6.16
    },
    "perf": {
     "1": {
      "ret": 4.7,
-     "peers": 5.8,
-     "excess": -1.11
+     "peers": 5.04,
+     "excess": -0.34
     },
     "2": {
      "ret": 3.25,
-     "peers": 10.33,
-     "excess": -7.07
+     "peers": 10.2,
+     "excess": -6.95
     },
     "4": {
      "ret": 2.34,
-     "peers": 0.61,
-     "excess": 1.73
+     "peers": 1.75,
+     "excess": 0.59
     },
     "8": {
      "ret": 29.81,
-     "peers": 3.57,
-     "excess": 26.24
+     "peers": 4.9,
+     "excess": 24.91
     }
    },
    "perf_confirm": null,
@@ -320,7 +320,7 @@
     "week": "2026-W34",
     "date": "2026-08-21",
     "ret": 29.81,
-    "excess": 26.24
+    "excess": 24.91
    },
    "status": "未確認",
    "first_seen": "2026-12-08",
@@ -348,27 +348,27 @@
     "t": "MSFT",
     "sec": "科技",
     "rel": 5.77,
-    "peers": -1.45,
+    "peers": -5.72,
     "rv": 1.52,
     "clv": -0.108,
     "ret": 1.67,
-    "peers_ret": -0.38
+    "peers_ret": -1.78
    },
    "perf": {
     "1": {
      "ret": -1.27,
-     "peers": 4.82,
-     "excess": -6.09
+     "peers": 1.89,
+     "excess": -3.16
     },
     "2": {
      "ret": -8.51,
-     "peers": -4.65,
-     "excess": -3.86
+     "peers": -9.33,
+     "excess": 0.82
     },
     "4": {
      "ret": -15.03,
-     "peers": 3.13,
-     "excess": -18.16
+     "peers": -1.64,
+     "excess": -13.39
     },
     "8": null
    },
@@ -377,7 +377,7 @@
     "week": "2026-W47",
     "date": "2026-11-20",
     "ret": -8.51,
-    "excess": -3.86
+    "excess": 0.82
    },
    "status": "未確認",
    "first_seen": "2026-12-08",
@@ -475,32 +475,32 @@
     "t": "AMZN",
     "sec": "科技",
     "rel": 0.8,
-    "peers": -1.77,
+    "peers": -2.81,
     "rv": 2.17,
     "clv": 0.014,
     "ret": -4.79,
-    "peers_ret": -5.05
+    "peers_ret": -5.64
    },
    "perf": {
     "1": {
      "ret": 4.29,
-     "peers": 5.89,
-     "excess": -1.6
+     "peers": 5.1,
+     "excess": -0.81
     },
     "2": {
      "ret": 5.44,
-     "peers": 9.89,
-     "excess": -4.45
+     "peers": 9.84,
+     "excess": -4.4
     },
     "4": {
      "ret": -0.25,
-     "peers": 1.13,
-     "excess": -1.38
+     "peers": 2.18,
+     "excess": -2.43
     },
     "8": {
      "ret": 11.15,
-     "peers": 7.3,
-     "excess": 3.84
+     "peers": 8.01,
+     "excess": 3.14
     }
    },
    "perf_confirm": null,
@@ -508,7 +508,7 @@
     "week": "2026-W34",
     "date": "2026-08-21",
     "ret": 11.15,
-    "excess": 3.84
+    "excess": 3.14
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -536,32 +536,32 @@
     "t": "META",
     "sec": "科技",
     "rel": 39.24,
-    "peers": -7.95,
+    "peers": -6.33,
     "rv": 1.88,
     "clv": 0.16,
     "ret": 8.76,
-    "peers_ret": -0.81
+    "peers_ret": -0.37
    },
    "perf": {
     "1": {
      "ret": -7.68,
-     "peers": -4.15,
-     "excess": -3.53
+     "peers": -3.96,
+     "excess": -3.73
     },
     "2": {
      "ret": -10.71,
-     "peers": -7.52,
-     "excess": -3.19
+     "peers": -6.99,
+     "excess": -3.71
     },
     "4": {
      "ret": -9.54,
-     "peers": -6.67,
-     "excess": -2.87
+     "peers": -6.77,
+     "excess": -2.76
     },
     "8": {
      "ret": -26.56,
-     "peers": -14.53,
-     "excess": -12.04
+     "peers": -14.16,
+     "excess": -12.4
     }
    },
    "perf_confirm": null,
@@ -569,7 +569,7 @@
     "week": "2026-W07",
     "date": "2026-02-13",
     "ret": -10.71,
-    "excess": -3.19
+    "excess": -3.71
    },
    "status": "未確認",
    "first_seen": "2026-12-08",
@@ -1778,7 +1778,7 @@
     "4": {
      "ret": -15.51,
      "peers": -3.5,
-     "excess": -12.01
+     "excess": -12.02
     },
     "8": {
      "ret": -10.61,
