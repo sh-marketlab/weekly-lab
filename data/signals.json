@@ -36,32 +36,32 @@
     "t": "AAPL",
     "sec": "科技",
     "rel": 0.74,
-    "peers": -2.8,
+    "peers": -1.75,
     "rv": 1.9,
     "clv": -0.124,
     "ret": -4.78,
-    "peers_ret": -5.65
+    "peers_ret": -5.05
    },
    "perf": {
     "1": {
      "ret": 8.76,
-     "peers": 4.36,
-     "excess": 4.4
+     "peers": 4.99,
+     "excess": 3.76
     },
     "2": {
      "ret": 11.11,
-     "peers": 8.89,
-     "excess": 2.22
+     "peers": 8.75,
+     "excess": 2.36
     },
     "4": {
      "ret": 17.35,
-     "peers": -0.76,
-     "excess": 18.11
+     "peers": -2.39,
+     "excess": 19.74
     },
     "8": {
      "ret": 9.1,
-     "peers": 8.35,
-     "excess": 0.76
+     "peers": 7.71,
+     "excess": 1.39
     }
    },
    "perf_confirm": null,
@@ -69,7 +69,7 @@
     "week": "2026-W31",
     "date": "2026-07-31",
     "ret": 8.86,
-    "excess": 2.98
+    "excess": 2.65
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -97,27 +97,27 @@
     "t": "AAPL",
     "sec": "科技",
     "rel": 2.15,
-    "peers": -5.11,
+    "peers": -0.72,
     "rv": 1.54,
     "clv": -0.063,
     "ret": -0.66,
-    "peers_ret": -1.4
+    "peers_ret": 0.08
    },
    "perf": {
     "1": {
      "ret": 4.14,
-     "peers": 0.99,
-     "excess": 3.15
+     "peers": 3.74,
+     "excess": 0.4
     },
     "2": {
      "ret": 0.13,
-     "peers": -10.77,
-     "excess": 10.9
+     "peers": -6.38,
+     "excess": 6.51
     },
     "4": {
      "ret": 1.1,
-     "peers": -4.33,
-     "excess": 5.43
+     "peers": -0.09,
+     "excess": 1.19
     },
     "8": null
    },
@@ -126,7 +126,7 @@
     "week": "2026-W50",
     "date": "2026-12-11",
     "ret": -1.01,
-    "excess": 6.94
+    "excess": 2.22
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -226,32 +226,32 @@
     "t": "GOOG",
     "sec": "科技",
     "rel": 29.54,
-    "peers": -5.47,
+    "peers": -5.34,
     "rv": 1.57,
     "clv": 0.595,
     "ret": 11.95,
-    "peers_ret": -1.35
+    "peers_ret": -0.68
    },
    "perf": {
     "1": {
      "ret": 3.61,
-     "peers": 4.12,
-     "excess": -0.51
+     "peers": 3.25,
+     "excess": 0.36
     },
     "2": {
      "ret": 2.64,
-     "peers": 5.0,
-     "excess": -2.37
+     "peers": 3.3,
+     "excess": -0.66
     },
     "4": {
      "ret": -1.77,
-     "peers": 7.18,
-     "excess": -8.95
+     "peers": 7.33,
+     "excess": -9.11
     },
     "8": {
      "ret": -12.61,
-     "peers": -6.15,
-     "excess": -6.46
+     "peers": -6.81,
+     "excess": -5.8
     }
    },
    "perf_confirm": null,
@@ -259,7 +259,7 @@
     "week": "2026-W21",
     "date": "2026-05-22",
     "ret": -1.0,
-    "excess": -5.77
+    "excess": -5.02
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -287,32 +287,32 @@
     "t": "MSFT",
     "sec": "科技",
     "rel": 14.77,
-    "peers": -5.14,
+    "peers": -4.56,
     "rv": 1.84,
     "clv": 0.011,
     "ret": -1.69,
-    "peers_ret": -6.16
+    "peers_ret": -5.67
    },
    "perf": {
     "1": {
      "ret": 4.7,
-     "peers": 5.04,
-     "excess": -0.34
+     "peers": 5.8,
+     "excess": -1.11
     },
     "2": {
      "ret": 3.25,
-     "peers": 10.2,
-     "excess": -6.95
+     "peers": 10.33,
+     "excess": -7.07
     },
     "4": {
      "ret": 2.34,
-     "peers": 1.75,
-     "excess": 0.59
+     "peers": 0.61,
+     "excess": 1.73
     },
     "8": {
      "ret": 29.81,
-     "peers": 4.9,
-     "excess": 24.91
+     "peers": 3.57,
+     "excess": 26.24
     }
    },
    "perf_confirm": null,
@@ -320,7 +320,7 @@
     "week": "2026-W34",
     "date": "2026-08-21",
     "ret": 29.81,
-    "excess": 24.91
+    "excess": 26.24
    },
    "status": "未確認",
    "first_seen": "2026-12-08",
@@ -348,27 +348,27 @@
     "t": "MSFT",
     "sec": "科技",
     "rel": 5.77,
-    "peers": -5.72,
+    "peers": -1.45,
     "rv": 1.52,
     "clv": -0.108,
     "ret": 1.67,
-    "peers_ret": -1.78
+    "peers_ret": -0.38
    },
    "perf": {
     "1": {
      "ret": -1.27,
-     "peers": 1.89,
-     "excess": -3.16
+     "peers": 4.82,
+     "excess": -6.09
     },
     "2": {
      "ret": -8.51,
-     "peers": -9.33,
-     "excess": 0.82
+     "peers": -4.65,
+     "excess": -3.86
     },
     "4": {
      "ret": -15.03,
-     "peers": -1.64,
-     "excess": -13.39
+     "peers": 3.13,
+     "excess": -18.16
     },
     "8": null
    },
@@ -377,7 +377,7 @@
     "week": "2026-W47",
     "date": "2026-11-20",
     "ret": -8.51,
-    "excess": 0.82
+    "excess": -3.86
    },
    "status": "未確認",
    "first_seen": "2026-12-08",
@@ -475,32 +475,32 @@
     "t": "AMZN",
     "sec": "科技",
     "rel": 0.8,
-    "peers": -2.81,
+    "peers": -1.77,
     "rv": 2.17,
     "clv": 0.014,
     "ret": -4.79,
-    "peers_ret": -5.64
+    "peers_ret": -5.05
    },
    "perf": {
     "1": {
      "ret": 4.29,
-     "peers": 5.1,
-     "excess": -0.81
+     "peers": 5.89,
+     "excess": -1.6
     },
     "2": {
      "ret": 5.44,
-     "peers": 9.84,
-     "excess": -4.4
+     "peers": 9.89,
+     "excess": -4.45
     },
     "4": {
      "ret": -0.25,
-     "peers": 2.18,
-     "excess": -2.43
+     "peers": 1.13,
+     "excess": -1.38
     },
     "8": {
      "ret": 11.15,
-     "peers": 8.01,
-     "excess": 3.14
+     "peers": 7.3,
+     "excess": 3.84
     }
    },
    "perf_confirm": null,
@@ -508,7 +508,7 @@
     "week": "2026-W34",
     "date": "2026-08-21",
     "ret": 11.15,
-    "excess": 3.14
+    "excess": 3.84
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -536,32 +536,32 @@
     "t": "META",
     "sec": "科技",
     "rel": 39.24,
-    "peers": -6.33,
+    "peers": -7.95,
     "rv": 1.88,
     "clv": 0.16,
     "ret": 8.76,
-    "peers_ret": -0.37
+    "peers_ret": -0.81
    },
    "perf": {
     "1": {
      "ret": -7.68,
-     "peers": -3.96,
-     "excess": -3.73
+     "peers": -4.15,
+     "excess": -3.53
     },
     "2": {
      "ret": -10.71,
-     "peers": -6.99,
-     "excess": -3.71
+     "peers": -7.52,
+     "excess": -3.19
     },
     "4": {
      "ret": -9.54,
-     "peers": -6.77,
-     "excess": -2.76
+     "peers": -6.67,
+     "excess": -2.87
     },
     "8": {
      "ret": -26.56,
-     "peers": -14.16,
-     "excess": -12.4
+     "peers": -14.53,
+     "excess": -12.04
     }
    },
    "perf_confirm": null,
@@ -569,7 +569,7 @@
     "week": "2026-W07",
     "date": "2026-02-13",
     "ret": -10.71,
-    "excess": -3.71
+    "excess": -3.19
    },
    "status": "未確認",
    "first_seen": "2026-12-08",
@@ -1428,7 +1428,7 @@
     "t": "BLK",
     "sec": "金融",
     "rel": 16.12,
-    "peers": -6.93,
+    "peers": -6.97,
     "rv": 1.7,
     "clv": 0.413,
     "ret": 7.19,
@@ -2239,11 +2239,74 @@
       "2026-09-26"
      ],
      "query": "(\"IONQ\" OR \"IonQ\") stock",
-     "checked": "2026-12-13",
-     "status": "查詢失敗",
-     "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22IONQ%22%20OR%20%22IonQ%22%29%20stock%20after%3A2026-09-18%20before%3A2",
-     "headlines": [],
-     "tags": []
+     "checked": "2026-12-15",
+     "status": "有消息",
+     "tags": [
+      "產品／審批"
+     ],
+     "earnings": null,
+     "headlines": [
+      {
+       "title": "IonQ Breakthrough: CPU-Powered Quantum Error Correction",
+       "source": "IonQ",
+       "date": "2026-09-22",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdk02SF8tODN4MVZsRXpLR2xrc2MzZEVFckRyb1dVUWdBUjlxU0V0NGxsS1p2ZjhEVW53NWVXX2EzMXBCMWFLNjI2ZDJvbWdzTWd5LVQ4OUM4SlZITmpVTWNsZ0JEaElMUWNSUjVPM0dIVk1Sd1VTM1E0SVhKckF3M25vTVBVSTh1YWNkLXU0c2JBTjduSXRndmZkenZEcDhWbVBLaw?oc=5",
+       "tags": [
+        "產品／審批"
+       ]
+      },
+      {
+       "title": "Why IonQ (IONQ) Stock Is Trading Up Today",
+       "source": "Yahoo Finance",
+       "date": "2026-09-23",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXJNcFlJaTNhVHVFMGdTZ3lCZUY3WDliZng3ZWRkYVR6VTJReEljT2xHTWk3ZWx1R2FUY3lGb0NmZ3dGT29hMThDT3V2allTV0lqRGRDOEEzS3prc2FhU0xEQjBQRWlaeHFqSG42YTcyd0pHUDE3cHA4eTdsN2N2YUN5amxad2JnQ0s1WXB2ZTFaZGxEcktJ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "IonQ shares rise after company says it made a major quantum computing breakthrough",
+       "source": "CNBC",
+       "date": "2026-09-23",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVUzSHNCT1dLMXhkUVZrYTZ2d09JeXdJYVhYdDJQdlBvWEJ3d3I5RXhkaUkwa3hOZ3FVZk1wOWl3RjJGbVNjdWd4bmFFeS1XV2xXR1kxempGTXRuaW5ES2Q4TktWSXJTTjVDWFJRUWltcnBiUW9BcTE2R2VwVlRzMlJORDg4QmtOcFR1X2RvZU1SdWRmYWZyeFJyaUhSc0d3MC16ejEtOGlzY0I4OTAtYnF5NnppekFKd0hGU9IBwgFBVV95cUxNV3ROMmMwZHY2RWJmVk53RERZYmlKSTZmTEFNQlFWWDc0WlZXRTdQZWRGSDlkS2pwam9CV1dHV3B6MDFoOExjZWd6QnJibjhGQk1JWG8yTnFfNkhCYTZocldIRDdFYl9CTzFzY0lfYnVkQzU3S19OU0l1alU2c3U1S2ZfNGtsLWtEWmJmOUVUMlhNVmZlQzBCR0plcVd0Vy0zSlBGX2RCbTJnQnY5RXAxM1JrU1JEaGYtbXlCSGFBS3hudw?oc=5",
+       "tags": [
+        "產品／審批"
+       ]
+      },
+      {
+       "title": "3 Things You Need to Know Before Buying IonQ Stock",
+       "source": "The Motley Fool",
+       "date": "2026-09-20",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQlhVbHR3RC1oc3F4akVrUy03dnY4NmI1SlhHZXN0X2RvVnN2T1h6RkdmQjRYRDhsT1NPcklpNTE2MWRINGVTUU5ib3FQNVV2T2VYb0NLYW85cUJvU0g4SW5GWG5kc20zZ3cwV3hyUk1jRWh1c3BfcU5HWkpKbUZlaU0wQWFuaGZHTzNCNENEVTJ0RjlxUDdiSA?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Quantum Stocks: IonQ Claims Key Advance, Sets Nvidia Research Pact",
+       "source": "Investor's Business Daily",
+       "date": "2026-09-23",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNjFWX3dlQk92NHhETW5IV3UxT1NjX3NZb2Fya2V6OWVkZ05OMjZ0WV9VRVJyeGVwZjVUdlpkd2w4a2tVYk9qYzVCWkNkeVhxblk2by1OY1dET3VmREFmU3B4UjdoWDY5aldBbE5kV0otTU1uZlpaTzl1TWhFVHJ0MGd6b184QXhvWHpDMmQ0bi02cDh2N0VnSDY5MA?oc=5",
+       "tags": []
+      },
+      {
+       "title": "What's Going On With IonQ Stock On Wednesday?",
+       "source": "Benzinga",
+       "date": "2026-09-23",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1R1cFh3d2NXcThlSkJaUWcxc01CRVNKeGZ3Z3A5TTZQaHFVTlVWZ0JHVnl6Rjl3RDhoR1NMQmVHQXV5cFdUNWx3dFpjUERiNWJPSlZCTUdmclBrdHBHZWZKZEdGcEpSRVFGVWJMQ1RpVmd6RXhYY0JJbWw1bjhuR1lxQ1hwQVNrU0hYRGdzQ2tNU2UzeWN0ZlBNUXRST0JpcUJ0ZF80UE9QZw?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Why IonQ Stock Is Up Today",
+       "source": "Yahoo Finance",
+       "date": "2026-09-23",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc1VfeUxuSVhtbGJMdm5rUVFQSDJrUlp3eVFGNjVuZE1SZi1VM0tYUFl5OVpZMmZrZlJyblp1MDJVLWlzamtaVkhGUHo0QmFWUlNCbkZCeGZDRV94RENzNnNoOGR0Q3RYQlAtb0Y3bENlSnRCNlhCZTk0UVJqazFUcldsZWU3Q2h5cGtTNDJ3?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Great News for IonQ Stock Investors!",
+       "source": "The Motley Fool",
+       "date": "2026-09-25",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzVLeDNlbDk2ejdTSmxMTW5tOGFPWEtEZlJYRGRtNWM5d0o1SVpkb0M3VTNHUWtaU0dpemdaR3J6STd0emRTYThlVVhKU3pzVWNpMnlRRDZhdlR2TVpfV0E3RlEwUHU3b1dROFkxY25OMktRdXZhOGRIQ0ZGb3JGUnlsVy0?oc=5",
+       "tags": []
+      }
+     ]
     }
    },
    "snapshots": [],
@@ -4646,6 +4709,16 @@
      "inst_pct": 0.9141,
      "inst_top_up": 8,
      "inst_top_down": 2
+    },
+    {
+     "date": "2026-12-15",
+     "name": "AeroVironment, Inc.",
+     "type": "EQUITY",
+     "short_pct_float": 0.1487,
+     "short_chg": 0.1164,
+     "inst_pct": 0.9141,
+     "inst_top_up": 8,
+     "inst_top_down": 2
     }
    ],
    "name": "AeroVironment, Inc."
@@ -4909,32 +4982,32 @@
     "t": "LVMUY",
     "sec": "奢侈精品",
     "rel": 10.81,
-    "peers": -0.92,
+    "peers": -1.32,
     "rv": 2.02,
     "clv": 0.031,
     "ret": -1.14,
-    "peers_ret": -1.69
+    "peers_ret": -1.53
    },
    "perf": {
     "1": {
      "ret": -7.51,
-     "peers": -2.13,
-     "excess": -5.38
+     "peers": -3.32,
+     "excess": -4.18
     },
     "2": {
      "ret": -9.34,
-     "peers": 1.67,
-     "excess": -11.01
+     "peers": -0.84,
+     "excess": -8.51
     },
     "4": {
      "ret": -6.29,
-     "peers": 6.18,
-     "excess": -12.47
+     "peers": 2.7,
+     "excess": -8.99
     },
     "8": {
      "ret": -24.75,
-     "peers": -17.01,
-     "excess": -7.74
+     "peers": -20.75,
+     "excess": -4.0
     }
    },
    "perf_confirm": null,
@@ -4942,7 +5015,7 @@
     "week": "2026-W06",
     "date": "2026-02-06",
     "ret": -9.34,
-    "excess": -11.01
+    "excess": -8.51
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -4970,32 +5043,32 @@
     "t": "LVMUY",
     "sec": "奢侈精品",
     "rel": 4.49,
-    "peers": -3.53,
+    "peers": -2.34,
     "rv": 1.7,
     "clv": 0.055,
     "ret": -0.59,
-    "peers_ret": -4.56
+    "peers_ret": -3.26
    },
    "perf": {
     "1": {
      "ret": 7.86,
-     "peers": 9.5,
-     "excess": -1.64
+     "peers": 7.89,
+     "excess": -0.03
     },
     "2": {
      "ret": 6.62,
-     "peers": 12.23,
-     "excess": -5.62
+     "peers": 10.98,
+     "excess": -4.37
     },
     "4": {
      "ret": 3.61,
-     "peers": 10.92,
-     "excess": -7.3
+     "peers": 6.44,
+     "excess": -2.83
     },
     "8": {
      "ret": -0.33,
-     "peers": 15.2,
-     "excess": -15.53
+     "peers": 5.42,
+     "excess": -5.75
     }
    },
    "perf_confirm": null,
@@ -5003,7 +5076,7 @@
     "week": "2026-W26",
     "date": "2026-06-26",
     "ret": 2.18,
-    "excess": -9.8
+    "excess": -3.67
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -5031,32 +5104,32 @@
     "t": "CFRUY",
     "sec": "奢侈精品",
     "rel": 2.51,
-    "peers": -7.22,
+    "peers": -11.13,
     "rv": 2.32,
     "clv": -0.42,
     "ret": -0.22,
-    "peers_ret": -4.16
+    "peers_ret": -6.64
    },
    "perf": {
     "1": {
      "ret": -0.96,
-     "peers": 1.4,
-     "excess": -2.36
+     "peers": 1.83,
+     "excess": -2.78
     },
     "2": {
      "ret": -1.74,
-     "peers": -0.53,
-     "excess": -1.22
+     "peers": 0.69,
+     "excess": -2.43
     },
     "4": {
      "ret": 2.05,
-     "peers": -6.79,
-     "excess": 8.83
+     "peers": -2.72,
+     "excess": 4.77
     },
     "8": {
      "ret": 0.87,
-     "peers": -6.15,
-     "excess": 7.02
+     "peers": -3.29,
+     "excess": 4.16
     }
    },
    "perf_confirm": null,
@@ -5064,7 +5137,7 @@
     "week": "2026-W31",
     "date": "2026-07-31",
     "ret": 2.87,
-    "excess": 5.33
+    "excess": 6.14
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
