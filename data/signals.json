@@ -18,7 +18,10 @@
   "COIN": "Coinbase Global, Inc.",
   "FTNT": "Fortinet, Inc.",
   "OKLO": "Oklo Inc.",
-  "AVAV": "AeroVironment, Inc."
+  "AVAV": "AeroVironment, Inc.",
+  "LNG": "Cheniere Energy, Inc.",
+  "IRDM": "Iridium Communications Inc",
+  "NET": "Cloudflare, Inc."
  },
  "episodes": {
   "AAPL@2026-W26": {
@@ -1428,7 +1431,7 @@
     "t": "BLK",
     "sec": "金融",
     "rel": 16.12,
-    "peers": -6.97,
+    "peers": -6.96,
     "rv": 1.7,
     "clv": 0.413,
     "ret": 7.19,
@@ -2983,6 +2986,67 @@
    "snapshots": [],
    "name": "UnitedHealth Group Incorporated"
   },
+  "INTU@2026-W04": {
+   "key": "INTU@2026-W04",
+   "t": "INTU",
+   "sec": "AI軟體",
+   "start": "2026-W04",
+   "start_date": "2026-01-23",
+   "weeks": [
+    "2026-W04"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "INTU",
+    "sec": "AI軟體",
+    "rel": 5.17,
+    "peers": -0.35,
+    "rv": 1.5,
+    "clv": 0.184,
+    "ret": 3.43,
+    "peers_ret": -0.05
+   },
+   "perf": {
+    "1": {
+     "ret": -11.53,
+     "peers": -8.92,
+     "excess": -2.62
+    },
+    "2": {
+     "ret": -21.31,
+     "peers": -16.91,
+     "excess": -4.41
+    },
+    "4": {
+     "ret": -32.52,
+     "peers": -19.27,
+     "excess": -13.25
+    },
+    "8": {
+     "ret": -19.22,
+     "peers": -15.5,
+     "excess": -3.73
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W06",
+    "date": "2026-02-06",
+    "ret": -21.31,
+    "excess": -4.41
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-16",
+   "backfill": true,
+   "news": {
+    "2026-W04": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
   "SNOW@2026-W36": {
    "key": "SNOW@2026-W36",
    "t": "SNOW",
@@ -2998,32 +3062,32 @@
     "t": "SNOW",
     "sec": "AI軟體",
     "rel": 59.5,
-    "peers": -2.26,
+    "peers": -2.81,
     "rv": 2.33,
     "clv": -0.729,
     "ret": 2.8,
-    "peers_ret": -4.17
+    "peers_ret": -4.47
    },
    "perf": {
     "1": {
      "ret": -2.43,
-     "peers": -5.13,
-     "excess": 2.7
+     "peers": -4.96,
+     "excess": 2.53
     },
     "2": {
      "ret": -1.41,
-     "peers": -4.12,
+     "peers": -4.13,
      "excess": 2.72
     },
     "4": {
      "ret": 1.14,
-     "peers": -4.45,
-     "excess": 5.6
+     "peers": -4.38,
+     "excess": 5.53
     },
     "8": {
      "ret": -9.22,
-     "peers": 1.14,
-     "excess": -10.36
+     "peers": 5.59,
+     "excess": -14.82
     }
    },
    "perf_confirm": null,
@@ -3031,7 +3095,7 @@
     "week": "2026-W45",
     "date": "2026-11-06",
     "ret": -18.18,
-    "excess": -16.97
+    "excess": -21.41
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -3141,17 +3205,17 @@
     "t": "SNOW",
     "sec": "AI軟體",
     "rel": 5.24,
-    "peers": -4.95,
+    "peers": -3.81,
     "rv": 2.25,
     "clv": -0.026,
     "ret": 6.12,
-    "peers_ret": -2.5
+    "peers_ret": -1.42
    },
    "perf": {
     "1": {
      "ret": -9.61,
-     "peers": -4.75,
-     "excess": -4.87
+     "peers": -3.78,
+     "excess": -5.83
     },
     "2": null,
     "4": null,
@@ -3289,32 +3353,32 @@
     "t": "BSY",
     "sec": "AI軟體",
     "rel": 17.48,
-    "peers": -0.33,
+    "peers": -0.94,
     "rv": 1.92,
     "clv": 0.413,
     "ret": 5.2,
-    "peers_ret": 0.51
+    "peers_ret": 0.22
    },
    "perf": {
     "1": {
      "ret": -3.29,
-     "peers": 0.41,
-     "excess": -3.69
+     "peers": 0.46,
+     "excess": -3.74
     },
     "2": {
      "ret": -0.86,
-     "peers": 0.06,
-     "excess": -0.92
+     "peers": 0.21,
+     "excess": -1.07
     },
     "4": {
      "ret": 8.8,
-     "peers": 4.06,
-     "excess": 4.74
+     "peers": 3.94,
+     "excess": 4.86
     },
     "8": {
      "ret": 36.36,
-     "peers": -2.92,
-     "excess": 39.28
+     "peers": 0.68,
+     "excess": 35.68
     }
    },
    "perf_confirm": null,
@@ -3322,7 +3386,7 @@
     "week": "2026-W47",
     "date": "2026-11-20",
     "ret": 26.98,
-    "excess": 44.13
+    "excess": 41.1
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -3404,27 +3468,27 @@
     "t": "BSY",
     "sec": "AI軟體",
     "rel": 22.74,
-    "peers": -8.62,
+    "peers": -9.24,
     "rv": 2.17,
     "clv": 0.0,
     "ret": 9.17,
-    "peers_ret": -5.41
+    "peers_ret": -5.81
    },
    "perf": {
     "1": {
      "ret": -0.72,
-     "peers": 1.95,
-     "excess": -2.66
+     "peers": 2.23,
+     "excess": -2.94
     },
     "2": {
      "ret": -7.55,
-     "peers": -12.91,
-     "excess": 5.37
+     "peers": -12.72,
+     "excess": 5.17
     },
     "4": {
      "ret": -3.89,
-     "peers": -7.74,
-     "excess": 3.85
+     "peers": -6.17,
+     "excess": 2.28
     },
     "8": null
    },
@@ -3433,7 +3497,7 @@
     "week": "2026-W47",
     "date": "2026-11-20",
     "ret": -7.55,
-    "excess": 5.37
+    "excess": 5.17
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
