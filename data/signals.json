@@ -1431,9 +1431,9 @@
    "at_start": {
     "t": "BLK",
     "sec": "金融",
-    "rel": 16.22,
-    "peers": -7.02,
-    "rv": 1.72,
+    "rel": 16.32,
+    "peers": -7.08,
+    "rv": 1.73,
     "clv": 0.413,
     "ret": 7.19,
     "peers_ret": -2.59
@@ -1476,7 +1476,7 @@
     }
    },
    "snapshots": [],
-   "name": null
+   "name": "BlackRock, Inc."
   },
   "CRCL@2026-W09": {
    "key": "CRCL@2026-W09",
