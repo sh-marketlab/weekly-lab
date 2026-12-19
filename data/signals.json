@@ -3564,27 +3564,27 @@
     "t": "PANW",
     "sec": "資安",
     "rel": 32.31,
-    "peers": -1.73,
+    "peers": -3.48,
     "rv": 1.86,
     "clv": 0.127,
     "ret": 6.54,
-    "peers_ret": -2.43
+    "peers_ret": -3.65
    },
    "perf": {
     "1": {
      "ret": 6.83,
-     "peers": 9.38,
-     "excess": -2.55
+     "peers": 14.28,
+     "excess": -7.45
     },
     "2": {
      "ret": 35.91,
-     "peers": 37.92,
-     "excess": -2.01
+     "peers": 45.06,
+     "excess": -9.15
     },
     "4": {
      "ret": 41.98,
-     "peers": 36.48,
-     "excess": 5.5
+     "peers": 44.91,
+     "excess": -2.93
     },
     "8": null
    },
@@ -3718,32 +3718,32 @@
     "t": "FTNT",
     "sec": "資安",
     "rel": 5.82,
-    "peers": -18.87,
+    "peers": -18.64,
     "rv": 1.51,
     "clv": 0.215,
     "ret": 1.85,
-    "peers_ret": -9.76
+    "peers_ret": -9.55
    },
    "perf": {
     "1": {
      "ret": 3.38,
-     "peers": 8.18,
-     "excess": -4.79
+     "peers": 8.02,
+     "excess": -4.64
     },
     "2": {
      "ret": -3.33,
-     "peers": -2.67,
-     "excess": -0.67
+     "peers": -2.98,
+     "excess": -0.36
     },
     "4": {
      "ret": 1.1,
-     "peers": 5.7,
-     "excess": -4.6
+     "peers": 4.78,
+     "excess": -3.68
     },
     "8": {
      "ret": -0.28,
-     "peers": 2.09,
-     "excess": -2.37
+     "peers": 2.49,
+     "excess": -2.77
     }
    },
    "perf_confirm": null,
@@ -3751,7 +3751,7 @@
     "week": "2026-W09",
     "date": "2026-02-27",
     "ret": -4.51,
-    "excess": 1.8
+    "excess": 1.92
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -3779,32 +3779,32 @@
     "t": "FTNT",
     "sec": "資安",
     "rel": 77.13,
-    "peers": -5.48,
+    "peers": -14.2,
     "rv": 1.59,
     "clv": 0.427,
     "ret": 32.19,
-    "peers_ret": 7.4
+    "peers_ret": 4.6
    },
    "perf": {
     "1": {
      "ret": 7.64,
-     "peers": 8.99,
-     "excess": -1.36
+     "peers": 7.8,
+     "excess": -0.17
     },
     "2": {
      "ret": 17.41,
-     "peers": 20.29,
-     "excess": -2.88
+     "peers": 18.48,
+     "excess": -1.07
     },
     "4": {
      "ret": 26.83,
-     "peers": 17.87,
-     "excess": 8.96
+     "peers": 14.79,
+     "excess": 12.05
     },
     "8": {
      "ret": 36.98,
-     "peers": 33.72,
-     "excess": 3.25
+     "peers": 29.29,
+     "excess": 7.69
     }
    },
    "perf_confirm": null,
@@ -3812,7 +3812,7 @@
     "week": "2026-W45",
     "date": "2026-11-06",
     "ret": 4.18,
-    "excess": -41.4
+    "excess": -35.13
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -3840,32 +3840,32 @@
     "t": "NET",
     "sec": "資安",
     "rel": 35.64,
-    "peers": -5.37,
+    "peers": -4.53,
     "rv": 2.53,
     "clv": -0.545,
     "ret": 2.25,
-    "peers_ret": -2.32
+    "peers_ret": -2.28
    },
    "perf": {
     "1": {
      "ret": -2.33,
-     "peers": -8.72,
-     "excess": 6.38
+     "peers": -8.16,
+     "excess": 5.82
     },
     "2": {
      "ret": 10.43,
-     "peers": -3.55,
-     "excess": 13.98
+     "peers": -3.84,
+     "excess": 14.27
     },
     "4": {
      "ret": -2.91,
-     "peers": -15.21,
-     "excess": 12.3
+     "peers": -15.03,
+     "excess": 12.12
     },
     "8": {
      "ret": 14.47,
-     "peers": -17.6,
-     "excess": 32.07
+     "peers": -18.04,
+     "excess": 32.51
     }
    },
    "perf_confirm": null,
@@ -3873,7 +3873,7 @@
     "week": "2026-W09",
     "date": "2026-02-27",
     "ret": -2.91,
-    "excess": 12.3
+    "excess": 12.12
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -3885,152 +3885,6 @@
    },
    "snapshots": [],
    "name": "Cloudflare, Inc."
-  },
-  "ZS@2026-W48": {
-   "key": "ZS@2026-W48",
-   "t": "ZS",
-   "sec": "資安",
-   "start": "2026-W48",
-   "start_date": "2026-11-27",
-   "weeks": [
-    "2026-W48"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "ZS",
-    "sec": "資安",
-    "rel": 148.98,
-    "peers": -4.85,
-    "rv": 3.09,
-    "clv": -0.036,
-    "ret": 22.93,
-    "peers_ret": 5.35
-   },
-   "perf": {
-    "1": {
-     "ret": 23.99,
-     "peers": 26.87,
-     "excess": -2.88
-    },
-    "2": {
-     "ret": 7.72,
-     "peers": 13.71,
-     "excess": -5.99
-    },
-    "4": null,
-    "8": null
-   },
-   "perf_confirm": null,
-   "exit": null,
-   "status": "未確認",
-   "first_seen": "2026-11-28",
-   "backfill": false,
-   "news": {
-    "2026-W48": {
-     "window": [
-      "2026-11-20",
-      "2026-11-28"
-     ],
-     "query": "\"Zscaler\" stock",
-     "checked": "2026-11-28",
-     "status": "有消息",
-     "tags": [
-      "合約／訂單",
-      "併購",
-      "財報"
-     ],
-     "earnings": "2026-11-23",
-     "headlines": [
-      {
-       "title": "Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor",
-       "source": "CNBC",
-       "date": "2026-11-20",
-       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xbG40b2dZUnJ5anJZeTMyRklTamZPSGJERV9WMURmc084Sm1hWkpzSGJlbllnUUN6X0NfZWt3SURiTVA2dzYySUxvS3ZGcXdaRU9ldjhJeWVrWmZKU3dSQU5xMHJ4MEZSbEx0alFn0gFzQVVfeXFMTkE5VXlxajNUVW9MczFVNnBSNGFnbGIxVVctMGlKc3lBei1xbkZ5R1VmME04eXhRU1duZlZYa0hoa1ZiVVV1WFpSUTlRSHM5SHQwUkQyZzZMNnF2TUtfRU5BN0ZaMFNtdVhMQVluZENNeVl0cw?oc=5",
-       "tags": []
-      },
-      {
-       "title": "CrowdStrike to Buy Zscaler in $44 Billion Stock Swap",
-       "source": "WSJ",
-       "date": "2026-11-23",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc25MX1dwRE9Lc3haUV91TTdFS3ZhT2VUTXgxTHNPdWpmQXowdE1OVHJWMC16YjFFRTRldy1xWWxvRUpNT3JwenpwZTFvd3ZHSVB3SmtPQU9IT2JjSC1BSTZ6aVdCRHhWZzVHaHNiWEZsYXExR2xiZFRaX1VZMHJscktPVHpzeWZSRGJOZ1JOUXV3bV9tRDVmMUZNR2pvdw?oc=5",
-       "tags": []
-      },
-      {
-       "title": "CrowdStrike to Buy Zscaler in $44 Billion All-Stock Deal. Why They’re Better Off Together.",
-       "source": "Barron's",
-       "date": "2026-11-23",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaVppLXM2NHdjbWhoSXE1aHhBemVBc1gxLWxUb2FtaVZXNm52cUpwTDhWN3Exd1F4Z1VLVC03Uk5OOHNsLVZjb0xXLU55U2dfcU01RkNvR29zajNzT2hLQjBrRlRnblJWdnllRkQ1T0d2TzdGcXJjTThPRExRUXp3NHBKdUIxMDBNbXc?oc=5",
-       "tags": [
-        "合約／訂單"
-       ]
-      },
-      {
-       "title": "CrowdStrike Stock Drops On Zscaler Acquisition",
-       "source": "Investor's Business Daily",
-       "date": "2026-11-23",
-       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnl0SEJKbVBsTkxseWpsUTNZRzhkMm1yb2c0MGlBN1BGSW9ZU01GSllBS05ZSlEzX0xwOVFGRDVTTHFrb3RfRXhiRlFwaXhYTjM1S1MwbnhjaXNlaTZGd3V3RXJwTHBrSTNLR2NYNXkxZmIzQ3QwQzdQZWRja2hwTUNlNXc3SjZLR2Q0?oc=5",
-       "tags": [
-        "併購"
-       ]
-      },
-      {
-       "title": "CrowdStrike to acquire Zscaler in $43.9 billion all-stock deal to expand Zero Trust security and AI protection",
-       "source": "Industrial Cyber",
-       "date": "2026-11-24",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX3EtcEoyT0ZPOFlTRV8tWlJDRjJGZ3VHQ0RQUlFSVjBIUVJUdUxIaDFWQy12YlpZaG1tcUo5X3djaFNQVjZMQmNhMktsbENlbmJQckJiWlplTTA4TGdVOE5jaHhnelpCaThlbVlFMWY3TXVpVVBRQnRwN1daU1BFTDdJOG1PcHlqNVR0dVJsYkFQaVBuRTVQbDJHY216Tmt0djV4Q0N6MExwWm1INDF3ZlI5cFNaSVgtckRpb3BnRkRMdGdMbC1aQ2ZzOXYwYTBxU0I2c0duS0FCdw?oc=5",
-       "tags": [
-        "合約／訂單",
-        "併購"
-       ]
-      },
-      {
-       "title": "What Sent Zscaler Stock Lower?",
-       "source": "Yahoo Finance",
-       "date": "2026-11-23",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObEZyUHJCTlhqM1UwanZfWGpyX0dzTU5KUTVBUVZRS1JmZWFScUk0eVZyRTJKSW1sWFhRaVd4NTN5eDdONENoMExJZ1llbmxEOGdtaDJtNmhqVTdGaldodXMxYjlzZTBYcGJycF9DZ2ZOWnJRSmNpeERoNktNUGxpeGlMbFRiYUduWlhuSHA2UFpZRkU?oc=5",
-       "tags": []
-      },
-      {
-       "title": "Why Zscaler Stock Rocketed Higher Today",
-       "source": "The Motley Fool",
-       "date": "2026-11-23",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzZ2eG1Gcm5ldFlFSklpeGtuNUQ2a3FZd01TcWdRSlF0cWdsUVlGbFBaUW93MVBUeWdCWE1wQ1VLbFMyUU5ZTmVmTVo5eEotWWN0WTRETTJqeXpCWTFqMVR4MUJ5dUZvZG1Iem1FNWIwSEVxaEpkSWFUVUtfeWFUWllndHo0clhGUGc?oc=5",
-       "tags": []
-      },
-      {
-       "title": "How Much Could You Lose In Zscaler Stock?",
-       "source": "Trefis",
-       "date": "2026-11-23",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR19VSkJ0VXlsQUE0RG0zUWU0WjhjWGxiRkJXTlQzTWZrY01zN3prUjZXSXZNWkdHdzljY0YyNGxnTk1IcXN5OE5iSTNEMERaV2EtM3YwSUUtQkJvSVBsc3BtdHE0SmVwNC1pMGJuTlRKY0xpMC1sMW5ESXhaZjExbTJNUENiSE51Qndfa2tESXNmcEJ2SGZQS3U3TnZZLUtp?oc=5",
-       "tags": []
-      }
-     ]
-    }
-   },
-   "snapshots": [
-    {
-     "date": "2026-11-28",
-     "name": "Zscaler, Inc.",
-     "type": "EQUITY",
-     "short_pct_float": 0.0482,
-     "short_chg": -0.1283,
-     "inst_pct": 0.547,
-     "inst_top_up": 7,
-     "inst_top_down": 3
-    },
-    {
-     "date": "2026-12-01",
-     "name": "Zscaler, Inc.",
-     "type": "EQUITY",
-     "short_pct_float": 0.0482,
-     "short_chg": -0.1283,
-     "inst_pct": 0.5481,
-     "inst_top_up": 7,
-     "inst_top_down": 3
-    }
-   ],
-   "name": "Zscaler, Inc."
   },
   "DLR@2026-W25": {
    "key": "DLR@2026-W25",
@@ -4997,7 +4851,7 @@
     }
    },
    "snapshots": [],
-   "name": null
+   "name": "General Dynamics Corporation"
   },
   "GD@2026-W51": {
    "key": "GD@2026-W51",
