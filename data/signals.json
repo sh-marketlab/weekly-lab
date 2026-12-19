@@ -22,7 +22,9 @@
   "LNG": "Cheniere Energy, Inc.",
   "IRDM": "Iridium Communications Inc",
   "NET": "Cloudflare, Inc.",
-  "BLK": "BlackRock, Inc."
+  "BLK": "BlackRock, Inc.",
+  "SPCX": "Space Exploration Technologies ",
+  "GD": "General Dynamics Corporation"
  },
  "episodes": {
   "AAPL@2026-W26": {
@@ -857,8 +859,8 @@
    "at_start": {
     "t": "ARM",
     "sec": "半導體",
-    "rel": 26.22,
-    "peers": -0.68,
+    "rel": 26.21,
+    "peers": -0.72,
     "rv": 1.88,
     "clv": -0.406,
     "ret": 9.73,
@@ -1188,7 +1190,7 @@
     "t": "AMD",
     "sec": "半導體",
     "rel": 20.38,
-    "peers": -0.03,
+    "peers": -0.07,
     "rv": 1.5,
     "clv": 0.2,
     "ret": 12.01,
@@ -1431,8 +1433,8 @@
    "at_start": {
     "t": "BLK",
     "sec": "金融",
-    "rel": 16.32,
-    "peers": -7.08,
+    "rel": 16.34,
+    "peers": -7.13,
     "rv": 1.73,
     "clv": 0.413,
     "ret": 7.19,
@@ -1782,7 +1784,7 @@
     "4": {
      "ret": -15.51,
      "peers": -3.5,
-     "excess": -12.02
+     "excess": -12.01
     },
     "8": {
      "ret": -10.61,
@@ -1930,188 +1932,263 @@
    "snapshots": [],
    "name": null
   },
-  "IRDM@2026-W04": {
-   "key": "IRDM@2026-W04",
-   "t": "IRDM",
+  "BKSY@2026-W45": {
+   "key": "BKSY@2026-W45",
+   "t": "BKSY",
    "sec": "太空",
-   "start": "2026-W04",
-   "start_date": "2026-01-23",
+   "start": "2026-W45",
+   "start_date": "2026-11-06",
    "weeks": [
-    "2026-W04"
+    "2026-W45"
    ],
    "confirmed": null,
    "confirm_date": null,
    "at_start": {
-    "t": "IRDM",
+    "t": "BKSY",
     "sec": "太空",
-    "rel": 36.06,
-    "peers": -6.5,
-    "rv": 1.67,
-    "clv": 0.29,
-    "ret": 14.34,
-    "peers_ret": -5.33
+    "rel": 48.11,
+    "peers": -14.0,
+    "rv": 1.54,
+    "clv": 0.436,
+    "ret": 19.36,
+    "peers_ret": -7.82
    },
    "perf": {
     "1": {
-     "ret": -8.5,
-     "peers": -6.44,
-     "excess": -2.06
+     "ret": 11.58,
+     "peers": 7.61,
+     "excess": 3.97
     },
     "2": {
-     "ret": -8.13,
-     "peers": -15.46,
-     "excess": 7.33
+     "ret": -23.25,
+     "peers": -15.84,
+     "excess": -7.41
     },
     "4": {
-     "ret": 5.28,
-     "peers": -20.32,
-     "excess": 25.6
+     "ret": -24.61,
+     "peers": -4.94,
+     "excess": -19.67
     },
-    "8": {
-     "ret": 17.38,
-     "peers": -6.54,
-     "excess": 23.92
-    }
+    "8": null
    },
    "perf_confirm": null,
-   "exit": {
-    "week": "2026-W06",
-    "date": "2026-02-06",
-    "ret": -8.13,
-    "excess": 7.33
-   },
+   "exit": null,
    "status": "未確認",
-   "first_seen": "2026-11-19",
+   "first_seen": "2026-12-19",
    "backfill": true,
    "news": {
-    "2026-W04": {
-     "status": "未查（回溯）"
+    "2026-W45": {
+     "window": [
+      "2026-10-30",
+      "2026-11-07"
+     ],
+     "query": "(\"BKSY\" OR \"BlackSky\") stock",
+     "checked": "2026-12-19",
+     "status": "有消息",
+     "tags": [
+      "財報"
+     ],
+     "earnings": "2026-11-05",
+     "headlines": [
+      {
+       "title": "BlackSky Stock Surges After Surprising Q3 Results",
+       "source": "Benzinga",
+       "date": "2026-11-05",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTEFuVmNiRHV4Q0tBR2tUVjczU2xVWDRBV1VaWWJybXVzeExGMklNQV9RTHhpV1loSGJnUVZDdDV2SVFsdE8wc0QteTg0Q1pDUm52NklOaFhUNmlvM0duNDNYbWwyMGF1X0RIT0pvOGxiSDBxMHhHUmRTSmhpVHdINk9ubGJScnN0LVl5NDVPbDFid1pkWGNhV243S3JsdXA2RUQ3d3VWNkNWaUpwcWpR?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "BlackSky Technology Inc. (BKSY) Reports Q3 Loss, Tops Revenue Estimates",
+       "source": "Yahoo Finance",
+       "date": "2026-11-05",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUm9NazY3VS1yeHBNUk5PdlJ2LUZJT1phWjhCLWRITDV0SGhNSXBJSm50bTNSTzFxNmdYR1JLM3IxVHBHMGxBX2NOV1lFajBUUzhiczFIRDQxdUMtLVVOZFZxdkxGZ1g5eFBEQk10eGFDeTZDenNMank2Ymg0Z3RjWm15NTIxQnlYRUY3b0hIYkVSc3RFVURXTGdsdHg4UXFOd2J3?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "BlackSky (BKSY) Q3 2026 Earnings Call Transcript",
+       "source": "The Motley Fool",
+       "date": "2026-11-05",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEhDSGlRY2pGbV9nb1VFc2xQd043Q2t1VDFTLUFQYktveE8wdUItNUtBV0pBVjMyLVc3WHh3MTdhVWpYaGo2ejdtM2tMcUo1alh2em5oU1FGNl91dlYxTXQwbkNpbUN5WkxNUEhvWFJlVmRGTmdHdzBVYXBQNXlodmVqX1E2UVVVQUNETDgyT2NQNmRkWWNvZnR5UWRLcTRUVnZkTm15WGI?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "$Rocket Lab (RKLB.US)$ Blacksky QR, share price rose above 16% premarket. [Onlooker]",
+       "source": "Moomoo",
+       "date": "2026-11-05",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcmlKVFpLZlhlUVlRNTdDN1RlOFpPblZHRXJOanloSFlYZTF4QjBrdllHOTd4OHZOOTJJejJBZWxlNzFQbnVzTE1YYjFvcW96Y2JMVDlEOTV5OEpRNmZncGFuWXEtZUlGb0xJZ0Ywa2N4czFxeTlGbXNpOV9wLU1aQktRZWV4UzY2OXRz?oc=5",
+       "tags": []
+      },
+      {
+       "title": "BlackSky Technology (BKSY) Reports Q3 Earnings: What Key Metrics Have to Say",
+       "source": "Yahoo Finance",
+       "date": "2026-11-05",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV1ptTGxxT1BZRHhkUktfTVhJMURTeENiRHRSQUNVY1FiMENlR2lyeVpzbHI5amcybHJNcUEyX2piYnBUTGxHLThMZDZBdWVsUGxvRFBqSEd3SjJlODFWYWhxX3NaSURGOFNJRDNScEhkVXA1LWh1MVU5MFhpYjB2bVlGMDdQejQ5TzlKQ0hWdzRSV1RvcWNMenhrRUlIRnk4UEE?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "BlackSky Reports Third Quarter 2026 Results",
+       "source": "Business Wire",
+       "date": "2026-11-05",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNHFuRmJTUHBkaWdzRkdudWdwMXhvM09YZThlWFZNb3dLdkFmUEV1cjFrdEUzeHFmcmlYejF1OHhEVG9zWTJzSUZOTXZReEwyYktyQUxhWEFhMnlKWlFUMzVjYmZRTllhd2I2Tjl5Vy1XMVZYNEFmUlZBV1BMY3ItdmEwa1E4c1hCUHVDMjZKTmU5TFVjVWJKUVZDY2lDVW5vOFE?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "BlackSky to Host Investor Day on December 2, 2026",
+       "source": "Yahoo Finance",
+       "date": "2026-11-03",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHFnbW5LTnlUU2dfRkhUS0xZclhHVk9jcnExaW1CU0dCcFpSVzVIaEM2Yldlb191bDAwZU9JZVlnM3RQLUhLY093ay1DejZ5bDlLVE40cmNMVUdNemh0dFptMHJ1WEFNeXB1Rk04WjhEcUVsTnNVQzFrcXZOUWpxanpheUJaa3BFVFdDdEtpakl6TEVfU2tfY0R1SWlrNVJfLXc?oc=5",
+       "tags": []
+      }
+     ]
     }
    },
    "snapshots": [],
-   "name": "Iridium Communications Inc"
+   "name": "BlackSky Technology Inc."
   },
-  "IRDM@2026-W07": {
-   "key": "IRDM@2026-W07",
-   "t": "IRDM",
+  "SPCX@2026-W43": {
+   "key": "SPCX@2026-W43",
+   "t": "SPCX",
    "sec": "太空",
-   "start": "2026-W07",
-   "start_date": "2026-02-13",
+   "start": "2026-W43",
+   "start_date": "2026-10-23",
    "weeks": [
-    "2026-W07"
+    "2026-W43"
    ],
    "confirmed": null,
    "confirm_date": null,
    "at_start": {
-    "t": "IRDM",
+    "t": "SPCX",
     "sec": "太空",
-    "rel": 45.37,
-    "peers": -11.39,
-    "rv": 1.52,
-    "clv": 0.122,
-    "ret": 15.85,
-    "peers_ret": -8.32
+    "rel": 4.04,
+    "peers": -0.1,
+    "rv": 1.64,
+    "clv": -0.252,
+    "ret": 1.0,
+    "peers_ret": 0.43
    },
    "perf": {
     "1": {
-     "ret": -1.08,
-     "peers": 2.96,
-     "excess": -4.04
+     "ret": -8.66,
+     "peers": 2.28,
+     "excess": -10.94
     },
     "2": {
-     "ret": 3.37,
-     "peers": 2.04,
-     "excess": 1.33
+     "ret": -8.96,
+     "peers": -0.73,
+     "excess": -8.23
     },
     "4": {
-     "ret": 7.29,
-     "peers": 5.55,
-     "excess": 1.74
+     "ret": -13.36,
+     "peers": -20.88,
+     "excess": 7.53
     },
     "8": {
-     "ret": 48.5,
-     "peers": 23.52,
-     "excess": 24.98
+     "ret": 4.41,
+     "peers": -2.86,
+     "excess": 7.28
     }
    },
    "perf_confirm": null,
    "exit": {
-    "week": "2026-W29",
-    "date": "2026-07-17",
-    "ret": 103.33,
-    "excess": 113.15
+    "week": "2026-W45",
+    "date": "2026-11-06",
+    "ret": -8.96,
+    "excess": -8.23
    },
    "status": "未確認",
-   "first_seen": "2026-11-19",
+   "first_seen": "2026-12-19",
    "backfill": true,
    "news": {
-    "2026-W07": {
-     "status": "未查（回溯）"
+    "2026-W43": {
+     "window": [
+      "2026-10-16",
+      "2026-10-24"
+     ],
+     "query": "(\"SPCX\" OR \"Space Exploration\") stock",
+     "checked": "2026-12-19",
+     "status": "有消息",
+     "tags": [
+      "財報"
+     ],
+     "earnings": "2026-10-20",
+     "headlines": [
+      {
+       "title": "SPCX Stock Jumps 10% Premarket: Morningstar Boosts SpaceX’s Fair Value As Starship And Orbital AI Offer Long-Term Upside",
+       "source": "Yahoo Finance",
+       "date": "2026-10-21",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkZKVWRxY3VrdkdrWVF3czVtZjhMdUJ1NHFadlpiaVZ1a1o0Z21HcTFMdjhVX0lqcWJrd09vNURYYm5jWWcwZ0F6cmFoUkYyZzVFSlVlUTFIWmZjTDVMOFhxOUF3TDVyVW50RW1kaWFfOUsxdHZHOTJQbzJrUjJPUjlsT2hlZ2Nva0dpM1ludjhPM25TaUxHN2t3?oc=5",
+       "tags": []
+      },
+      {
+       "title": "SpaceX: This Price Makes No Sense (NASDAQ:SPCX)",
+       "source": "Seeking Alpha",
+       "date": "2026-10-20",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ibXg5UFFham1xcDFySTlfMXpvWlRVLW1lR0dnYjNqU2tlZXppWENIZzFOZFA2cUV3VDg4QnNkX3I0cVdlNXdHSHFaZXJILUlocTN5SmxHRlRnUkRwaXNGT0NJQTNNMmRxMWliSG10bGxXaXA5U2psYkl2RHhldw?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Stock Market Today, Oct. 21: Space Exploration Technologies Surges on Q3 Earnings Beat",
+       "source": "The Motley Fool",
+       "date": "2026-10-21",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb1JicGJCa045M2Fsd0RaalZvVFhVTFB2SHUzQjUyY2szUEdzLW9ZbnNHQmhXV1NaLU8yMDI3cW1DQllpZ0FnVXM4Mjc3d1JXQS1FMUJpNi1vZS1Kd0RwSGNyOTZzaTl2V1ItRTRYdk9Gd3o2QmFjb2lIQ1dsYjBkTDlsVTBKbVQwcU9qd3VBZ0tia1FyOUt0LWU4azlobG54WlhNazNBSUc4V19oaTNuaG8yMURZbmtCeE1zYkJLTDJobkx1aDMyOXVmM1c5TnZnVzdJVEx2dld4Y01L?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "SpaceX (SPCX) Stock Surges After Q3 Earnings: Time to Buy?",
+       "source": "Yahoo Finance",
+       "date": "2026-10-21",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlVfWVVzSTVqMVQwLXNGRHY3cXZGTnNVQzJvNHZYc0NGbzJVa1MtbVZkZ2tBUXpQRk4tUVJtek9oNGJGcFozRThvbEh4TGwwZFU1SVdGeUN6UXBMbWJrendyRGJ6X2JISG84bHlyQTBWQmRRUGtycnpVdV9RVUVUMFJXR24yUzB3Q1EwZ3dXNjYwU3c3TWhB?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "SpaceX: Super Intelligence Top-Line Surge Meets Starlink Cash Generation",
+       "source": "Seeking Alpha",
+       "date": "2026-10-20",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDZpZzZCakpScDZfeEN2amhaaUU0V2ZrSjQ4dWZBXzdWMDYwTlNKZ2pSeGNzQkdITlZEdVkyX3U3QmtxU0ZUZGZabzE4ajhxNTlheUZ4MXBpRDliZFJFSTV3LUtTbFRTVmxBRHhqQUszTGwzNWQ1cDVJTWhhbmpMcjNnTFFxWVgwVnR5OVpPUVV0aTI4cFlHM1pRaHVkV1FQUTZWMENuRGJWOFdjZjV1SG53?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Why SpaceX Stock Popped After Earnings",
+       "source": "The Motley Fool",
+       "date": "2026-10-21",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmJvbTlWVUJGUEx5QkxqQnFBWEFXeWFTdjdBaGdHdm1HOEc2QmpyT3dobFdwaHhTWlU4Y3Bya2RuUUotUTBFNDZQOGNXbEgzRi1hY3NmZ3U4N281bnV3cGRjOS1GQ1JUX1NyejRFanJFNTl5X0EydHlUaXhxbGJXVVlqaFpkZG5D?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "Why Are SPCX, ECHO, KO Stocks Moving Premarket Today?",
+       "source": "Yahoo Finance",
+       "date": "2026-10-16",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXk5eTM0SlRRRUt2UExsVEV6UTdaejMwbFJmNFpkU3VaVkJwLXVYOGYzRDhfQnVILW5VVG5Na2N6bGgyMXRLUXFSclRlQW9KWmFtQnVZYmJDLXlhdlpPM2FXSHpEcERmcUJLdnFNUEJWYlNzdTBpUmZTSkRtZ0QyaDdhOTlqVXNZRHAteU5sVnNDdw?oc=5",
+       "tags": []
+      },
+      {
+       "title": "Biggest stock movers Wednesday: NFLX, SPCX, ABT, and more",
+       "source": "Seeking Alpha",
+       "date": "2026-10-21",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNUVmdUdQU29kM25rcXRublQzcERuejNFNTVCUTNUb1EwcnVVaE9rMERMYW5pWjBmWV9UTEFJYVk2YWMwVGZIaF9RdENYZHRRZWZSSU1jcVFCVE1WdmJZOXoycnQxaDA5X2VFMXZYdjVUSHJyUHlUU3oxb252TlpaNHdRU24wSjN3cEpNckhGbDI?oc=5",
+       "tags": []
+      }
+     ]
     }
    },
    "snapshots": [],
-   "name": "Iridium Communications Inc"
-  },
-  "PL@2026-W12": {
-   "key": "PL@2026-W12",
-   "t": "PL",
-   "sec": "太空",
-   "start": "2026-W12",
-   "start_date": "2026-03-20",
-   "weeks": [
-    "2026-W12"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "PL",
-    "sec": "太空",
-    "rel": 176.36,
-    "peers": -1.11,
-    "rv": 2.56,
-    "clv": 0.06,
-    "ret": 36.47,
-    "peers_ret": 1.74
-   },
-   "perf": {
-    "1": {
-     "ret": -8.78,
-     "peers": -3.94,
-     "excess": -4.84
-    },
-    "2": {
-     "ret": 6.06,
-     "peers": 11.04,
-     "excess": -4.98
-    },
-    "4": {
-     "ret": 13.75,
-     "peers": 28.67,
-     "excess": -14.92
-    },
-    "8": {
-     "ret": 23.03,
-     "peers": 47.49,
-     "excess": -24.47
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W24",
-    "date": "2026-06-12",
-    "ret": -7.92,
-    "excess": -51.33
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-18",
-   "backfill": true,
-   "news": {
-    "2026-W12": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
+   "name": "Space Exploration Technologies "
   },
   "IONQ@2026-W39": {
    "key": "IONQ@2026-W39",
@@ -2660,11 +2737,20 @@
      "peers": 14.23,
      "excess": -3.13
     },
-    "4": null,
+    "4": {
+     "ret": -3.0,
+     "peers": 15.71,
+     "excess": -18.71
+    },
     "8": null
    },
    "perf_confirm": null,
-   "exit": null,
+   "exit": {
+    "week": "2026-W51",
+    "date": "2026-12-18",
+    "ret": -3.0,
+    "excess": -18.71
+   },
    "status": "未確認",
    "first_seen": "2026-11-21",
    "backfill": false,
@@ -3087,7 +3173,11 @@
      "peers": -4.75,
      "excess": -4.87
     },
-    "2": null,
+    "2": {
+     "ret": 0.58,
+     "peers": -2.79,
+     "excess": 3.37
+    },
     "4": null,
     "8": null
    },
@@ -3491,7 +3581,11 @@
      "peers": 37.92,
      "excess": -2.01
     },
-    "4": null,
+    "4": {
+     "ret": 41.98,
+     "peers": 36.48,
+     "excess": 5.5
+    },
     "8": null
    },
    "perf_confirm": null,
@@ -4542,14 +4636,18 @@
     "peers_ret": -4.78
    },
    "perf": {
-    "1": null,
+    "1": {
+     "ret": 1.11,
+     "peers": 13.48,
+     "excess": -12.36
+    },
     "2": null,
     "4": null,
     "8": null
    },
    "perf_confirm": null,
    "exit": null,
-   "status": "首次・等下週確認",
+   "status": "未確認",
    "first_seen": "2026-12-12",
    "backfill": false,
    "news": {
@@ -4901,6 +4999,134 @@
    "snapshots": [],
    "name": null
   },
+  "GD@2026-W51": {
+   "key": "GD@2026-W51",
+   "t": "GD",
+   "sec": "國防主承包商",
+   "start": "2026-W51",
+   "start_date": "2026-12-18",
+   "weeks": [
+    "2026-W51"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "GD",
+    "sec": "國防主承包商",
+    "rel": 1.02,
+    "peers": -1.05,
+    "rv": 1.63,
+    "clv": 0.26,
+    "ret": -1.29,
+    "peers_ret": -1.2
+   },
+   "perf": {
+    "1": null,
+    "2": null,
+    "4": null,
+    "8": null
+   },
+   "perf_confirm": null,
+   "exit": null,
+   "status": "首次・等下週確認",
+   "first_seen": "2026-12-19",
+   "backfill": false,
+   "news": {
+    "2026-W51": {
+     "window": [
+      "2026-12-11",
+      "2026-12-19"
+     ],
+     "query": "\"General Dynamics\" stock",
+     "checked": "2026-12-19",
+     "status": "有消息",
+     "tags": [
+      "分析師評等",
+      "財報"
+     ],
+     "earnings": null,
+     "headlines": [
+      {
+       "title": "General Dynamics (GD) Stock Looks Cheap Despite Its 95% Five Year Run",
+       "source": "Yahoo Finance",
+       "date": "2026-12-17",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2pJMGJPRVVLdlNuNldmWWhTWm1SVzhZOW1LeTU0Qy0wS1BkQ0ExYUt3ZllrZmp1b1FDajN1QXRoalZvdEdNYnlWNkNTcmFKaE1pNzJSdUY5dlJPY1RwdHJOZEU3Q1o5RFFuZnhJSVM2Y0pucUpPM19TZ1ZSLXR4eklveUhEbGV0QklBaEkwMXBTOWM1ckVTZzlBb1E?oc=5",
+       "tags": []
+      },
+      {
+       "title": "General Dynamics Stock Falls After Rare Double Downgrade to Sell at Morgan Stanley",
+       "source": "Barron's",
+       "date": "2026-12-16",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSndTV3pMS2JqLVBxVkl1RkVxLXR1YzZmMEhHN0lOLXBpSkIybjhBaWVxeE1iRi1ITC1qOVFacGdhN0hzN0o5NGJKaFI2NlFBeWc4NzNpOEhRUkRJU0xOZ0R2RDZxOWxJcTlnRGczRmhES2t5WEhUa2tVZTVtM2ZmSmdRenNacVZOOERVVkRLNml6MWY5UkVN?oc=5",
+       "tags": [
+        "分析師評等"
+       ]
+      },
+      {
+       "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
+       "source": "Investor's Business Daily",
+       "date": "2026-12-16",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWk3eFpSWXB1ckFqcGNPSXFiSDFVM3BOTnNsM183MXN5MkFCU1pzUHlSZ0R1VGNablJvMk9naHlpXzRRVkFRYklBNVB5WUFQNm5JV1dJVEoweUNCc3JsMGFJdGQ0dnpqR3NSellmTkhmNVBjRlZsODE0Mm43R2JoZ2RJZHFwQ1dJb2NUVElLMjhLVHBtSzBjRm5aZm1HNTdJV0NWNGFidkdyQy1ZdGdiOVp4WTNUSVB0NG9qSkxURy1NV20zcVZORTNva0o?oc=5",
+       "tags": [
+        "分析師評等"
+       ]
+      },
+      {
+       "title": "General Dynamics Corp. stock underperforms Friday when compared to competitors",
+       "source": "MarketWatch",
+       "date": "2026-12-11",
+       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUDhvdUJKNjZ3UDhVYmdHcENFY3ZCdkVtT3hZZXNjam91SDJLR3l2MVNxR3RFN3lhMlFjZE5tQ3oxcWFKUHdjQnl3bEJfb0NaM2l5eWtSdDZXWUk2bVNTWVlyUWY3aFdUOV9FWVpZWXlWUXNzTGNObEN3anVqRkx0a01FVUw5MzdnUFNUUVpFcnhSM0RENVBZVXZpb213TEc4aVB2by1JTHlsUEQ4X1JXbnBLS05UWEdLTzZxNGs2SndiX3VsS2RXZHA4Vzl3N0VDTzBCQlhpd0N6UjdLS0N4c2M5YWU5d2hGMVdB?oc=5",
+       "tags": []
+      },
+      {
+       "title": "General Dynamics Corp (GD) Stock Price, Quote, News & History",
+       "source": "Benzinga",
+       "date": "2026-12-11",
+       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wQmdXckNWODBaeWJMbTA4bXFVNC1SUFgtZVRneG9MVTJGZ1BIUXhSSmdiZFVxdlZQcHFJaWFLTmltbzRpc2FYMQ?oc=5",
+       "tags": []
+      },
+      {
+       "title": "General Dynamics stock rating cut to Underweight by Morgan Stanley on growth outlook",
+       "source": "Investing.com",
+       "date": "2026-12-16",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc3BnU0FJNm9QNkFEQjR5dTM0M0VkSWotM200SWhHd29yWEQ1aXBCd0dCV1lidXJTQ01kR25GME1sWlgxNmJnb09HZnpVY1NMYzJicW9FVVhHRFcydjdhWktvYlRKdVRKamEyS1VEdXV0cHItQ0pWOEktZTc2QTVWZnF2VmFpY3RDTjYxZGNhMC1PZ3VpMjF3bFFPQ2ZzM3kyaTZjb3dQVVhUZ3gwUG1PQ25tZFplTWFsaTQyQ3dacFhGb2FHeG43aVpyZTVzdGVLazEtbF9QYnBsampM?oc=5",
+       "tags": [
+        "財報"
+       ]
+      },
+      {
+       "title": "General Dynamics (NYSE:GD): A Quality Dividend Candidate for Income Investors",
+       "source": "ChartMill",
+       "date": "2026-12-16",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1BrN1ROcVpRLUd3TjVocEZSeFJuOFFtejd6bDhTR2daZmFsOW9MNHpnR1hzWjJlMlZSdjl1TzF2T2NiMjBqTkFVNGE0UC1LUmlHUGpObXBnVmE3MXFLQ0NaRFlkQnNzYUtZNEh5enNvZmFoUl9IYWExamVORGhhR0hMQURIdE8zU2FrNFhtN2Ziai1rYnhyTnYycXowQUVDeXdYZnZwNlBuNjZnQWIzLUZiTUxYMkRDRm1fT21RNHk?oc=5",
+       "tags": []
+      },
+      {
+       "title": "General Dynamics Corporation Stock 12‑Month Price Target Cut to $412.59, Implies 13% Upside",
+       "source": "TradingView",
+       "date": "2026-12-16",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM09UVWhrOE5JY0kwcm50NEsxQTgwTWFYMnRpY1FtVnBQNEJiU1d4UC16bk84YmtCNlRySDlDVFZZbG03YzZpV1g5N3JZWjloZnBUVF9WcFVGZWNOekQ0NFpTdFhNMVhJN3JNanB3czRYMXR3b3lTcVlWcHNLMnhiZmhielJteFVxeXRkeDdBUlRVT1FMX05vcXdxcWFMS1dlQXpHUXJUR2I1Y1ZWcFZnOXNnSEs4emJJcWlIaDAtQmppTTVqU2dXa21tNXliak5fQ1BEMmFvdmhlMC1zQ3htNkRXbnk?oc=5",
+       "tags": [
+        "分析師評等"
+       ]
+      }
+     ]
+    }
+   },
+   "snapshots": [
+    {
+     "date": "2026-12-19",
+     "name": "General Dynamics Corporation",
+     "type": "EQUITY",
+     "short_pct_float": 0.0108,
+     "short_chg": 0.1368,
+     "inst_pct": 0.8737,
+     "inst_top_up": 4,
+     "inst_top_down": 6
+    }
+   ],
+   "name": "General Dynamics Corporation"
+  },
   "LVMUY@2026-W04": {
    "key": "LVMUY@2026-W04",
    "t": "LVMUY",
@@ -4915,8 +5141,8 @@
    "at_start": {
     "t": "LVMUY",
     "sec": "奢侈精品",
-    "rel": 10.81,
-    "peers": -1.32,
+    "rel": 10.75,
+    "peers": -1.29,
     "rv": 2.02,
     "clv": 0.031,
     "ret": -1.14,
