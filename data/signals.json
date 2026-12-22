@@ -527,28 +527,51 @@
    "snapshots": [],
    "name": null
   },
-  "META@2026-W05": {
-   "key": "META@2026-W05",
+  "META@2026-W04": {
+   "key": "META@2026-W04",
    "t": "META",
    "sec": "科技",
-   "start": "2026-W05",
-   "start_date": "2026-01-30",
+   "start": "2026-W04",
+   "start_date": "2026-01-23",
    "weeks": [
+    "2026-W04",
     "2026-W05"
    ],
-   "confirmed": null,
-   "confirm_date": null,
+   "confirmed": "2026-W05",
+   "confirm_date": "2026-01-30",
    "at_start": {
     "t": "META",
     "sec": "科技",
-    "rel": 39.24,
-    "peers": -6.33,
-    "rv": 1.88,
-    "clv": 0.16,
-    "ret": 8.76,
-    "peers_ret": -0.37
+    "rel": 11.5,
+    "peers": -0.73,
+    "rv": 1.51,
+    "clv": 0.186,
+    "ret": 6.21,
+    "peers_ret": 0.21
    },
    "perf": {
+    "1": {
+     "ret": 8.76,
+     "peers": -0.37,
+     "excess": 9.13
+    },
+    "2": {
+     "ret": 0.41,
+     "peers": -4.19,
+     "excess": 4.6
+    },
+    "4": {
+     "ret": -0.47,
+     "peers": -5.2,
+     "excess": 4.73
+    },
+    "8": {
+     "ret": -9.81,
+     "peers": -11.15,
+     "excess": 1.35
+    }
+   },
+   "perf_confirm": {
     "1": {
      "ret": -7.68,
      "peers": -3.96,
@@ -570,17 +593,19 @@
      "excess": -12.4
     }
    },
-   "perf_confirm": null,
    "exit": {
     "week": "2026-W07",
     "date": "2026-02-13",
     "ret": -10.71,
     "excess": -3.71
    },
-   "status": "未確認",
-   "first_seen": "2026-12-08",
+   "status": "已確認・出場訊號",
+   "first_seen": "2026-12-22",
    "backfill": true,
    "news": {
+    "2026-W04": {
+     "status": "未查（回溯）"
+    },
     "2026-W05": {
      "status": "未查（回溯）"
     }
@@ -859,9 +884,9 @@
    "at_start": {
     "t": "ARM",
     "sec": "半導體",
-    "rel": 26.21,
-    "peers": -0.72,
-    "rv": 1.88,
+    "rel": 26.65,
+    "peers": -0.76,
+    "rv": 1.9,
     "clv": -0.406,
     "ret": 9.73,
     "peers_ret": -0.29
@@ -1189,9 +1214,9 @@
    "at_start": {
     "t": "AMD",
     "sec": "半導體",
-    "rel": 20.38,
-    "peers": -0.07,
-    "rv": 1.5,
+    "rel": 21.07,
+    "peers": -0.14,
+    "rv": 1.54,
     "clv": 0.2,
     "ret": 12.01,
     "peers_ret": -0.55
@@ -1433,9 +1458,9 @@
    "at_start": {
     "t": "BLK",
     "sec": "金融",
-    "rel": 16.34,
-    "peers": -7.13,
-    "rv": 1.73,
+    "rel": 17.47,
+    "peers": -8.03,
+    "rv": 1.87,
     "clv": 0.413,
     "ret": 7.19,
     "peers_ret": -2.59
@@ -1479,6 +1504,67 @@
    },
    "snapshots": [],
    "name": "BlackRock, Inc."
+  },
+  "BNY@2026-W03": {
+   "key": "BNY@2026-W03",
+   "t": "BNY",
+   "sec": "金融",
+   "start": "2026-W03",
+   "start_date": "2026-01-16",
+   "weeks": [
+    "2026-W03"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "BNY",
+    "sec": "金融",
+    "rel": 5.5,
+    "peers": -6.31,
+    "rv": 1.62,
+    "clv": 0.35,
+    "ret": 1.92,
+    "peers_ret": -1.84
+   },
+   "perf": {
+    "1": {
+     "ret": -2.6,
+     "peers": -4.96,
+     "excess": 2.37
+    },
+    "2": {
+     "ret": -0.68,
+     "peers": -6.96,
+     "excess": 6.27
+    },
+    "4": {
+     "ret": -2.45,
+     "peers": -11.5,
+     "excess": 9.05
+    },
+    "8": {
+     "ret": -3.75,
+     "peers": -4.82,
+     "excess": 1.07
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W26",
+    "date": "2026-06-26",
+    "ret": 19.42,
+    "excess": 26.9
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-22",
+   "backfill": true,
+   "news": {
+    "2026-W03": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
   },
   "CRCL@2026-W09": {
    "key": "CRCL@2026-W09",
@@ -1560,6 +1646,67 @@
      "status": "未查（回溯）"
     },
     "2026-W10": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
+  "ADM@2026-W02": {
+   "key": "ADM@2026-W02",
+   "t": "ADM",
+   "sec": "糧食/水資源",
+   "start": "2026-W02",
+   "start_date": "2026-01-09",
+   "weeks": [
+    "2026-W02"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "ADM",
+    "sec": "糧食/水資源",
+    "rel": 6.5,
+    "peers": -0.21,
+    "rv": 1.63,
+    "clv": 0.324,
+    "ret": 4.89,
+    "peers_ret": 0.82
+   },
+   "perf": {
+    "1": {
+     "ret": 5.23,
+     "peers": 3.84,
+     "excess": 1.39
+    },
+    "2": {
+     "ret": 8.99,
+     "peers": 2.19,
+     "excess": 6.8
+    },
+    "4": {
+     "ret": 7.09,
+     "peers": 5.22,
+     "excess": 1.87
+    },
+    "8": {
+     "ret": 9.7,
+     "peers": 6.34,
+     "excess": 3.36
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W06",
+    "date": "2026-02-06",
+    "ret": 7.09,
+    "excess": 1.87
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-22",
+   "backfill": true,
+   "news": {
+    "2026-W02": {
      "status": "未查（回溯）"
     }
    },
@@ -1784,7 +1931,7 @@
     "4": {
      "ret": -15.51,
      "peers": -3.5,
-     "excess": -12.02
+     "excess": -12.01
     },
     "8": {
      "ret": -10.61,
@@ -2516,6 +2663,67 @@
    },
    "snapshots": [],
    "name": "Recursion Pharmaceuticals, Inc."
+  },
+  "NTLA@2026-W02": {
+   "key": "NTLA@2026-W02",
+   "t": "NTLA",
+   "sec": "長壽",
+   "start": "2026-W02",
+   "start_date": "2026-01-09",
+   "weeks": [
+    "2026-W02"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "NTLA",
+    "sec": "長壽",
+    "rel": 12.16,
+    "peers": -2.58,
+    "rv": 1.88,
+    "clv": -0.163,
+    "ret": 12.7,
+    "peers_ret": 5.21
+   },
+   "perf": {
+    "1": {
+     "ret": 20.42,
+     "peers": 2.39,
+     "excess": 18.03
+    },
+    "2": {
+     "ret": 40.94,
+     "peers": 4.89,
+     "excess": 36.06
+    },
+    "4": {
+     "ret": 18.3,
+     "peers": -3.06,
+     "excess": 21.36
+    },
+    "8": {
+     "ret": 29.48,
+     "peers": -4.55,
+     "excess": 34.03
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W07",
+    "date": "2026-02-13",
+    "ret": 14.35,
+    "excess": 17.34
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-22",
+   "backfill": true,
+   "news": {
+    "2026-W02": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": "Intellia Therapeutics, Inc."
   },
   "NTLA@2026-W10": {
    "key": "NTLA@2026-W10",
@@ -5107,6 +5315,16 @@
      "inst_pct": 0.8737,
      "inst_top_up": 4,
      "inst_top_down": 6
+    },
+    {
+     "date": "2026-12-22",
+     "name": "General Dynamics Corporation",
+     "type": "EQUITY",
+     "short_pct_float": 0.0108,
+     "short_chg": 0.1368,
+     "inst_pct": 0.8737,
+     "inst_top_up": 4,
+     "inst_top_down": 6
     }
    ],
    "name": "General Dynamics Corporation"
@@ -5125,9 +5343,9 @@
    "at_start": {
     "t": "LVMUY",
     "sec": "奢侈精品",
-    "rel": 10.75,
-    "peers": -1.29,
-    "rv": 2.02,
+    "rel": 11.04,
+    "peers": -1.31,
+    "rv": 2.08,
     "clv": 0.031,
     "ret": -1.14,
     "peers_ret": -1.53
