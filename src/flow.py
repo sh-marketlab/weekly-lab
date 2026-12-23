@@ -123,6 +123,8 @@ def patch_last_day(close: pd.DataFrame, vol: pd.DataFrame, raw: pd.DataFrame | N
         return {}
     ny = ZoneInfo("America/New_York")
 
+    why = {}
+
     def quote(t):
         try:
             tk = yf.Ticker(t)
@@ -130,15 +132,24 @@ def patch_last_day(close: pd.DataFrame, vol: pd.DataFrame, raw: pd.DataFrame | N
             m = tk.history_metadata or {}
             px, ts = m.get("regularMarketPrice"), m.get("regularMarketTime")
             if not px or not ts:
+                why[t] = f"no price/time: {px!r} {ts!r}"
                 return t, None
-            if datetime.fromtimestamp(int(ts), ny).date() != last.date():
+            if isinstance(ts, (int, float, str)):
+                d = datetime.fromtimestamp(int(ts), ny).date()
+            else:
+                d = pd.Timestamp(ts).tz_convert(ny).date() if pd.Timestamp(ts).tzinfo else pd.Timestamp(ts).date()
+            if d != last.date():
+                why[t] = f"quote date {d} != {last.date()}"
                 return t, None
             return t, float(px)
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
+            why[t] = f"{type(e).__name__}: {e}"[:200]
             return t, None
 
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=4) as ex:
         got = dict(ex.map(quote, need))
+    for t, w in list(why.items())[:5]:
+        print(f"    {t}: {w}")
     done = []
     for t, px in got.items():
         if px is None:
