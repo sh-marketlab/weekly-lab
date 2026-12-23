@@ -70,7 +70,7 @@ frontier:
   - id: 101
     name: 太空經濟
     leader: [RKLB, SPCX]
-    rank:   [PL, LUNR, BKSY, IRDM, ASTS]
+    rank:   [PL, LUNR, BKSY, ASTS]
   - id: 102
     name: 量子電腦
     leader: [IONQ, QNT]

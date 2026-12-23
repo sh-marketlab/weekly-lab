@@ -33,7 +33,7 @@ groups:
     note: 對利率最敏感的遠期題材
     sectors:
       - name: 太空
-        tickers: [ASTS, BKSY, IRDM, PL, SPCX, RKLB]
+        tickers: [ASTS, BKSY, PL, SPCX, RKLB]
       - name: 量子
         tickers: [IONQ, QNT, QUBT, QBTS]
       - name: 長壽
