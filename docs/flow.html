@@ -509,7 +509,9 @@ function loadVersion(v,fallback){
     $("#vnote").textContent=v==="ext"
       ? `共 ${D.universe} 檔；比原版多「${extra.join("、")||"—"}」。美債沒有股票的漲跌邏輯，放進合計會稀釋或抵銷股票的方向。`
       : `共 ${D.universe} 檔，原本的 Excel 名單加上 TER（不含核能、國防、奢侈品與美債）。`;
-    $("#asof").textContent=`截至 ${d.asof} · 更新 ${d.updated}`+(d.missing.length?` · 抓不到：${d.missing.join("、")}`:"");
+    $("#asof").textContent=`截至 ${d.asof} · 更新 ${d.updated}`+(d.missing.length?` · 抓不到：${d.missing.join("、")}`:"")
+      +(d.provisional&&d.provisional.tickers.length?` · ${d.provisional.date.slice(5)} 收盤價暫定（Yahoo 日線未定稿，${d.provisional.tickers.length} 檔先用即時報價）`:"")
+      +(d.provisional&&d.provisional.still_missing.length?` · ${d.provisional.date.slice(5)} 仍缺收盤價：${d.provisional.still_missing.join("、")}`:"");
     $("#err").style.display="none";
     try{ history.replaceState(null,"",v==="base"?"#base":"#ext"); }catch(e){}
     render(); renderHeat(); renderTest(); renderRegime();

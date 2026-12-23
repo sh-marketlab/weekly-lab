@@ -95,7 +95,61 @@ def fetch(tickers, period="1y"):
         return None if x is None else x.reindex(close.index)
 
     extra = {"div": ri(col("Dividends")), "raw": ri(raw_close), "high": ri(col("High")), "low": ri(col("Low"))}
+    PATCHED.clear()
+    try:
+        PATCHED.update(patch_last_day(close, vol, extra["raw"]))
+    except Exception as e:  # noqa: BLE001  補值失敗不影響主流程
+        print(f"  ! 最新一天收盤價補值失敗，略過: {e}")
     return close, vol, extra
+
+
+PATCHED: dict = {}   # 最新一天用即時報價補收盤價的紀錄 {"date": "YYYY-MM-DD", "tickers": [...]}
+
+
+def patch_last_day(close: pd.DataFrame, vol: pd.DataFrame, raw: pd.DataFrame | None) -> dict:
+    """Yahoo 的日線最後一天有時還沒定稿：成交量、高低價都有，收盤價卻是空的，
+    重跑也一樣，要等 Yahoo 把那根 K 棒補完（有時拖到隔天）。
+    這裡改用同一支股票的即時報價（regularMarketPrice，盤後就是當天正式收盤價）補上，
+    而且只在報價時間確實落在那一天才補。被補的代號記在 PATCHED，頁面會標「暫定」。
+    下一趟 Yahoo 定稿後會自動被正式資料取代。直接修改傳入的 DataFrame。"""
+    import yfinance as yf
+    from concurrent.futures import ThreadPoolExecutor
+    from zoneinfo import ZoneInfo
+
+    last = close.index[-1]
+    need = [t for t in close.columns
+            if pd.isna(close.at[last, t]) and pd.notna(vol.at[last, t]) and vol.at[last, t] > 0]
+    if not need:
+        return {}
+    ny = ZoneInfo("America/New_York")
+
+    def quote(t):
+        try:
+            tk = yf.Ticker(t)
+            tk.history(period="5d", interval="1d", auto_adjust=False)
+            m = tk.history_metadata or {}
+            px, ts = m.get("regularMarketPrice"), m.get("regularMarketTime")
+            if not px or not ts:
+                return t, None
+            if datetime.fromtimestamp(int(ts), ny).date() != last.date():
+                return t, None
+            return t, float(px)
+        except Exception:  # noqa: BLE001
+            return t, None
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        got = dict(ex.map(quote, need))
+    done = []
+    for t, px in got.items():
+        if px is None:
+            continue
+        close.at[last, t] = px          # 最新一天的還原係數 = 1，還原價等於實際價
+        if raw is not None and t in raw.columns:
+            raw.at[last, t] = px
+        done.append(t)
+    print(f"  最新一天 {last.date()} 有 {len(need)} 檔沒有收盤價，用即時報價補上 {len(done)} 檔"
+          + (f"；仍缺：{', '.join(sorted(set(need) - set(done)))}" if len(done) < len(need) else ""))
+    return {"date": str(last.date()), "tickers": sorted(done), "still_missing": sorted(set(need) - set(done))}
 
 
 def close_location(raw, high, low):
@@ -407,6 +461,11 @@ def main():
         ex = {k: (None if v is None else v[[c for c in cols if c in v.columns]]) for k, v in exdiv.items()}
         out = compute(close[cols], vol[cols], sec_of, order, groups, vix, ex)
         out["version"] = {"key": "ext" if ext else "base", "label": label}
+        if PATCHED.get("tickers") or PATCHED.get("still_missing"):
+            keep = set(cols)
+            out["provisional"] = {"date": PATCHED["date"],
+                                  "tickers": [t for t in PATCHED["tickers"] if t in keep],
+                                  "still_missing": [t for t in PATCHED["still_missing"] if t in keep]}
         path = ROOT / "docs" / fname
         path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"完成 {label} → {path}  截至 {out['asof']}，{out['universe']} 檔，缺 {out['missing']}")
