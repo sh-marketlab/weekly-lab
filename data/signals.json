@@ -628,32 +628,32 @@
     "t": "AMAT",
     "sec": "半導體",
     "rel": 0.36,
-    "peers": -2.78,
+    "peers": -3.21,
     "rv": 1.66,
     "clv": 0.113,
     "ret": 0.27,
-    "peers_ret": -3.99
+    "peers_ret": -4.17
    },
    "perf": {
     "1": {
      "ret": -0.9,
-     "peers": 11.69,
-     "excess": -12.59
+     "peers": 11.36,
+     "excess": -12.26
     },
     "2": {
      "ret": 3.21,
-     "peers": 16.31,
-     "excess": -13.1
+     "peers": 15.32,
+     "excess": -12.11
     },
     "4": {
      "ret": 30.08,
-     "peers": 23.22,
-     "excess": 6.86
+     "peers": 23.32,
+     "excess": 6.76
     },
     "8": {
      "ret": 38.16,
-     "peers": 15.06,
-     "excess": 23.1
+     "peers": 15.57,
+     "excess": 22.59
     }
    },
    "perf_confirm": null,
@@ -661,13 +661,74 @@
     "week": "2026-W27",
     "date": "2026-07-02",
     "ret": 38.29,
-    "excess": 24.44
+    "excess": 24.0
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
    "backfill": true,
    "news": {
     "2026-W20": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
+  "ASML@2026-W05": {
+   "key": "ASML@2026-W05",
+   "t": "ASML",
+   "sec": "半導體",
+   "start": "2026-W05",
+   "start_date": "2026-01-30",
+   "weeks": [
+    "2026-W05"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "ASML",
+    "sec": "半導體",
+    "rel": 2.72,
+    "peers": -3.04,
+    "rv": 1.6,
+    "clv": -0.051,
+    "ret": 2.44,
+    "peers_ret": -2.45
+   },
+   "perf": {
+    "1": {
+     "ret": -0.7,
+     "peers": 3.17,
+     "excess": -3.87
+    },
+    "2": {
+     "ret": -1.02,
+     "peers": 4.52,
+     "excess": -5.54
+    },
+    "4": {
+     "ret": 2.07,
+     "peers": 4.76,
+     "excess": -2.69
+    },
+    "8": {
+     "ret": -8.35,
+     "peers": 3.0,
+     "excess": -11.35
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W07",
+    "date": "2026-02-13",
+    "ret": -1.02,
+    "excess": -5.54
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-23",
+   "backfill": true,
+   "news": {
+    "2026-W05": {
      "status": "未查（回溯）"
     }
    },
@@ -689,32 +750,32 @@
     "t": "SNPS",
     "sec": "半導體",
     "rel": 35.84,
-    "peers": -2.73,
+    "peers": -2.84,
     "rv": 1.69,
     "clv": 0.38,
     "ret": 11.24,
-    "peers_ret": -2.2
+    "peers_ret": -2.38
    },
    "perf": {
     "1": {
      "ret": -11.02,
-     "peers": 0.06,
-     "excess": -11.08
+     "peers": 0.17,
+     "excess": -11.19
     },
     "2": {
      "ret": -10.22,
-     "peers": 4.34,
-     "excess": -14.56
+     "peers": 3.87,
+     "excess": -14.09
     },
     "4": {
      "ret": -3.81,
-     "peers": 16.58,
-     "excess": -20.39
+     "peers": 15.05,
+     "excess": -18.86
     },
     "8": {
      "ret": -2.82,
-     "peers": -6.15,
-     "excess": 3.33
+     "peers": -6.28,
+     "excess": 3.46
     }
    },
    "perf_confirm": null,
@@ -722,7 +783,7 @@
     "week": "2026-W43",
     "date": "2026-10-23",
     "ret": -2.82,
-    "excess": 3.33
+    "excess": 3.46
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -824,32 +885,32 @@
     "t": "ARM",
     "sec": "半導體",
     "rel": 27.35,
-    "peers": -1.21,
+    "peers": -0.89,
     "rv": 1.94,
     "clv": -0.406,
     "ret": 9.73,
-    "peers_ret": -0.61
+    "peers_ret": -0.29
    },
    "perf": {
     "1": {
      "ret": -9.23,
-     "peers": -1.6,
-     "excess": -7.62
+     "peers": -1.15,
+     "excess": -8.07
     },
     "2": {
      "ret": 6.57,
-     "peers": 0.22,
-     "excess": 6.35
+     "peers": 0.39,
+     "excess": 6.18
     },
     "4": {
      "ret": 8.19,
-     "peers": 2.14,
-     "excess": 6.05
+     "peers": 2.57,
+     "excess": 5.63
     },
     "8": {
      "ret": 14.03,
-     "peers": -0.96,
-     "excess": 14.99
+     "peers": -1.41,
+     "excess": 15.44
     }
    },
    "perf_confirm": null,
@@ -857,7 +918,7 @@
     "week": "2026-W27",
     "date": "2026-07-02",
     "ret": 171.63,
-    "excess": 91.82
+    "excess": 97.6
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -885,32 +946,32 @@
     "t": "ARM",
     "sec": "半導體",
     "rel": 42.45,
-    "peers": -1.43,
+    "peers": -1.48,
     "rv": 1.85,
     "clv": 0.343,
     "ret": 17.41,
-    "peers_ret": 1.39
+    "peers_ret": 1.16
    },
    "perf": {
     "1": {
      "ret": 1.28,
-     "peers": 1.31,
-     "excess": -0.03
+     "peers": 1.13,
+     "excess": 0.15
     },
     "2": {
      "ret": 1.52,
-     "peers": 1.82,
-     "excess": -0.3
+     "peers": 2.07,
+     "excess": -0.55
     },
     "4": {
      "ret": -7.53,
-     "peers": -1.5,
-     "excess": -6.04
+     "peers": -2.26,
+     "excess": -5.27
     },
     "8": {
      "ret": 20.54,
-     "peers": 4.31,
-     "excess": 16.23
+     "peers": 3.09,
+     "excess": 17.45
     }
    },
    "perf_confirm": null,
@@ -918,7 +979,7 @@
     "week": "2026-W27",
     "date": "2026-07-02",
     "ret": 154.87,
-    "excess": 74.22
+    "excess": 80.33
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -947,61 +1008,61 @@
     "t": "ARM",
     "sec": "半導體",
     "rel": 21.46,
-    "peers": -1.75,
+    "peers": -2.1,
     "rv": 1.59,
     "clv": -0.195,
     "ret": 14.34,
-    "peers_ret": 0.41
+    "peers_ret": 0.13
    },
    "perf": {
     "1": {
      "ret": 8.9,
-     "peers": -1.76,
-     "excess": 10.66
+     "peers": -1.69,
+     "excess": 10.59
     },
     "2": {
      "ret": 12.66,
-     "peers": 5.33,
-     "excess": 7.33
+     "peers": 4.74,
+     "excess": 7.92
     },
     "4": {
      "ret": 25.98,
-     "peers": 30.38,
-     "excess": -4.41
+     "peers": 28.21,
+     "excess": -2.23
     },
     "8": {
      "ret": 58.04,
-     "peers": 59.68,
-     "excess": -1.64
+     "peers": 54.63,
+     "excess": 3.4
     }
    },
    "perf_confirm": {
     "1": {
      "ret": 3.46,
-     "peers": 7.09,
-     "excess": -3.63
+     "peers": 6.43,
+     "excess": -2.97
     },
     "2": {
      "ret": 3.33,
-     "peers": 21.1,
-     "excess": -17.77
+     "peers": 20.26,
+     "excess": -16.93
     },
     "4": {
      "ret": 62.92,
-     "peers": 49.58,
-     "excess": 13.33
+     "peers": 45.4,
+     "excess": 17.52
     },
     "8": {
      "ret": 112.66,
-     "peers": 72.39,
-     "excess": 40.28
+     "peers": 67.19,
+     "excess": 45.47
     }
    },
    "exit": {
     "week": "2026-W27",
     "date": "2026-07-02",
     "ret": 118.75,
-    "excess": 34.96
+    "excess": 40.25
    },
    "status": "已確認・出場訊號",
    "first_seen": "2026-11-19",
@@ -1032,32 +1093,32 @@
     "t": "MRVL",
     "sec": "半導體",
     "rel": 100.69,
-    "peers": -4.18,
+    "peers": -5.35,
     "rv": 2.61,
     "clv": -0.139,
     "ret": 9.65,
-    "peers_ret": -4.85
+    "peers_ret": -5.52
    },
    "perf": {
     "1": {
      "ret": -1.91,
-     "peers": 0.71,
-     "excess": -2.62
+     "peers": 1.08,
+     "excess": -2.99
     },
     "2": {
      "ret": -1.85,
-     "peers": 2.94,
-     "excess": -4.79
+     "peers": 2.82,
+     "excess": -4.67
     },
     "4": {
      "ret": 19.58,
-     "peers": 7.49,
-     "excess": 12.1
+     "peers": 6.86,
+     "excess": 12.72
     },
     "8": {
      "ret": 84.25,
-     "peers": 50.26,
-     "excess": 33.99
+     "peers": 45.86,
+     "excess": 38.39
     }
    },
    "perf_confirm": null,
@@ -1065,7 +1126,7 @@
     "week": "2026-W27",
     "date": "2026-07-02",
     "ret": 173.99,
-    "excess": 89.22
+    "excess": 94.51
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -1093,32 +1154,32 @@
     "t": "MRVL",
     "sec": "半導體",
     "rel": 121.85,
-    "peers": -8.59,
+    "peers": -7.89,
     "rv": 2.61,
     "clv": 0.126,
     "ret": 28.52,
-    "peers_ret": -5.68
+    "peers_ret": -4.85
    },
    "perf": {
     "1": {
      "ret": 6.16,
-     "peers": 10.4,
-     "excess": -4.24
+     "peers": 10.75,
+     "excess": -4.59
     },
     "2": {
      "ret": 17.88,
-     "peers": 18.08,
-     "excess": -0.2
+     "peers": 18.02,
+     "excess": -0.14
     },
     "4": {
      "ret": -6.9,
-     "peers": 5.92,
-     "excess": -12.82
+     "peers": 6.13,
+     "excess": -13.03
     },
     "8": {
      "ret": -28.79,
-     "peers": -5.9,
-     "excess": -22.9
+     "peers": -5.31,
+     "excess": -23.48
     }
    },
    "perf_confirm": null,
@@ -1126,7 +1187,7 @@
     "week": "2026-W27",
     "date": "2026-07-02",
     "ret": -6.9,
-    "excess": -12.82
+    "excess": -13.03
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -1154,32 +1215,32 @@
     "t": "AMD",
     "sec": "半導體",
     "rel": 20.89,
-    "peers": -0.4,
+    "peers": -0.18,
     "rv": 1.53,
     "clv": 0.2,
     "ret": 12.01,
-    "peers_ret": -0.9
+    "peers_ret": -0.55
    },
    "perf": {
     "1": {
      "ret": -8.84,
-     "peers": -1.65,
-     "excess": -7.19
+     "peers": -1.2,
+     "excess": -7.64
     },
     "2": {
      "ret": -19.73,
-     "peers": 3.51,
-     "excess": -23.24
+     "peers": 3.31,
+     "excess": -23.05
     },
     "4": {
      "ret": -22.92,
-     "peers": 6.03,
-     "excess": -28.96
+     "peers": 6.02,
+     "excess": -28.95
     },
     "8": {
      "ret": -22.47,
-     "peers": 3.6,
-     "excess": -26.07
+     "peers": 2.64,
+     "excess": -25.11
     }
    },
    "perf_confirm": null,
@@ -1187,7 +1248,7 @@
     "week": "2026-W06",
     "date": "2026-02-06",
     "ret": -19.73,
-    "excess": -23.24
+    "excess": -23.05
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
@@ -1215,32 +1276,32 @@
     "t": "TER",
     "sec": "半導體",
     "rel": 65.08,
-    "peers": -4.26,
+    "peers": -3.99,
     "rv": 2.14,
     "clv": 0.326,
     "ret": 24.5,
-    "peers_ret": 0.5
+    "peers_ret": 0.37
    },
    "perf": {
     "1": {
      "ret": 4.89,
-     "peers": 0.86,
-     "excess": 4.03
+     "peers": 0.73,
+     "excess": 4.16
     },
     "2": {
      "ret": 8.29,
-     "peers": 0.97,
-     "excess": 7.32
+     "peers": 1.32,
+     "excess": 6.97
     },
     "4": {
      "ret": -8.98,
-     "peers": -1.32,
-     "excess": -7.66
+     "peers": -2.1,
+     "excess": -6.88
     },
     "8": {
      "ret": 3.21,
-     "peers": 6.48,
-     "excess": -3.27
+     "peers": 5.02,
+     "excess": -1.81
     }
    },
    "perf_confirm": null,
@@ -1248,13 +1309,74 @@
     "week": "2026-W10",
     "date": "2026-03-06",
     "ret": -8.98,
-    "excess": -7.66
+    "excess": -6.88
    },
    "status": "未確認",
    "first_seen": "2026-12-12",
    "backfill": true,
    "news": {
     "2026-W06": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
+  "TER@2026-W31": {
+   "key": "TER@2026-W31",
+   "t": "TER",
+   "sec": "半導體",
+   "start": "2026-W31",
+   "start_date": "2026-07-31",
+   "weeks": [
+    "2026-W31"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "TER",
+    "sec": "半導體",
+    "rel": 15.38,
+    "peers": -1.11,
+    "rv": 1.58,
+    "clv": -0.093,
+    "ret": 5.08,
+    "peers_ret": -2.73
+   },
+   "perf": {
+    "1": {
+     "ret": 3.16,
+     "peers": 8.72,
+     "excess": -5.56
+    },
+    "2": {
+     "ret": 13.9,
+     "peers": 8.29,
+     "excess": 5.6
+    },
+    "4": {
+     "ret": -3.46,
+     "peers": 1.78,
+     "excess": -5.24
+    },
+    "8": {
+     "ret": 8.39,
+     "peers": 15.21,
+     "excess": -6.82
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W35",
+    "date": "2026-08-28",
+    "ret": -3.46,
+    "excess": -5.24
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-23",
+   "backfill": true,
+   "news": {
+    "2026-W31": {
      "status": "未查（回溯）"
     }
    },
