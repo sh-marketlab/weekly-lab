@@ -527,51 +527,28 @@
    "snapshots": [],
    "name": null
   },
-  "META@2026-W04": {
-   "key": "META@2026-W04",
+  "META@2026-W05": {
+   "key": "META@2026-W05",
    "t": "META",
    "sec": "科技",
-   "start": "2026-W04",
-   "start_date": "2026-01-23",
+   "start": "2026-W05",
+   "start_date": "2026-01-30",
    "weeks": [
-    "2026-W04",
     "2026-W05"
    ],
-   "confirmed": "2026-W05",
-   "confirm_date": "2026-01-30",
+   "confirmed": null,
+   "confirm_date": null,
    "at_start": {
     "t": "META",
     "sec": "科技",
-    "rel": 11.43,
-    "peers": -0.7,
-    "rv": 1.51,
-    "clv": 0.186,
-    "ret": 6.21,
-    "peers_ret": 0.21
+    "rel": 39.16,
+    "peers": -6.36,
+    "rv": 1.87,
+    "clv": 0.16,
+    "ret": 8.76,
+    "peers_ret": -0.37
    },
    "perf": {
-    "1": {
-     "ret": 8.76,
-     "peers": -0.37,
-     "excess": 9.13
-    },
-    "2": {
-     "ret": 0.41,
-     "peers": -4.19,
-     "excess": 4.6
-    },
-    "4": {
-     "ret": -0.47,
-     "peers": -5.2,
-     "excess": 4.73
-    },
-    "8": {
-     "ret": -9.81,
-     "peers": -11.15,
-     "excess": 1.35
-    }
-   },
-   "perf_confirm": {
     "1": {
      "ret": -7.68,
      "peers": -3.96,
@@ -593,19 +570,17 @@
      "excess": -12.4
     }
    },
+   "perf_confirm": null,
    "exit": {
     "week": "2026-W07",
     "date": "2026-02-13",
     "ret": -10.71,
     "excess": -3.71
    },
-   "status": "已確認・出場訊號",
-   "first_seen": "2026-12-22",
+   "status": "未確認",
+   "first_seen": "2026-12-25",
    "backfill": true,
    "news": {
-    "2026-W04": {
-     "status": "未查（回溯）"
-    },
     "2026-W05": {
      "status": "未查（回溯）"
     }
@@ -688,9 +663,9 @@
    "at_start": {
     "t": "ASML",
     "sec": "半導體",
-    "rel": 2.72,
-    "peers": -3.04,
-    "rv": 1.6,
+    "rel": 2.63,
+    "peers": -3.02,
+    "rv": 1.59,
     "clv": -0.051,
     "ret": 2.44,
     "peers_ret": -2.45
@@ -884,9 +859,9 @@
    "at_start": {
     "t": "ARM",
     "sec": "半導體",
-    "rel": 27.92,
+    "rel": 26.95,
     "peers": -0.91,
-    "rv": 1.98,
+    "rv": 1.91,
     "clv": -0.406,
     "ret": 9.73,
     "peers_ret": -0.29
@@ -1397,9 +1372,9 @@
    "at_start": {
     "t": "BLK",
     "sec": "金融",
-    "rel": 16.93,
-    "peers": -7.96,
-    "rv": 1.81,
+    "rel": 16.12,
+    "peers": -7.64,
+    "rv": 1.72,
     "clv": 0.413,
     "ret": 7.19,
     "peers_ret": -2.59
@@ -1458,9 +1433,9 @@
    "at_start": {
     "t": "BNY",
     "sec": "金融",
-    "rel": 5.63,
-    "peers": -6.35,
-    "rv": 1.63,
+    "rel": 5.36,
+    "peers": -6.11,
+    "rv": 1.56,
     "clv": 0.35,
     "ret": 1.92,
     "peers_ret": -1.84
@@ -3864,9 +3839,9 @@
    "at_start": {
     "t": "NET",
     "sec": "資安",
-    "rel": 35.64,
-    "peers": -5.37,
-    "rv": 2.53,
+    "rel": 34.6,
+    "peers": -5.45,
+    "rv": 2.51,
     "clv": -0.545,
     "ret": 2.25,
     "peers_ret": -2.32
@@ -5146,6 +5121,128 @@
    ],
    "name": "General Dynamics Corporation"
   },
+  "LVMUY@2026-W04": {
+   "key": "LVMUY@2026-W04",
+   "t": "LVMUY",
+   "sec": "奢侈精品",
+   "start": "2026-W04",
+   "start_date": "2026-01-23",
+   "weeks": [
+    "2026-W04"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "LVMUY",
+    "sec": "奢侈精品",
+    "rel": 10.55,
+    "peers": -1.27,
+    "rv": 1.99,
+    "clv": 0.031,
+    "ret": -1.14,
+    "peers_ret": -1.53
+   },
+   "perf": {
+    "1": {
+     "ret": -7.51,
+     "peers": -3.32,
+     "excess": -4.18
+    },
+    "2": {
+     "ret": -9.34,
+     "peers": -0.84,
+     "excess": -8.51
+    },
+    "4": {
+     "ret": -6.29,
+     "peers": 2.7,
+     "excess": -8.99
+    },
+    "8": {
+     "ret": -24.75,
+     "peers": -20.75,
+     "excess": -4.0
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W06",
+    "date": "2026-02-06",
+    "ret": -9.34,
+    "excess": -8.51
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-25",
+   "backfill": true,
+   "news": {
+    "2026-W04": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
+  "LVMUY@2026-W23": {
+   "key": "LVMUY@2026-W23",
+   "t": "LVMUY",
+   "sec": "奢侈精品",
+   "start": "2026-W23",
+   "start_date": "2026-06-05",
+   "weeks": [
+    "2026-W23"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "LVMUY",
+    "sec": "奢侈精品",
+    "rel": 4.49,
+    "peers": -2.34,
+    "rv": 1.7,
+    "clv": 0.055,
+    "ret": -0.59,
+    "peers_ret": -3.26
+   },
+   "perf": {
+    "1": {
+     "ret": 7.86,
+     "peers": 7.89,
+     "excess": -0.03
+    },
+    "2": {
+     "ret": 6.62,
+     "peers": 10.98,
+     "excess": -4.37
+    },
+    "4": {
+     "ret": 3.61,
+     "peers": 6.44,
+     "excess": -2.83
+    },
+    "8": {
+     "ret": -0.33,
+     "peers": 5.42,
+     "excess": -5.75
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W26",
+    "date": "2026-06-26",
+    "ret": 2.18,
+    "excess": -3.67
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-25",
+   "backfill": true,
+   "news": {
+    "2026-W23": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
   "CFRUY@2026-W26": {
    "key": "CFRUY@2026-W26",
    "t": "CFRUY",
@@ -5161,32 +5258,32 @@
     "t": "CFRUY",
     "sec": "奢侈精品",
     "rel": 2.51,
-    "peers": -15.04,
+    "peers": -11.13,
     "rv": 2.32,
     "clv": -0.42,
     "ret": -0.22,
-    "peers_ret": -9.13
+    "peers_ret": -6.64
    },
    "perf": {
     "1": {
      "ret": -0.96,
-     "peers": 2.26,
-     "excess": -3.21
+     "peers": 1.83,
+     "excess": -2.78
     },
     "2": {
      "ret": -1.74,
-     "peers": 1.9,
-     "excess": -3.64
+     "peers": 0.69,
+     "excess": -2.43
     },
     "4": {
      "ret": 2.05,
-     "peers": 1.34,
-     "excess": 0.71
+     "peers": -2.72,
+     "excess": 4.77
     },
     "8": {
      "ret": 0.87,
-     "peers": -0.43,
-     "excess": 1.31
+     "peers": -3.29,
+     "excess": 4.16
     }
    },
    "perf_confirm": null,
@@ -5194,7 +5291,7 @@
     "week": "2026-W31",
     "date": "2026-07-31",
     "ret": 2.87,
-    "excess": 6.95
+    "excess": 6.14
    },
    "status": "未確認",
    "first_seen": "2026-11-19",
