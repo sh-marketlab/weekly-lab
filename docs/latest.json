@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T06:30:09+00:00",
+  "generated_at": "2026-12-26T06:22:28+00:00",
   "iso_week": "2026-W52",
-  "stage": "thu",
-  "as_of": "2026-12-24",
-  "as_of_label": "2026-W52 週四收盤",
+  "stage": "fri",
+  "as_of": "2026-12-25",
+  "as_of_label": "2026-W52 週五收盤",
   "macro": [
     {
       "id": 1,
@@ -50,13 +50,13 @@
       "unit": "十億美元",
       "freq": "daily",
       "curr": 0.85,
-      "prev": 19.502,
+      "prev": 0.468,
       "curr_date": "2026-12-24",
-      "prev_date": "2026-12-17",
-      "delta": -18.651999999999997,
-      "delta_pct": -0.956414726694698,
+      "prev_date": "2026-12-18",
+      "delta": 0.38199999999999995,
+      "delta_pct": 0.8162393162393161,
       "up_bias": "tighten",
-      "verdict": "減少（放水）",
+      "verdict": "增加（抽水）",
       "note": "貨幣市場資金是否在釋放（注意：單位是十億，且不參與",
       "source": "FRED:RRPONTSYD",
       "stale": false,
@@ -88,11 +88,11 @@
       "unit": "%",
       "freq": "daily",
       "curr": 3.55,
-      "prev": 3.71,
+      "prev": 3.65,
       "curr_date": "2026-12-23",
-      "prev_date": "2026-12-17",
-      "delta": -0.16000000000000014,
-      "delta_pct": -0.043126684636118635,
+      "prev_date": "2026-12-18",
+      "delta": -0.10000000000000009,
+      "delta_pct": -0.02739726027397263,
       "up_bias": "risk_off",
       "verdict": "收窄（安全）",
       "note": "Smart Money 看到的真實企業違約率",
@@ -107,11 +107,11 @@
       "unit": "%",
       "freq": "daily",
       "curr": 4.19,
-      "prev": 4.17,
+      "prev": 4.18,
       "curr_date": "2026-12-23",
-      "prev_date": "2026-12-17",
-      "delta": 0.020000000000000462,
-      "delta_pct": 0.004796163069544475,
+      "prev_date": "2026-12-18",
+      "delta": 0.010000000000000675,
+      "delta_pct": 0.002392344497607817,
       "up_bias": "tighten",
       "verdict": "上升（緊縮）",
       "note": "隔夜融資市場的實際資金成本",
@@ -128,7 +128,7 @@
       "curr": 4.85,
       "prev": 4.81,
       "curr_date": "2026-12-22",
-      "prev_date": "2026-12-17",
+      "prev_date": "2026-12-18",
       "delta": 0.040000000000000036,
       "delta_pct": 0.008316008316008323,
       "up_bias": "tighten",
@@ -145,13 +145,13 @@
       "unit": "index",
       "freq": "daily",
       "curr": 106.05999755859375,
-      "prev": 106.05000305175781,
+      "prev": 106.29000091552734,
       "curr_date": "2026-12-24",
-      "prev_date": "2026-12-17",
-      "delta": 0.0099945068359375,
-      "delta_pct": 9.424334321857276e-05,
+      "prev_date": "2026-12-18",
+      "delta": -0.23000335693359375,
+      "delta_pct": -0.0021639228050847987,
       "up_bias": "tighten",
-      "verdict": "上升（全球抽水/資金回流）",
+      "verdict": "下降（全球放水）",
       "note": "全球美元流動性總閥門",
       "source": "Yahoo:DX-Y.NYB",
       "stale": false,
@@ -164,11 +164,11 @@
       "unit": "%",
       "freq": "daily",
       "curr": 0.19,
-      "prev": 0.18,
+      "prev": 0.17,
       "curr_date": "2026-12-24",
-      "prev_date": "2026-12-17",
-      "delta": 0.010000000000000009,
-      "delta_pct": 0.05555555555555561,
+      "prev_date": "2026-12-18",
+      "delta": 0.01999999999999999,
+      "delta_pct": 0.11764705882352934,
       "up_bias": "expand",
       "verdict": "擴大/陡峭化",
       "note": "衰退預警與長短期資金成本結構",
@@ -202,11 +202,11 @@
       "unit": "index",
       "freq": "daily",
       "curr": 54.2857142857143,
-      "prev": 37.4,
+      "prev": 44.4857142857143,
       "curr_date": "2026-12-24",
-      "prev_date": "2026-12-17",
-      "delta": 16.8857142857143,
-      "delta_pct": 0.45148968678380486,
+      "prev_date": "2026-12-18",
+      "delta": 9.799999999999997,
+      "delta_pct": 0.220295439948619,
       "up_bias": "risk_on",
       "verdict": "上升（貪婪/過熱）",
       "note": "市場情緒擺盪",
@@ -221,11 +221,11 @@
       "unit": "index",
       "freq": "daily",
       "curr": 15.68,
-      "prev": 20.38,
+      "prev": 17.39,
       "curr_date": "2026-12-23",
-      "prev_date": "2026-12-17",
-      "delta": -4.699999999999999,
-      "delta_pct": -0.23061825318940135,
+      "prev_date": "2026-12-18",
+      "delta": -1.7100000000000009,
+      "delta_pct": -0.09833237492811965,
       "up_bias": "risk_off",
       "verdict": "下降（情緒穩定）",
       "note": "股市選擇權隱含波動度",
@@ -240,11 +240,11 @@
       "unit": "index",
       "freq": "daily",
       "curr": 82.7300033569336,
-      "prev": 87.83999633789062,
+      "prev": 87.04000091552734,
       "curr_date": "2026-12-24",
-      "prev_date": "2026-12-17",
-      "delta": -5.109992980957031,
-      "delta_pct": -0.05817387515933658,
+      "prev_date": "2026-12-18",
+      "delta": -4.30999755859375,
+      "delta_pct": -0.04951743466520203,
       "up_bias": "risk_off",
       "verdict": "下降（債市穩定）",
       "note": "美債波動度，金融體系底層資產穩定度",
@@ -353,19 +353,19 @@
       "axis": "liquidity",
       "unit": "十億美元",
       "freq": "weekly",
-      "curr": 8067.57,
+      "curr": 8081.02,
       "prev": 8067.57,
-      "curr_date": "2026-12-16",
+      "curr_date": "2026-12-23",
       "prev_date": "2026-12-16",
-      "delta": 0.0,
-      "delta_pct": 0.0,
+      "delta": 13.450000000000728,
+      "delta_pct": 0.0016671686765656485,
       "up_bias": "risk_off",
-      "verdict": null,
+      "verdict": "增加（資金停泊現金／T-bill）",
       "note": "與 RRP、淨流動性一起看；機構型大減＝資金流回風險資產",
       "source": "liquidity-dashboard（ICI 手動）",
       "stale": false,
       "manual_url": "https://www.ici.org/research/stats/mmf",
-      "sub": "零售 3,130.29（+0.00）｜機構 4,937.28（+0.00）"
+      "sub": "零售 3,159.13（+28.84）｜機構 4,921.89（-15.39）"
     }
   ],
   "blood": {
@@ -620,7 +620,7 @@
         "^N225"
       ],
       "is_basket": false,
-      "chg_w": 0.014213,
+      "chg_w": -0.003924,
       "members_ok": 1,
       "members_total": 1,
       "base": 23281797120.0,
@@ -629,7 +629,7 @@
       "base_parts": {
         "EWJ": 23281797120.0
       },
-      "value_delta": 326266950.3019188,
+      "value_delta": -91717672.04398058,
       "net_flow": null,
       "flow_note": "來源規模未更新",
       "note": null
@@ -743,7 +743,7 @@
         "SBAC": 20109698606.583435
       },
       "value_delta": 10603315148.865868,
-      "net_flow": 1.52587890625e-05,
+      "net_flow": -3094130322.384392,
       "flow_note": null,
       "note": null
     },
@@ -770,7 +770,7 @@
         "FR": 7643108181.59761
       },
       "value_delta": 5925456346.639223,
-      "net_flow": -3.814697265625e-06,
+      "net_flow": -60908442.23696041,
       "flow_note": null,
       "note": null
     },
@@ -797,7 +797,7 @@
         "DOC": 14473523196.65596
       },
       "value_delta": 11042360515.012684,
-      "net_flow": 3.4332275390625e-05,
+      "net_flow": 539189186.8127365,
       "flow_note": null,
       "note": null
     },
@@ -814,17 +814,17 @@
       "chg_w": 0.045475,
       "members_ok": 2,
       "members_total": 4,
-      "base": 80781568399.36823,
+      "base": 80780058829.79184,
       "base_kind": "成分股市值和",
       "base_of": "4/4 檔",
       "base_parts": {
         "AVB": 26283393069.78,
-        "EQR": 23868961019.728024,
+        "EQR": 23867451450.15164,
         "MAA": 14329801393.134956,
         "INVH": 16299412916.72525
       },
-      "value_delta": 3513753865.909056,
-      "net_flow": -504.2024345397949,
+      "value_delta": 3513688204.1988416,
+      "net_flow": 134600671.4731121,
       "flow_note": null,
       "note": null
     },
@@ -851,7 +851,7 @@
         "REG": 13472511932.574661
       },
       "value_delta": 2306404561.0358987,
-      "net_flow": -1.9073486328125e-06,
+      "net_flow": 499061266.3984661,
       "flow_note": null,
       "note": null
     },
@@ -878,8 +878,8 @@
         "APLE": 4384425581.3471985
       },
       "value_delta": -550160167.4346869,
-      "net_flow": 65.91135025024414,
-      "flow_note": null,
+      "net_flow": 569988468.1568117,
+      "flow_note": "部分來源未更新（1 檔已排除）",
       "note": null
     },
     {
@@ -905,7 +905,7 @@
         "KRC": 3966136313.3265686
       },
       "value_delta": 664274667.2638516,
-      "net_flow": -4.76837158203125e-07,
+      "net_flow": 42033664.04669571,
       "flow_note": null,
       "note": null
     },
@@ -916,7 +916,7 @@
         "BTC-USD"
       ],
       "is_basket": false,
-      "chg_w": 0.028356,
+      "chg_w": 0.045501,
       "members_ok": 1,
       "members_total": 1,
       "base": null,
@@ -937,7 +937,7 @@
         "ETH-USD"
       ],
       "is_basket": false,
-      "chg_w": 0.006152,
+      "chg_w": -0.002151,
       "members_ok": 1,
       "members_total": 1,
       "base": null,
@@ -2601,8 +2601,8 @@
   ],
   "windows": {
     "sectors": {
-      "curr": "2026-12-24",
-      "prev": "2026-12-19"
+      "curr": "2026-12-25",
+      "prev": "2026-12-20"
     },
     "themes": {
       "curr": "2026-12-24",
@@ -2636,7 +2636,7 @@
       "hit": false,
       "evidence": {
         "DXY %": 9.4e-05,
-        "BTC %": 0.028356,
+        "BTC %": 0.045501,
         "NDX %": 0.021791
       }
     },
@@ -2646,7 +2646,7 @@
       "truth": "媒體造神誘多，私下準備關門",
       "hit": false,
       "evidence": {
-        "HY OAS Δ": -0.16000000000000014,
+        "HY OAS Δ": -0.10000000000000009,
         "S&P %": 0.032561
       }
     },
