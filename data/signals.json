@@ -542,9 +542,9 @@
    "at_start": {
     "t": "META",
     "sec": "科技",
-    "rel": 39.1,
-    "peers": -6.42,
-    "rv": 1.86,
+    "rel": 39.06,
+    "peers": -6.48,
+    "rv": 1.85,
     "clv": 0.16,
     "ret": 8.76,
     "peers_ret": -0.37
@@ -664,9 +664,9 @@
    "at_start": {
     "t": "ASML",
     "sec": "半導體",
-    "rel": 2.32,
-    "peers": -3.04,
-    "rv": 1.57,
+    "rel": 2.23,
+    "peers": -3.13,
+    "rv": 1.52,
     "clv": -0.051,
     "ret": 2.44,
     "peers_ret": -2.45
@@ -860,9 +860,9 @@
    "at_start": {
     "t": "ARM",
     "sec": "半導體",
-    "rel": 26.21,
+    "rel": 25.51,
     "peers": -0.89,
-    "rv": 1.85,
+    "rv": 1.8,
     "clv": -0.406,
     "ret": 9.73,
     "peers_ret": -0.29
@@ -1373,9 +1373,9 @@
    "at_start": {
     "t": "BLK",
     "sec": "金融",
-    "rel": 14.83,
-    "peers": -6.51,
-    "rv": 1.71,
+    "rel": 14.13,
+    "peers": -2.63,
+    "rv": 1.77,
     "clv": 0.413,
     "ret": 7.19,
     "peers_ret": -2.59
@@ -1419,67 +1419,6 @@
    },
    "snapshots": [],
    "name": "BlackRock, Inc."
-  },
-  "BNY@2026-W03": {
-   "key": "BNY@2026-W03",
-   "t": "BNY",
-   "sec": "金融",
-   "start": "2026-W03",
-   "start_date": "2026-01-16",
-   "weeks": [
-    "2026-W03"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "BNY",
-    "sec": "金融",
-    "rel": 3.45,
-    "peers": -4.88,
-    "rv": 1.55,
-    "clv": 0.35,
-    "ret": 1.92,
-    "peers_ret": -1.84
-   },
-   "perf": {
-    "1": {
-     "ret": -2.6,
-     "peers": -4.96,
-     "excess": 2.37
-    },
-    "2": {
-     "ret": -0.68,
-     "peers": -6.96,
-     "excess": 6.27
-    },
-    "4": {
-     "ret": -2.45,
-     "peers": -11.5,
-     "excess": 9.05
-    },
-    "8": {
-     "ret": -3.75,
-     "peers": -4.82,
-     "excess": 1.07
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W26",
-    "date": "2026-06-26",
-    "ret": 19.42,
-    "excess": 26.9
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-22",
-   "backfill": true,
-   "news": {
-    "2026-W03": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
   },
   "CRCL@2026-W09": {
    "key": "CRCL@2026-W09",
@@ -1785,7 +1724,7 @@
     "4": {
      "ret": -15.51,
      "peers": -3.5,
-     "excess": -12.02
+     "excess": -12.01
     },
     "8": {
      "ret": -10.61,
@@ -3840,9 +3779,9 @@
    "at_start": {
     "t": "NET",
     "sec": "資安",
-    "rel": 32.54,
-    "peers": -5.56,
-    "rv": 2.46,
+    "rel": 31.57,
+    "peers": -5.62,
+    "rv": 2.41,
     "clv": -0.545,
     "ret": 2.25,
     "peers_ret": -2.32
@@ -4929,7 +4868,7 @@
     }
    },
    "snapshots": [],
-   "name": null
+   "name": "Red Cat Holdings, Inc."
   },
   "GD@2026-W18": {
    "key": "GD@2026-W18",
@@ -5148,9 +5087,9 @@
    "at_start": {
     "t": "LVMUY",
     "sec": "奢侈精品",
-    "rel": 10.18,
-    "peers": -1.23,
-    "rv": 1.92,
+    "rel": 9.94,
+    "peers": -1.22,
+    "rv": 1.87,
     "clv": 0.031,
     "ret": -1.14,
     "peers_ret": -1.53
