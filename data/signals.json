@@ -542,9 +542,9 @@
    "at_start": {
     "t": "META",
     "sec": "科技",
-    "rel": 39.06,
-    "peers": -6.48,
-    "rv": 1.85,
+    "rel": 38.2,
+    "peers": -6.35,
+    "rv": 1.82,
     "clv": 0.16,
     "ret": 8.76,
     "peers_ret": -0.37
@@ -644,67 +644,6 @@
    "backfill": true,
    "news": {
     "2026-W20": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
-  "ASML@2026-W05": {
-   "key": "ASML@2026-W05",
-   "t": "ASML",
-   "sec": "半導體",
-   "start": "2026-W05",
-   "start_date": "2026-01-30",
-   "weeks": [
-    "2026-W05"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "ASML",
-    "sec": "半導體",
-    "rel": 2.23,
-    "peers": -3.13,
-    "rv": 1.52,
-    "clv": -0.051,
-    "ret": 2.44,
-    "peers_ret": -2.45
-   },
-   "perf": {
-    "1": {
-     "ret": -0.7,
-     "peers": 3.17,
-     "excess": -3.87
-    },
-    "2": {
-     "ret": -1.02,
-     "peers": 4.52,
-     "excess": -5.54
-    },
-    "4": {
-     "ret": 2.07,
-     "peers": 4.76,
-     "excess": -2.69
-    },
-    "8": {
-     "ret": -8.35,
-     "peers": 3.0,
-     "excess": -11.35
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W07",
-    "date": "2026-02-13",
-    "ret": -1.02,
-    "excess": -5.54
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-23",
-   "backfill": true,
-   "news": {
-    "2026-W05": {
      "status": "未查（回溯）"
     }
    },
@@ -860,9 +799,9 @@
    "at_start": {
     "t": "ARM",
     "sec": "半導體",
-    "rel": 25.51,
-    "peers": -0.89,
-    "rv": 1.8,
+    "rel": 24.84,
+    "peers": -0.88,
+    "rv": 1.76,
     "clv": -0.406,
     "ret": 9.73,
     "peers_ret": -0.29
@@ -1373,9 +1312,9 @@
    "at_start": {
     "t": "BLK",
     "sec": "金融",
-    "rel": 14.13,
-    "peers": -2.63,
-    "rv": 1.77,
+    "rel": 13.05,
+    "peers": -3.24,
+    "rv": 1.78,
     "clv": 0.413,
     "ret": 7.19,
     "peers_ret": -2.59
@@ -1500,6 +1439,67 @@
      "status": "未查（回溯）"
     },
     "2026-W10": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
+  "WMT@2026-W03": {
+   "key": "WMT@2026-W03",
+   "t": "WMT",
+   "sec": "民生消費",
+   "start": "2026-W03",
+   "start_date": "2026-01-16",
+   "weeks": [
+    "2026-W03"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "WMT",
+    "sec": "民生消費",
+    "rel": 5.81,
+    "peers": -0.35,
+    "rv": 8.78,
+    "clv": 0.414,
+    "ret": 4.51,
+    "peers_ret": 1.8
+   },
+   "perf": {
+    "1": {
+     "ret": -1.65,
+     "peers": 2.74,
+     "excess": -4.39
+    },
+    "2": {
+     "ret": -0.47,
+     "peers": 3.21,
+     "excess": -3.68
+    },
+    "4": {
+     "ret": 11.85,
+     "peers": 9.61,
+     "excess": 2.24
+    },
+    "8": {
+     "ret": 5.7,
+     "peers": 6.72,
+     "excess": -1.03
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W22",
+    "date": "2026-05-29",
+    "ret": -2.92,
+    "excess": -9.58
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-31",
+   "backfill": true,
+   "news": {
+    "2026-W03": {
      "status": "未查（回溯）"
     }
    },
@@ -2943,6 +2943,67 @@
    "snapshots": [],
    "name": "UnitedHealth Group Incorporated"
   },
+  "VEEV@2026-W03": {
+   "key": "VEEV@2026-W03",
+   "t": "VEEV",
+   "sec": "AI軟體",
+   "start": "2026-W03",
+   "start_date": "2026-01-16",
+   "weeks": [
+    "2026-W03"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "VEEV",
+    "sec": "AI軟體",
+    "rel": 2.31,
+    "peers": -5.12,
+    "rv": 1.57,
+    "clv": -0.413,
+    "ret": -7.46,
+    "peers_ret": -8.36
+   },
+   "perf": {
+    "1": {
+     "ret": -0.09,
+     "peers": 1.11,
+     "excess": -1.21
+    },
+    "2": {
+     "ret": -8.23,
+     "peers": -8.87,
+     "excess": 0.63
+    },
+    "4": {
+     "ret": -21.65,
+     "peers": -18.74,
+     "excess": -2.91
+    },
+    "8": {
+     "ret": -19.5,
+     "peers": -14.71,
+     "excess": -4.79
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W06",
+    "date": "2026-02-06",
+    "ret": -17.35,
+    "excess": 0.33
+   },
+   "status": "未確認",
+   "first_seen": "2026-12-31",
+   "backfill": true,
+   "news": {
+    "2026-W03": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
   "SNOW@2026-W36": {
    "key": "SNOW@2026-W36",
    "t": "SNOW",
@@ -3779,9 +3840,9 @@
    "at_start": {
     "t": "NET",
     "sec": "資安",
-    "rel": 31.57,
-    "peers": -5.62,
-    "rv": 2.41,
+    "rel": 30.14,
+    "peers": -5.48,
+    "rv": 2.31,
     "clv": -0.545,
     "ret": 2.25,
     "peers_ret": -2.32
@@ -5087,9 +5148,9 @@
    "at_start": {
     "t": "LVMUY",
     "sec": "奢侈精品",
-    "rel": 9.94,
-    "peers": -1.22,
-    "rv": 1.87,
+    "rel": 9.62,
+    "peers": -1.18,
+    "rv": 1.81,
     "clv": 0.031,
     "ret": -1.14,
     "peers_ret": -1.53
