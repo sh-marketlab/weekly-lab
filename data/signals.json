@@ -542,9 +542,9 @@
    "at_start": {
     "t": "META",
     "sec": "科技",
-    "rel": 38.2,
-    "peers": -6.35,
-    "rv": 1.82,
+    "rel": 37.22,
+    "peers": -6.21,
+    "rv": 1.77,
     "clv": 0.16,
     "ret": 8.76,
     "peers_ret": -0.37
@@ -799,9 +799,9 @@
    "at_start": {
     "t": "ARM",
     "sec": "半導體",
-    "rel": 24.84,
-    "peers": -0.88,
-    "rv": 1.76,
+    "rel": 24.04,
+    "peers": -0.87,
+    "rv": 1.7,
     "clv": -0.406,
     "ret": 9.73,
     "peers_ret": -0.29
@@ -1298,67 +1298,6 @@
    "snapshots": [],
    "name": null
   },
-  "BLK@2026-W03": {
-   "key": "BLK@2026-W03",
-   "t": "BLK",
-   "sec": "金融",
-   "start": "2026-W03",
-   "start_date": "2026-01-16",
-   "weeks": [
-    "2026-W03"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "BLK",
-    "sec": "金融",
-    "rel": 13.05,
-    "peers": -3.24,
-    "rv": 1.78,
-    "clv": 0.413,
-    "ret": 7.19,
-    "peers_ret": -2.59
-   },
-   "perf": {
-    "1": {
-     "ret": -2.86,
-     "peers": -4.92,
-     "excess": 2.07
-    },
-    "2": {
-     "ret": -3.8,
-     "peers": -6.51,
-     "excess": 2.71
-    },
-    "4": {
-     "ret": -7.88,
-     "peers": -10.72,
-     "excess": 2.84
-    },
-    "8": {
-     "ret": -20.11,
-     "peers": -2.48,
-     "excess": -17.63
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W05",
-    "date": "2026-01-30",
-    "ret": -3.8,
-    "excess": 2.71
-   },
-   "status": "未確認",
-   "first_seen": "2026-11-19",
-   "backfill": true,
-   "news": {
-    "2026-W03": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": "BlackRock, Inc."
-  },
   "CRCL@2026-W09": {
    "key": "CRCL@2026-W09",
    "t": "CRCL",
@@ -1445,67 +1384,6 @@
    "snapshots": [],
    "name": null
   },
-  "WMT@2026-W03": {
-   "key": "WMT@2026-W03",
-   "t": "WMT",
-   "sec": "民生消費",
-   "start": "2026-W03",
-   "start_date": "2026-01-16",
-   "weeks": [
-    "2026-W03"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "WMT",
-    "sec": "民生消費",
-    "rel": 5.81,
-    "peers": -0.35,
-    "rv": 8.78,
-    "clv": 0.414,
-    "ret": 4.51,
-    "peers_ret": 1.8
-   },
-   "perf": {
-    "1": {
-     "ret": -1.65,
-     "peers": 2.74,
-     "excess": -4.39
-    },
-    "2": {
-     "ret": -0.47,
-     "peers": 3.21,
-     "excess": -3.68
-    },
-    "4": {
-     "ret": 11.85,
-     "peers": 9.61,
-     "excess": 2.24
-    },
-    "8": {
-     "ret": 5.7,
-     "peers": 6.72,
-     "excess": -1.03
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W22",
-    "date": "2026-05-29",
-    "ret": -2.92,
-    "excess": -9.58
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-31",
-   "backfill": true,
-   "news": {
-    "2026-W03": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
   "ADM@2026-W19": {
    "key": "ADM@2026-W19",
    "t": "ADM",
@@ -1561,6 +1439,67 @@
    "backfill": true,
    "news": {
     "2026-W19": {
+     "status": "未查（回溯）"
+    }
+   },
+   "snapshots": [],
+   "name": null
+  },
+  "CNI@2026-W03": {
+   "key": "CNI@2026-W03",
+   "t": "CNI",
+   "sec": "糧食/水資源",
+   "start": "2026-W03",
+   "start_date": "2026-01-16",
+   "weeks": [
+    "2026-W03"
+   ],
+   "confirmed": null,
+   "confirm_date": null,
+   "at_start": {
+    "t": "CNI",
+    "sec": "糧食/水資源",
+    "rel": 1.37,
+    "peers": -0.21,
+    "rv": 1.55,
+    "clv": 0.249,
+    "ret": 1.17,
+    "peers_ret": 4.86
+   },
+   "perf": {
+    "1": {
+     "ret": -0.26,
+     "peers": -0.62,
+     "excess": 0.36
+    },
+    "2": {
+     "ret": -3.89,
+     "peers": -0.72,
+     "excess": -3.16
+    },
+    "4": {
+     "ret": 7.48,
+     "peers": 3.08,
+     "excess": 4.41
+    },
+    "8": {
+     "ret": 5.56,
+     "peers": 2.83,
+     "excess": 2.73
+    }
+   },
+   "perf_confirm": null,
+   "exit": {
+    "week": "2026-W05",
+    "date": "2026-01-30",
+    "ret": -3.89,
+    "excess": -3.16
+   },
+   "status": "未確認",
+   "first_seen": "2027-01-01",
+   "backfill": true,
+   "news": {
+    "2026-W03": {
      "status": "未查（回溯）"
     }
    },
@@ -2943,67 +2882,6 @@
    "snapshots": [],
    "name": "UnitedHealth Group Incorporated"
   },
-  "VEEV@2026-W03": {
-   "key": "VEEV@2026-W03",
-   "t": "VEEV",
-   "sec": "AI軟體",
-   "start": "2026-W03",
-   "start_date": "2026-01-16",
-   "weeks": [
-    "2026-W03"
-   ],
-   "confirmed": null,
-   "confirm_date": null,
-   "at_start": {
-    "t": "VEEV",
-    "sec": "AI軟體",
-    "rel": 2.31,
-    "peers": -5.12,
-    "rv": 1.57,
-    "clv": -0.413,
-    "ret": -7.46,
-    "peers_ret": -8.36
-   },
-   "perf": {
-    "1": {
-     "ret": -0.09,
-     "peers": 1.11,
-     "excess": -1.21
-    },
-    "2": {
-     "ret": -8.23,
-     "peers": -8.87,
-     "excess": 0.63
-    },
-    "4": {
-     "ret": -21.65,
-     "peers": -18.74,
-     "excess": -2.91
-    },
-    "8": {
-     "ret": -19.5,
-     "peers": -14.71,
-     "excess": -4.79
-    }
-   },
-   "perf_confirm": null,
-   "exit": {
-    "week": "2026-W06",
-    "date": "2026-02-06",
-    "ret": -17.35,
-    "excess": 0.33
-   },
-   "status": "未確認",
-   "first_seen": "2026-12-31",
-   "backfill": true,
-   "news": {
-    "2026-W03": {
-     "status": "未查（回溯）"
-    }
-   },
-   "snapshots": [],
-   "name": null
-  },
   "SNOW@2026-W36": {
    "key": "SNOW@2026-W36",
    "t": "SNOW",
@@ -3840,9 +3718,9 @@
    "at_start": {
     "t": "NET",
     "sec": "資安",
-    "rel": 30.14,
-    "peers": -5.48,
-    "rv": 2.31,
+    "rel": 29.09,
+    "peers": -5.37,
+    "rv": 2.23,
     "clv": -0.545,
     "ret": 2.25,
     "peers_ret": -2.32
@@ -5148,9 +5026,9 @@
    "at_start": {
     "t": "LVMUY",
     "sec": "奢侈精品",
-    "rel": 9.62,
-    "peers": -1.18,
-    "rv": 1.81,
+    "rel": 9.17,
+    "peers": -1.12,
+    "rv": 1.72,
     "clv": 0.031,
     "ret": -1.14,
     "peers_ret": -1.53
